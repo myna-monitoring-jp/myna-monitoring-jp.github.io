@@ -1,7 +1,7 @@
 {
   "dataset": "live",
-  "generatedAt": "2026-11-28T12:43:01.552+09:00",
-  "reportDate": "2026-11-28",
+  "generatedAt": "2026-11-29T11:47:07.283+09:00",
+  "reportDate": "2026-11-29",
   "settings": {
     "dashboardQuietDays": 7,
     "newItemHours": 48,
@@ -10,7 +10,7 @@
   },
   "dataUpdate": {
     "state": "ok",
-    "lastSuccessfulUpdateAt": "2026-11-28T12:43:01.552+09:00"
+    "lastSuccessfulUpdateAt": "2026-11-29T11:47:07.283+09:00"
   },
   "headline": {
     "title": "今日の全体像",
@@ -1106,11 +1106,11 @@
       "severity": "medium",
       "detectedAt": "2026-09-01T14:00:00+09:00",
       "publishedAt": "2026-09-01T14:00:00+09:00",
-      "lastMaterialUpdateAt": "2026-11-28T12:43:01.552+09:00",
+      "lastMaterialUpdateAt": "2026-11-29T11:47:07.283+09:00",
       "summary": "第214回社会保障審議会医療保険部会（ペーパーレス）の開催案内。関連して、マイナ保険証の受付に使う第2世代（次期）顔認証付きカードリーダーの販売が2026年度から順次始まったことが部会資料で示されている。",
       "whatIsNew": "部会の開催が公表された。",
       "audience": "医療機関、医療システムベンダー",
-      "dailyDiff": "独立媒体1件の追加報道を自動検知（2026-11-28）。",
+      "dailyDiff": "独立媒体2件の追加報道を自動検知（2026-11-29）。",
       "tags": [
         "審議会",
         "顔認証付きカードリーダー"
@@ -1138,12 +1138,23 @@
         },
         {
           "type": "media",
+          "label": "ASCII.jp",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9SOFVIblh4ZFJjZk1hRVpwU1VNem9xUDR1cEFSckJhYWJMXzRwRjlNZEZkV0lPUW9wM2xVZ1MtR0xHbF9oc0JaeEg5RGJ2WVhYdFhIUA?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "ASCII.jp",
+          "publishedAt": "2026-11-27T20:27:57+09:00",
+          "verifiedAt": "2026-11-29T11:47:07.283+09:00",
+          "active": true,
+          "note": "自動収集"
+        },
+        {
+          "type": "media",
           "label": "Infoseek",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1xNV9BUWJyWXdRNlpuLUZNTk5iMlpzaEZDSHRwcUhXLUdzc09Pb2wwOEt3aTMxTnFYc1dEZHdDdWtibjg1bnoyYnlrMmZKLTAwQzczeFhPV1BJQ0doT0RZUEpBb2c2VDVXYjVQOThzcmZ5UQ?oc=5",
           "linkText": "報道記事を開く",
           "publisher": "Infoseek",
           "publishedAt": "2026-11-27T13:15:24+09:00",
-          "verifiedAt": "2026-11-28T12:43:01.552+09:00",
+          "verifiedAt": "2026-11-29T11:47:07.283+09:00",
           "active": true,
           "note": "自動収集"
         }
@@ -2552,68 +2563,6 @@
       ],
       "dailyDiff": "11/27朝：検索で続報を確認できず。",
       "reviewState": "reviewed"
-    },
-    {
-      "title": "医師偏在対策の一方策「地方勤務医の特別手当」の具体的検討開始、特定機能病院での情報セキュリティ対策強化—社保審・医療部会",
-      "status": "new",
-      "severity": "low",
-      "detectedAt": "2026-11-15T10:30:32.554+09:00",
-      "publishedAt": "2026-11-12T13:11:25+09:00",
-      "lastMaterialUpdateAt": "2026-11-12T13:11:25+09:00",
-      "summary": "特定機器による「言わばサイバー攻撃の時限爆弾」導入を阻止するため、特定機能病院における電子カルテシステムなどを「国の基幹インフラ」に位置づけ、機器等の購入・更新等にあたっては「国が事前の審査」を行い、必要に応じて「セキュリティ対策」の強化に向けた勧告 ...",
-      "dailyDiff": "2026-11-15の自動収集で新規検知。",
-      "reviewState": "unreviewed",
-      "tags": [
-        "自動収集",
-        "不具合候補（医療IT・サイバー）"
-      ],
-      "publicVoices": [],
-      "factChecks": [],
-      "sources": [
-        {
-          "type": "media",
-          "label": "GemMed",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBfdmpkUmxNUzdyT29IdjBoMV9qcW9lWWkyOEFDUEhjNTZIYTAtNV9SUXFoVWdEODhKaTVMdy1YLVpDVXVzSDJzMg?oc=5",
-          "linkText": "報道記事を開く",
-          "publisher": "GemMed",
-          "publishedAt": "2026-11-12T13:11:25+09:00",
-          "verifiedAt": "2026-11-15T10:30:32.554+09:00",
-          "active": true
-        }
-      ],
-      "id": "news-auto-20261112-wspspl",
-      "category": "other"
-    },
-    {
-      "title": "「受験にもお金がかかるので…」“偽造”資格証明書で保育士と偽り勤務か 女逮捕",
-      "status": "new",
-      "severity": "medium",
-      "detectedAt": "2026-11-15T10:30:32.554+09:00",
-      "publishedAt": "2026-11-13T11:17:10+09:00",
-      "lastMaterialUpdateAt": "2026-11-13T11:17:10+09:00",
-      "summary": "保育士資格の証明書を偽造し、札幌市の保育園で保育士と偽って勤務したとして、42歳の女が逮捕されました。",
-      "dailyDiff": "2026-11-15の自動収集で新規検知。",
-      "reviewState": "unreviewed",
-      "tags": [
-        "自動収集"
-      ],
-      "publicVoices": [],
-      "factChecks": [],
-      "sources": [
-        {
-          "type": "media",
-          "label": "テレ朝NEWS",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ISUxaMm5wZ3lFYjlxTW4tdmlYUWo2YUk5aXU5Sk5GZWxIdkczSThKOHZ1SEhuMnBwak1Gam1Pd0VrS0ZQdzJQYjlHUWZtMDUtSTBMMHAyZ2xFLTl0NWEtQWJIbkZQMUxzZEhvd19jRWVpdw?oc=5",
-          "linkText": "報道記事を開く",
-          "publisher": "テレ朝NEWS",
-          "publishedAt": "2026-11-13T11:17:10+09:00",
-          "verifiedAt": "2026-11-15T10:30:32.554+09:00",
-          "active": true
-        }
-      ],
-      "id": "news-auto-20261113-hbda3b",
-      "category": "commentary",
-      "polarity": "neutral"
     },
     {
       "title": "「ユミルリンク」延べ5162万件余りの個人情報漏えいを確認 JR東海や阪急百貨店などもシステム利用 企業や自治体のメール配信事業など手がける",
@@ -5466,7 +5415,8 @@
         }
       ],
       "id": "news-auto-20261116-rkgji9",
-      "category": "reference"
+      "category": "commentary",
+      "polarity": "neutral"
     },
     {
       "title": "完全審査制マッチングアプリ「Hills high」の本人確認にPocketSign Verify導入",
@@ -5568,7 +5518,7 @@
       "detectedAt": "2026-11-28T12:43:01.552+09:00",
       "publishedAt": "2026-11-27T13:15:24+09:00",
       "lastMaterialUpdateAt": "2026-11-27T13:15:24+09:00",
-      "summary": "［SB C&amp;S株式会社］～資格確認端末の内蔵による省スペース化と独自の保守サービスで、医療現場の安定運用を支援～SB C&amp;S株式会社（本社：東京都港区、代表取締役社長 兼 CEO：草川 和哉、以下「SB C&amp;S」）は、パナソニック コネクトグループ（グループCEO：ケン・セイ…",
+      "summary": "［SB C&S株式会社］～資格確認端末の内蔵による省スペース化と独自の保守サービスで、医療現場の安定運用を支援～SB C&S株式会社（本社：東京都港区、代表取締役社長 兼 CEO：草川 和哉、以下「SB C&S」）は、パナソニック コネクトグループ（グループCEO：ケン・セイ…",
       "dailyDiff": "2026-11-28の自動収集で新規検知。",
       "reviewState": "unreviewed",
       "tags": [
@@ -5622,6 +5572,190 @@
       "id": "news-auto-20261127-df5wgx",
       "category": "commentary",
       "polarity": "positive"
+    },
+    {
+      "title": "特別出張所でできる手続きなど",
+      "status": "new",
+      "severity": "low",
+      "detectedAt": "2026-11-29T11:47:07.283+09:00",
+      "publishedAt": "2026-11-25T08:00:00.000Z",
+      "lastMaterialUpdateAt": "2026-11-25T08:00:00.000Z",
+      "summary": "本文未取得。出典を参照してください。",
+      "dailyDiff": "2026-11-29の自動収集で新規検知。",
+      "reviewState": "unreviewed",
+      "tags": [
+        "自動収集"
+      ],
+      "publicVoices": [],
+      "factChecks": [],
+      "sources": [
+        {
+          "type": "media",
+          "label": "大田区",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBwVjNTYkJrcGZ6dGRsYW81dHFYMUpPQUpWNFNaeFhHbTF6Uy0zcDFyLW83LVNhZXlfbHM1c25WX1loSjBVS3d4cm1DTkFPa1dJcHMtTWs4YzJueVJTZE5KaktzTEdpOGJ2Y2ZsWUROa1RKNmhIMWtMeWlEUQ?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "大田区",
+          "publishedAt": "2026-11-25T08:00:00.000Z",
+          "verifiedAt": "2026-11-29T11:47:07.283+09:00",
+          "active": true
+        }
+      ],
+      "id": "news-auto-20261125-5r4a43",
+      "category": "reference"
+    },
+    {
+      "title": "電子証明書の有効期限通知書が届いた方へ（更新手続について）",
+      "status": "new",
+      "severity": "low",
+      "detectedAt": "2026-11-29T11:47:07.283+09:00",
+      "publishedAt": "2026-11-24T08:00:00.000Z",
+      "lastMaterialUpdateAt": "2026-11-24T08:00:00.000Z",
+      "summary": "本文未取得。出典を参照してください。",
+      "dailyDiff": "2026-11-29の自動収集で新規検知。",
+      "reviewState": "unreviewed",
+      "tags": [
+        "自動収集"
+      ],
+      "publicVoices": [],
+      "factChecks": [],
+      "sources": [
+        {
+          "type": "media",
+          "label": "岩出市",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kNm5ZbXlMVC1sRGh2bHRRSEdkU2hILWFEbEsyWXp5VFZ6c1VTa0hnNVBOMDVPUEQ1X0xyNHNqTjRvZWVOOGpRY3M4UjVfOVYxamFvTDdqamFRSG1x?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "岩出市",
+          "publishedAt": "2026-11-24T08:00:00.000Z",
+          "verifiedAt": "2026-11-29T11:47:07.283+09:00",
+          "active": true
+        }
+      ],
+      "id": "news-auto-20261124-skc5qr",
+      "category": "reference"
+    },
+    {
+      "title": "年末に海外旅行を予定している人は要注意！外務省が発表した12月のパスポートオンライン申請停止日程とは",
+      "status": "new",
+      "severity": "low",
+      "detectedAt": "2026-11-29T11:47:07.283+09:00",
+      "publishedAt": "2026-11-28T05:13:31.000Z",
+      "lastMaterialUpdateAt": "2026-11-28T05:13:31.000Z",
+      "summary": "本文未取得。出典を参照してください。",
+      "dailyDiff": "2026-11-29の自動収集で新規検知。",
+      "reviewState": "unreviewed",
+      "tags": [
+        "自動収集"
+      ],
+      "publicVoices": [],
+      "factChecks": [],
+      "sources": [
+        {
+          "type": "media",
+          "label": "DXマガジン",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1BckRoYzg1aDZSV001U0hGVTRZTGF1NlBTbm1NajJFTnlud2ZVVjBGWUVsR3lLdkkxblh6UXdsY3kxSlV0UEd6RmNGMA?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "DXマガジン",
+          "publishedAt": "2026-11-28T05:13:31.000Z",
+          "verifiedAt": "2026-11-29T11:47:07.283+09:00",
+          "active": true
+        }
+      ],
+      "id": "news-auto-20261128-drogk6",
+      "category": "commentary",
+      "polarity": "negative"
+    },
+    {
+      "title": "SB C&S、パナソニック コネクトの医療機関・薬局向け「顔認証付きカードリーダー」新モデルの取り扱いを開始",
+      "status": "new",
+      "severity": "low",
+      "detectedAt": "2026-11-29T11:47:07.283+09:00",
+      "publishedAt": "2026-11-27T20:27:57+09:00",
+      "lastMaterialUpdateAt": "2026-11-27T20:27:57+09:00",
+      "summary": "～資格確認端末の内蔵による省スペース化と独自の保守サービスで、医療現場の安定運用を支援～ SB C&amp;S株式会社（本社：東京都港区、代表取締役社長 兼 CEO：草川 和哉、以下「SB C&amp;S」）は、パナソニック ...",
+      "dailyDiff": "2026-11-29の自動収集で新規検知。",
+      "reviewState": "unreviewed",
+      "tags": [
+        "自動収集"
+      ],
+      "publicVoices": [],
+      "factChecks": [],
+      "sources": [
+        {
+          "type": "media",
+          "label": "ASCII.jp",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9SOFVIblh4ZFJjZk1hRVpwU1VNem9xUDR1cEFSckJhYWJMXzRwRjlNZEZkV0lPUW9wM2xVZ1MtR0xHbF9oc0JaeEg5RGJ2WVhYdFhIUA?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "ASCII.jp",
+          "publishedAt": "2026-11-27T20:27:57+09:00",
+          "verifiedAt": "2026-11-29T11:47:07.283+09:00",
+          "active": true
+        }
+      ],
+      "id": "news-auto-20261127-qq5qkx",
+      "category": "commentary",
+      "polarity": "neutral"
+    },
+    {
+      "title": "訪日外国人の国保不適切利用、防止策強化へ",
+      "status": "new",
+      "severity": "low",
+      "detectedAt": "2026-11-29T11:47:07.283+09:00",
+      "publishedAt": "2026-11-27T09:22:00+09:00",
+      "lastMaterialUpdateAt": "2026-11-27T09:22:00+09:00",
+      "summary": "厚生労働省は、高額治療を目的に来日しながら留学などの在留資格を取得し、国民健康保険を利用する不適切なケースへの対策を強化する方針を示した。在留資格の確認や取り消し、医療機関からの報告制度を検討する一方、本格的な対応は2028年度を目指す。保険料未納問 ...",
+      "dailyDiff": "2026-11-29の自動収集で新規検知。",
+      "reviewState": "unreviewed",
+      "tags": [
+        "自動収集"
+      ],
+      "publicVoices": [],
+      "factChecks": [],
+      "sources": [
+        {
+          "type": "media",
+          "label": "PHARMACY NEWSBREAK",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE43eEFYZzBLQ0puVHk4WHd1Tm1Cd3QtRlRlRGFIVEtDbU9oVk8yQ01lZzVqb1BiQTRCR1RJc3lzSlY3OXVZM2Y0TEFR0gFPQVVfeXFMTnBlUE1EcFZWTlJ6VDhHRFhYUEpKeDJadFVSb0ZMZkNMeXJUUWpLWVliNGtwcDdKUU9wa0V2cXZ2cXlRX05yRTEyeVlYektCbw?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "PHARMACY NEWSBREAK",
+          "publishedAt": "2026-11-27T09:22:00+09:00",
+          "verifiedAt": "2026-11-29T11:47:07.283+09:00",
+          "active": true
+        }
+      ],
+      "id": "news-auto-20261127-aztom6",
+      "category": "commentary",
+      "polarity": "neutral"
+    },
+    {
+      "title": "イ・ドンヨン、認証済みファンレター廃棄か…眼鏡の絵で疑惑",
+      "status": "new",
+      "severity": "medium",
+      "detectedAt": "2026-11-29T11:47:07.283+09:00",
+      "publishedAt": "2026-11-27T09:05:00+09:00",
+      "lastMaterialUpdateAt": "2026-11-27T09:05:00+09:00",
+      "summary": "イ・ドンヨンは28日、「まず、私の愚かで不注意な行動により大きな傷や失望を与えてしまった方々に、心より深くお詫び申し上げる」と改めて謝罪した。",
+      "dailyDiff": "2026-11-29の自動収集で新規検知。",
+      "reviewState": "unreviewed",
+      "tags": [
+        "自動収集"
+      ],
+      "publicVoices": [],
+      "factChecks": [],
+      "sources": [
+        {
+          "type": "media",
+          "label": "조선일보",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPR0o2WV9lOEwzUVBXQUZreW9DZ1VPZ2FhTGV5ZnR2R0xraGo2dFF0c3RZcDZRaWlLb1VCUEZyZ0NxQ09hYjV0TDZIUzFOQkFQSEhIRTRPSjBtaWxfX2xIWHNrR2M5MDI1UGJYZ1JCSDh6MmlHMGFlOUljNlFtM0FfZ1RBSHdvZGM?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "조선일보",
+          "publishedAt": "2026-11-27T09:05:00+09:00",
+          "verifiedAt": "2026-11-29T11:47:07.283+09:00",
+          "active": true
+        }
+      ],
+      "id": "news-auto-20261127-jdwssg",
+      "category": "commentary",
+      "polarity": "neutral"
     }
   ],
   "incidents": [
@@ -6132,7 +6266,7 @@
       "status": "attention",
       "severity": "high",
       "publishedAt": "2026-09-02T00:00:00+09:00",
-      "lastMaterialUpdateAt": "2026-11-28T12:43:01.552+09:00",
+      "lastMaterialUpdateAt": "2026-11-29T11:47:07.283+09:00",
       "affectedCount": null,
       "affectedCountNote": "2026年度：カード更新590万件超・電子証明書更新1,430万件超の見込み",
       "symptoms": "立川市は待ち時間「60分以上」が多いと明記。姫路市はコールセンター電話がつながりにくい状態が継続。2016年度から本格交付した初回更新需要が集中している。",
@@ -6144,7 +6278,7 @@
       "summary": "2026年度はカード更新590万件超・電子証明書更新1,430万件超が見込まれる大規模更新ラッシュ年度。全国的に窓口の混雑が継続している。立川市は「60分以上待つことが多い」と明記。",
       "whatIsNew": "一宮市が10/7更新のページで、12/1から電子証明書の更新を予約制（電話・WEB）にすると案内した。12月以降に対象者が増えるためとしており、更新ラッシュへの対応が特別窓口（10/7開設）に続き予約制へ進んだ。",
       "audience": "電子証明書の更新期限を迎える保有者、自治体窓口",
-      "dailyDiff": "独立媒体9件の追加報道を自動検知（2026-11-28）。",
+      "dailyDiff": "独立媒体10件の追加報道を自動検知（2026-11-29）。",
       "tags": [
         "窓口混雑",
         "電子証明書更新",
@@ -6299,7 +6433,7 @@
           "linkText": "報道記事を開く",
           "publisher": "DXマガジン",
           "publishedAt": "2026-11-17T17:52:06+09:00",
-          "verifiedAt": "2026-11-28T12:43:01.552+09:00",
+          "verifiedAt": "2026-11-29T11:47:07.283+09:00",
           "active": true,
           "note": "自動収集"
         },
@@ -6310,7 +6444,18 @@
           "linkText": "報道記事を開く",
           "publisher": "燕市",
           "publishedAt": "2026-11-16T17:00:00+09:00",
-          "verifiedAt": "2026-11-28T12:43:01.552+09:00",
+          "verifiedAt": "2026-11-29T11:47:07.283+09:00",
+          "active": true,
+          "note": "自動収集"
+        },
+        {
+          "type": "media",
+          "label": "岩出市",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kNm5ZbXlMVC1sRGh2bHRRSEdkU2hILWFEbEsyWXp5VFZ6c1VTa0hnNVBOMDVPUEQ1X0xyNHNqTjRvZWVOOGpRY3M4UjVfOVYxamFvTDdqamFRSG1x?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "岩出市",
+          "publishedAt": "2026-11-24T08:00:00.000Z",
+          "verifiedAt": "2026-11-29T11:47:07.283+09:00",
           "active": true,
           "note": "自動収集"
         },
@@ -6321,7 +6466,7 @@
           "linkText": "報道記事を開く",
           "publisher": "広島市公式ウェブサイト",
           "publishedAt": "2026-11-12T08:00:00.000Z",
-          "verifiedAt": "2026-11-28T12:43:01.552+09:00",
+          "verifiedAt": "2026-11-29T11:47:07.283+09:00",
           "active": true,
           "note": "自動収集"
         },
@@ -6332,7 +6477,7 @@
           "linkText": "報道記事を開く",
           "publisher": "沼津市ホームページ",
           "publishedAt": "2026-11-10T08:00:00.000Z",
-          "verifiedAt": "2026-11-28T12:43:01.552+09:00",
+          "verifiedAt": "2026-11-29T11:47:07.283+09:00",
           "active": true,
           "note": "自動収集"
         },
@@ -6343,7 +6488,7 @@
           "linkText": "報道記事を開く",
           "publisher": "堺市",
           "publishedAt": "2026-11-20T08:00:00.000Z",
-          "verifiedAt": "2026-11-28T12:43:01.552+09:00",
+          "verifiedAt": "2026-11-29T11:47:07.283+09:00",
           "active": true,
           "note": "自動収集"
         },
@@ -6354,7 +6499,7 @@
           "linkText": "報道記事を開く",
           "publisher": "尾道市",
           "publishedAt": "2026-11-17T08:00:00.000Z",
-          "verifiedAt": "2026-11-28T12:43:01.552+09:00",
+          "verifiedAt": "2026-11-29T11:47:07.283+09:00",
           "active": true,
           "note": "自動収集"
         },
@@ -6365,7 +6510,7 @@
           "linkText": "報道記事を開く",
           "publisher": "www.city.ome.tokyo.jp",
           "publishedAt": "2026-11-16T08:00:00.000Z",
-          "verifiedAt": "2026-11-28T12:43:01.552+09:00",
+          "verifiedAt": "2026-11-29T11:47:07.283+09:00",
           "active": true,
           "note": "自動収集"
         },
@@ -6376,7 +6521,7 @@
           "linkText": "報道記事を開く",
           "publisher": "伊東市",
           "publishedAt": "2026-11-16T08:00:00.000Z",
-          "verifiedAt": "2026-11-28T12:43:01.552+09:00",
+          "verifiedAt": "2026-11-29T11:47:07.283+09:00",
           "active": true,
           "note": "自動収集"
         },
@@ -6387,7 +6532,7 @@
           "linkText": "報道記事を開く",
           "publisher": "新潟市",
           "publishedAt": "2026-11-13T08:00:00.000Z",
-          "verifiedAt": "2026-11-28T12:43:01.552+09:00",
+          "verifiedAt": "2026-11-29T11:47:07.283+09:00",
           "active": true,
           "note": "自動収集"
         }
@@ -8992,6 +9137,11 @@
     }
   ],
   "archive": [
+    {
+      "date": "2026-11-28",
+      "title": "日次レポート",
+      "dataPath": "archive/2026-11-28.json"
+    },
     {
       "date": "2026-11-27",
       "title": "日次レポート",
