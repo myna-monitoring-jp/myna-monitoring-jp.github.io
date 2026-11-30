@@ -1,7 +1,7 @@
 {
   "dataset": "live",
-  "generatedAt": "2026-11-29T11:47:07.283+09:00",
-  "reportDate": "2026-11-29",
+  "generatedAt": "2026-11-30T12:08:20.267+09:00",
+  "reportDate": "2026-11-30",
   "settings": {
     "dashboardQuietDays": 7,
     "newItemHours": 48,
@@ -10,7 +10,7 @@
   },
   "dataUpdate": {
     "state": "ok",
-    "lastSuccessfulUpdateAt": "2026-11-29T11:47:07.283+09:00"
+    "lastSuccessfulUpdateAt": "2026-11-30T12:08:20.267+09:00"
   },
   "headline": {
     "title": "今日の全体像",
@@ -930,7 +930,7 @@
       "summary": "一部端末・利用環境でログインが完了しない事象。直近では新たな大規模波及は確認できず、公式の明確な続報を待つ状態。",
       "whatIsNew": "8/27の報道以降、追加の公式発表は確認できていない。",
       "audience": "マイナアプリで初回利用登録・認証を行う利用者",
-      "dailyDiff": "11/27朝：検索で続報を確認できず。",
+      "dailyDiff": "11/30朝：認証・ログイン問題の新規報告は確認できず。別件として11/27にJVNがマイナアプリの脆弱性3件を公表（news-myna-app-jvn-20261127で記録）。",
       "tags": [
         "全面解消の明示なし",
         "オン資とは別"
@@ -1106,11 +1106,11 @@
       "severity": "medium",
       "detectedAt": "2026-09-01T14:00:00+09:00",
       "publishedAt": "2026-09-01T14:00:00+09:00",
-      "lastMaterialUpdateAt": "2026-11-29T11:47:07.283+09:00",
+      "lastMaterialUpdateAt": "2026-11-30T12:08:20.267+09:00",
       "summary": "第214回社会保障審議会医療保険部会（ペーパーレス）の開催案内。関連して、マイナ保険証の受付に使う第2世代（次期）顔認証付きカードリーダーの販売が2026年度から順次始まったことが部会資料で示されている。",
       "whatIsNew": "部会の開催が公表された。",
       "audience": "医療機関、医療システムベンダー",
-      "dailyDiff": "独立媒体2件の追加報道を自動検知（2026-11-29）。",
+      "dailyDiff": "独立媒体2件の追加報道を自動検知（2026-11-30）。",
       "tags": [
         "審議会",
         "顔認証付きカードリーダー"
@@ -1143,7 +1143,7 @@
           "linkText": "報道記事を開く",
           "publisher": "ASCII.jp",
           "publishedAt": "2026-11-27T20:27:57+09:00",
-          "verifiedAt": "2026-11-29T11:47:07.283+09:00",
+          "verifiedAt": "2026-11-30T12:08:20.267+09:00",
           "active": true,
           "note": "自動収集"
         },
@@ -1154,7 +1154,7 @@
           "linkText": "報道記事を開く",
           "publisher": "Infoseek",
           "publishedAt": "2026-11-27T13:15:24+09:00",
-          "verifiedAt": "2026-11-29T11:47:07.283+09:00",
+          "verifiedAt": "2026-11-30T12:08:20.267+09:00",
           "active": true,
           "note": "自動収集"
         }
@@ -2250,7 +2250,7 @@
       "summary": "デジタル庁は11/17付の報道発表で、マイクロソフト社の障害によるメール不着等の事象が解消したと公表した。古川大臣は11/17の会見で、11/13の障害により政府の情報システム基盤（GSS）でも一時メール等が利用できなくなり、首相から各府省庁へメール以外の連絡手段の確保などの指示があったと説明した。マイナンバー関連サービスへの影響は、確認した範囲では言及がない。",
       "whatIsNew": "11/20朝の確認で新規掲載。デジタル庁の新着一覧（11/17付）と大臣会見要旨（11/17実施・11/18掲載）で確認。報道発表本文は未精読（タイトルのみ確認）。",
       "audience": "政府・自治体の情報システム担当、広報・問い合わせ窓口",
-      "dailyDiff": "11/27朝：検索で続報を確認できず。",
+      "dailyDiff": "11/30朝：続報は検索で確認できず。",
       "tags": [
         "障害",
         "政府情報システム",
@@ -2303,7 +2303,7 @@
       "summary": "デジタル庁は11/20、ガバメントソリューションサービス（GSS）で提供するファイル共有サービス上のファイルの一部が外部に漏えいした可能性があると公表した。11/12に正規の共有相手先以外の者からのアクセスの可能性を検知し、同日サービスを停止。調査で7/30〜11/12の間に当該アクセスがあったことを確認した。ファイルには個人情報が含まれることも想定され、個人情報保護委員会に報告済み。二次被害は現時点で確認されていない。",
       "whatIsNew": "11/24の古川大臣会見（要旨は11/25掲載）で、大臣が経緯を説明。警察等と連携し、外部の専門事業者の協力も得て調査中とした。原因・検知が遅れた理由は「調査中」として回答せず、9月のGSS不正アクセス事案（約24.6万件）に続く事案であることを「大変重く受け止めている」と述べた。公表は特定の基準によらず、個人情報が含まれる可能性があると判断した時点で行ったと説明。GSSでは一般論として機密性の高い情報は扱わないことになっている趣旨の発言もあった。ファイル数・人数・影響府省庁・侵入経路は引き続き未公表（未確認）。",
       "audience": "府省庁・自治体の情報システム／情報セキュリティ担当、GSSでファイルを共有した外部事業者、広報・問い合わせ窓口",
-      "dailyDiff": "11/27朝：デジタル庁の続報（件数・原因の確定）は検索で確認できず。",
+      "dailyDiff": "11/30朝：デジタル庁の新着一覧（11/27分まで）に続報の掲載は確認できず。",
       "tags": [
         "不正アクセス",
         "情報漏えい",
@@ -2481,7 +2481,7 @@
           "active": true
         }
       ],
-      "dailyDiff": "11/27朝：提訴に先立ち、同事業の公金支出等に係る住民監査請求（第2次、9/14請求）が11/12に「棄却」、第1次（1/14請求）が3/4に「却下」と京都市監査事務局の一覧で確認（背景情報のため重要更新扱いにしない）。監査結果本文は取得できず、請求の論点がカード必須の扱いかは未確認。提訴後の市の見解・続報は確認できず。",
+      "dailyDiff": "11/30朝：提訴後の京都市の見解・続報は検索で確認できず。",
       "reviewState": "reviewed"
     },
     {
@@ -2561,193 +2561,98 @@
         "news-php2shell-20261021",
         "news-cyber-ministerial-20261026"
       ],
-      "dailyDiff": "11/27朝：検索で続報を確認できず。",
+      "dailyDiff": "11/30朝：政府・自治体サイトの停止など新たな影響の公表は検索で確認できず。",
       "reviewState": "reviewed"
     },
     {
-      "title": "「ユミルリンク」延べ5162万件余りの個人情報漏えいを確認 JR東海や阪急百貨店などもシステム利用 企業や自治体のメール配信事業など手がける",
+      "id": "news-myna-app-jvn-20261127",
+      "title": "マイナアプリに脆弱性3件（JVN#19729125、11/27公表）：不正なリンクでフィッシングやカード情報窃取のおそれ、Ver2026.11.0以降への更新で対処",
+      "category": "incident",
+      "polarity": "negative",
       "status": "new",
       "severity": "medium",
-      "detectedAt": "2026-11-16T10:33:40.715+09:00",
-      "publishedAt": "2026-11-13T04:10:41.000Z",
-      "lastMaterialUpdateAt": "2026-11-13T04:10:41.000Z",
-      "summary": "本文未取得。出典を参照してください。",
-      "dailyDiff": "2026-11-16の自動収集で新規検知。",
-      "reviewState": "unreviewed",
+      "detectedAt": "2026-11-30T08:00:00+09:00",
+      "publishedAt": "2026-11-27T00:00:00+09:00",
+      "lastMaterialUpdateAt": "2026-11-30T08:00:00+09:00",
+      "pinned": false,
+      "summary": "JVNが11/27、デジタル庁のスマートフォンアプリ「マイナアプリ（旧マイナポータルアプリ）」に、入力リストによる制限が不十分なこと（CWE-183）に起因する脆弱性3件（CVE-2026-130398／130399／130400）を公表した。想定される影響は「ユーザーが不正なリンクをクリックすることで、任意のサイトへアクセスさせられ、フィッシング攻撃にあったり、マイナンバーカードの情報を窃取される可能性」。対象はCVE-2026-130398がAndroid・iOSのVer2026.8.0より前、130399がAndroidのVer2026.11.0より前、130400がiOSのVer2026.11.0より前。対策は最新版へのアップデート。CVSS v4.0基本値5.3（v3.0は4.3）。",
+      "whatIsNew": "11/30朝の検索で新規記録。JVN本文（11/27公開）で対象版・影響・CVSSを確認。デジタル庁の新着一覧（11/27分）には関連の掲載を確認できず、デジタル庁独自の告知は未確認。悪用の有無・被害の有無は未確認（JVN・報道とも記載なし）。",
+      "audience": "マイナアプリの利用者向け案内・問い合わせ窓口、マイナ保険証・電子証明書関連の広報担当、自治体窓口",
+      "quantitativeMetrics": [
+        {
+          "label": "脆弱性",
+          "value": "3件（CVE-2026-130398／130399／130400）",
+          "note": "JVN#19729125"
+        },
+        {
+          "label": "CVSS基本値",
+          "value": "v4.0：5.3 ／ v3.0：4.3",
+          "note": "3件まとめての記載"
+        },
+        {
+          "label": "修正版",
+          "value": "Ver2026.11.0以降（130398はVer2026.8.0で修正）"
+        },
+        {
+          "label": "被害・悪用",
+          "value": "未確認"
+        }
+      ],
       "tags": [
-        "自動収集",
-        "不具合候補（自治体・保険者）"
+        "マイナアプリ",
+        "脆弱性",
+        "JVN",
+        "フィッシング",
+        "デジタル庁"
+      ],
+      "matchKeywords": [
+        "マイナアプリ 脆弱性",
+        "JVN#19729125",
+        "CVE-2026-130398",
+        "CVE-2026-130399",
+        "CVE-2026-130400"
       ],
       "publicVoices": [],
-      "factChecks": [],
+      "communicationRisks": [
+        "「マイナアプリからカード情報が盗まれた」と、脆弱性の存在と実被害が混同されて語られる可能性（悪用・被害は確認されていない）",
+        "デジタル庁やマイナポータルを装うフィッシングメールの手口と結び付けて語られる可能性"
+      ],
+      "factChecks": [
+        {
+          "claim": "マイナアプリからマイナンバーカードの情報が漏えいした",
+          "assessment": "misunderstanding",
+          "explanation": "JVNが公表したのは脆弱性の存在と、不正なリンクをクリックした場合に起こりうる影響。実際の漏えい・悪用はJVN・報道とも記載がなく、未確認。"
+        },
+        {
+          "claim": "最新版に更新すれば対象外になる",
+          "assessment": "fact",
+          "explanation": "JVNの対策は「最新版へアップデート」。対象はVer2026.11.0より前（130398はVer2026.8.0より前）。"
+        }
+      ],
       "sources": [
         {
+          "type": "primary",
+          "label": "JVN#19729125 スマートフォンアプリ「マイナアプリ（旧マイナポータルアプリ）」における入力リストによる制限が不十分なことに起因する複数の脆弱性",
+          "url": "https://jvn.jp/jp/JVN19729125/",
+          "linkText": "一次情報を開く",
+          "publisher": "JPCERT/CC・IPA（JVN）",
+          "publishedAt": "2026-11-27T00:00:00+09:00",
+          "verifiedAt": "2026-11-30T08:00:00+09:00",
+          "active": true
+        },
+        {
           "type": "media",
-          "label": "TBS NEWS DIG",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5IbmFMTk5iS2xEUzdZZ0xxTllvaXN3b1RSczlRNWFYbUhlTGRlNzRVNThXZFFVWWgwUjIyRl9PMUZZRVJFbFpuWU5TbUJEaXZLWWhrZ3J3VTZpR0hfSU40?oc=5",
-          "linkText": "報道記事を開く",
-          "publisher": "TBS NEWS DIG",
-          "publishedAt": "2026-11-13T04:10:41.000Z",
-          "verifiedAt": "2026-11-16T10:33:40.715+09:00",
+          "label": "ビジネス＋IT マイナアプリに脆弱性3件、不正リンクでフィッシングやカード情報窃取につながる恐れ（11/27）",
+          "url": "https://news.yahoo.co.jp/articles/3c861c9dc1f09c83447acdbaf0c3c16661a1f677",
+          "linkText": "報道を開く",
+          "publisher": "ビジネス＋IT",
+          "publishedAt": "2026-11-27T17:55:00+09:00",
+          "verifiedAt": "2026-11-30T08:00:00+09:00",
           "active": true
         }
       ],
-      "id": "news-auto-20261113-bsyk2",
-      "category": "other"
-    },
-    {
-      "title": "マイナンバーカード電子証明書の更新手続きについて",
-      "status": "new",
-      "severity": "low",
-      "detectedAt": "2026-11-16T10:33:40.715+09:00",
-      "publishedAt": "2026-11-11T08:00:00.000Z",
-      "lastMaterialUpdateAt": "2026-11-11T08:00:00.000Z",
-      "summary": "本文未取得。出典を参照してください。",
-      "dailyDiff": "2026-11-16の自動収集で新規検知。",
-      "reviewState": "unreviewed",
-      "tags": [
-        "自動収集"
-      ],
-      "publicVoices": [],
-      "factChecks": [],
-      "sources": [
-        {
-          "type": "media",
-          "label": "新潟市",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRk5IWXpjZHJqN24zcTh4SFZ0dmxPVk01bE9LN1VSOG8xX1kwcl96WmtMLTJLeEFWWWE0YU50Q0lNTTB4SnNRRkQwLXV1VVBuMmI3ZGY1N1Q4NERjVkxiRUlSMENxeS1CbkZoOTNEWHRpaG1NZVlnaFp5RDZ3ZmZpc0lzRkJNTkU?oc=5",
-          "linkText": "報道記事を開く",
-          "publisher": "新潟市",
-          "publishedAt": "2026-11-11T08:00:00.000Z",
-          "verifiedAt": "2026-11-16T10:33:40.715+09:00",
-          "active": true
-        }
-      ],
-      "id": "news-auto-20261111-5159a9",
-      "category": "reference"
-    },
-    {
-      "title": "【2026年最新】マイナ保険証と「資格確認書」の落とし穴！知らないと医療費の立て替えで30万円消える罠と手元確認",
-      "status": "new",
-      "severity": "low",
-      "detectedAt": "2026-11-16T10:33:40.715+09:00",
-      "publishedAt": "2026-11-15T18:10:54+09:00",
-      "lastMaterialUpdateAt": "2026-11-15T18:10:54+09:00",
-      "summary": "健康保険証が使えなくなる話を聞いたことはないだろうか。従来の健康保険証は2025年12月1日をもって有効期限が終了している。 ただし、有効期限切れの保険証をそのまま使える「暫定措置」が複数回にわたって延長されているため、現在の状況がわかり ...",
-      "dailyDiff": "2026-11-16の自動収集で新規検知。",
-      "reviewState": "unreviewed",
-      "tags": [
-        "自動収集"
-      ],
-      "publicVoices": [],
-      "factChecks": [],
-      "sources": [
-        {
-          "type": "media",
-          "label": "YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBBSW1pQnp5cU1BTTdmU3c0RXV4czFXeGxZZVRiRElHbnBqOGoxc2psZnBxMTNJTWNaV09Yd2Zsc2JhU0wxelJzbVllY1JQWS1KZmxsMWRwWS1GRHQt?oc=5",
-          "linkText": "報道記事を開く",
-          "publisher": "YouTube",
-          "publishedAt": "2026-11-15T18:10:54+09:00",
-          "verifiedAt": "2026-11-16T10:33:40.715+09:00",
-          "active": true
-        }
-      ],
-      "id": "news-auto-20261115-rbgbfu",
-      "category": "commentary",
-      "polarity": "negative"
-    },
-    {
-      "title": "【2026年11月】仕事中や通勤途中のけがは、マイナ保険証で受診しても健康保険は使えない。誤って使うと協会けんぽの負担分「7割」を返す手続きに。けがで受診すると届く「負傷原因」の照会は返送が必要 「健康保険か労災か」は自分で選べない？通勤中のケガで誤ってマイナ",
-      "status": "new",
-      "severity": "low",
-      "detectedAt": "2026-11-16T10:33:40.715+09:00",
-      "publishedAt": "2026-11-15T12:09:00+09:00",
-      "lastMaterialUpdateAt": "2026-11-15T12:09:00+09:00",
-      "summary": "歯を磨いた直後にコーヒーを飲んでいる、歯磨き後のうがいは念入りに——このどちらかに心当たりがある人は要注意です。歯磨きは一日の中で、お口の中がもっとも清潔になる瞬間。しかし実は磨いた“直後”の行動次第で、せっかくのケアがほとんど無駄になってしまうこと ...",
-      "dailyDiff": "2026-11-16の自動収集で新規検知。",
-      "reviewState": "unreviewed",
-      "tags": [
-        "自動収集"
-      ],
-      "publicVoices": [],
-      "factChecks": [],
-      "sources": [
-        {
-          "type": "media",
-          "label": "LIMO | くらしとお金の経済メディア",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9QM003MUN6QmI0UUJnckxocl9STE9weExvcnREb01vbUJhZkF0c2psMkJrMzFoUVhEMjVCSFhOd2xxNUd2WVBjZ3pOVWI?oc=5",
-          "linkText": "報道記事を開く",
-          "publisher": "LIMO | くらしとお金の経済メディア",
-          "publishedAt": "2026-11-15T12:09:00+09:00",
-          "verifiedAt": "2026-11-16T10:33:40.715+09:00",
-          "active": true
-        }
-      ],
-      "id": "news-auto-20261115-kg1paw",
-      "category": "commentary",
-      "polarity": "negative"
-    },
-    {
-      "title": "米住宅支援、世帯全員の市民権・在留資格確認へ HUDが最終規則（11/13）",
-      "status": "new",
-      "severity": "low",
-      "detectedAt": "2026-11-16T10:33:40.715+09:00",
-      "publishedAt": "2026-11-14T22:53:13+09:00",
-      "lastMaterialUpdateAt": "2026-11-14T22:53:13+09:00",
-      "summary": "米住宅都市開発省（HUD）は12日付の連邦官報に、連邦の住宅支援を受ける世帯について、年齢を問わず全員の米国市民権または支援対象となる在留資格の確認を求める最終規則を掲載した。施行日は12月14日。公営住宅や家賃補助のセクション8などが対象で、資格を ...",
-      "dailyDiff": "2026-11-16の自動収集で新規検知。",
-      "reviewState": "unreviewed",
-      "tags": [
-        "自動収集"
-      ],
-      "publicVoices": [],
-      "factChecks": [],
-      "sources": [
-        {
-          "type": "media",
-          "label": "LALALA USA",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9xRTUtbHlJTzhqSlFpUFVyVHo1SHd6c3MzX3FjSnFqT1ZMV3NfWE5mc3RtTG5PblA2Q0ZGdDFyU0NNY3BBREVJMEZuRTA?oc=5",
-          "linkText": "報道記事を開く",
-          "publisher": "LALALA USA",
-          "publishedAt": "2026-11-14T22:53:13+09:00",
-          "verifiedAt": "2026-11-16T10:33:40.715+09:00",
-          "active": true
-        }
-      ],
-      "id": "news-auto-20261114-60o5af",
-      "category": "commentary",
-      "polarity": "neutral"
-    },
-    {
-      "title": "大量・重要な個人情報の漏洩・流出から国民を守るために－－「ＡＩ攻撃」の多発に対応した個人情報保護政策への転換を",
-      "status": "new",
-      "severity": "medium",
-      "detectedAt": "2026-11-16T10:33:40.715+09:00",
-      "publishedAt": "2026-11-14T14:31:01+09:00",
-      "lastMaterialUpdateAt": "2026-11-14T14:31:01+09:00",
-      "summary": "先の特別国会で、経済界の要求に従い改悪された個人情報保護法は、これまで本人同意が必要だった病歴など要配慮個人情報を、ＡＩ開発の学習などに本人同意なく「利活用」することを認めた。個人の機微にわたる情報が流出すればいっそう深刻な権利侵害をもたらすものであり、実施を中止すべきである。",
-      "dailyDiff": "2026-11-16の自動収集で新規検知。",
-      "reviewState": "unreviewed",
-      "tags": [
-        "自動収集"
-      ],
-      "publicVoices": [],
-      "factChecks": [],
-      "sources": [
-        {
-          "type": "media",
-          "label": "日本共産党",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zNXBwNXVPa2xXaWdLR3Q5em9MalhueEhpa2w4OXIyVkhzWmRoSXRMZ1I2R2Y5cWFrVWNWTk5ZZmk4R3hiTFlGSzM4amtOVzBBTTFHaHdR?oc=5",
-          "linkText": "報道記事を開く",
-          "publisher": "日本共産党",
-          "publishedAt": "2026-11-14T14:31:01+09:00",
-          "verifiedAt": "2026-11-16T10:33:40.715+09:00",
-          "active": true
-        }
-      ],
-      "id": "news-auto-20261114-4tos4a",
-      "category": "commentary",
-      "polarity": "positive"
+      "dailyDiff": "11/30朝：新規記録。JVNで11/27公表を確認。Yahoo!ニュース転載記事のコメントは6件（11/30朝時点）で、有意な反応量は確認できず。",
+      "reviewState": "reviewed"
     },
     {
       "title": "上野大臣会見概要",
@@ -5671,7 +5576,7 @@
       "detectedAt": "2026-11-29T11:47:07.283+09:00",
       "publishedAt": "2026-11-27T20:27:57+09:00",
       "lastMaterialUpdateAt": "2026-11-27T20:27:57+09:00",
-      "summary": "～資格確認端末の内蔵による省スペース化と独自の保守サービスで、医療現場の安定運用を支援～ SB C&amp;S株式会社（本社：東京都港区、代表取締役社長 兼 CEO：草川 和哉、以下「SB C&amp;S」）は、パナソニック ...",
+      "summary": "～資格確認端末の内蔵による省スペース化と独自の保守サービスで、医療現場の安定運用を支援～ SB C&S株式会社（本社：東京都港区、代表取締役社長 兼 CEO：草川 和哉、以下「SB C&S」）は、パナソニック ...",
       "dailyDiff": "2026-11-29の自動収集で新規検知。",
       "reviewState": "unreviewed",
       "tags": [
@@ -5756,6 +5661,99 @@
       "id": "news-auto-20261127-jdwssg",
       "category": "commentary",
       "polarity": "neutral"
+    },
+    {
+      "title": "あなたの命を守るマイナ救急（20秒）",
+      "status": "new",
+      "severity": "low",
+      "detectedAt": "2026-11-30T12:08:20.267+09:00",
+      "publishedAt": "2026-11-30T01:10:53.000Z",
+      "lastMaterialUpdateAt": "2026-11-30T01:10:53.000Z",
+      "summary": "本文未取得。出典を参照してください。",
+      "dailyDiff": "2026-11-30の自動収集で新規検知。",
+      "reviewState": "unreviewed",
+      "tags": [
+        "自動収集",
+        "広報候補"
+      ],
+      "publicVoices": [],
+      "factChecks": [],
+      "sources": [
+        {
+          "type": "media",
+          "label": "政府広報オンライン",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJclBqTkFqbmJGSDhKWE10NXBGaFp3OTlDcnVTY2EyT1JORlBjcWJpRDVQYjFZdm9wUnNzUXVnN1dlV19ETWE0SnlHUWt1VDA0SkMxN2tIeXgzMFF6OFRPX1hpSjVtOTlXNDdxXzI4SmthVExLbThTTUhyMA?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "政府広報オンライン",
+          "publishedAt": "2026-11-30T01:10:53.000Z",
+          "verifiedAt": "2026-11-30T12:08:20.267+09:00",
+          "active": true
+        }
+      ],
+      "id": "news-auto-20261130-ekoph0",
+      "category": "other"
+    },
+    {
+      "title": "マイナ救急タグ",
+      "status": "new",
+      "severity": "low",
+      "detectedAt": "2026-11-30T12:08:20.267+09:00",
+      "publishedAt": "2026-11-30T01:10:53.000Z",
+      "lastMaterialUpdateAt": "2026-11-30T01:10:53.000Z",
+      "summary": "本文未取得。出典を参照してください。",
+      "dailyDiff": "2026-11-30の自動収集で新規検知。",
+      "reviewState": "unreviewed",
+      "tags": [
+        "自動収集",
+        "広報候補"
+      ],
+      "publicVoices": [],
+      "factChecks": [],
+      "sources": [
+        {
+          "type": "media",
+          "label": "政府広報オンライン",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNmFmLUVZR192ZXU1dngzeC1hMDFMUTlwdUdtUWlkdWRUa2VWUVdxZXhSZVNNUWxpZXViVlBlQS00eTBlREhPckJqUlpJaDZxYXEtTDI3SGU1TW1qYzdWQ1BwWUFfQkRPVUNkNTVReUpXZGFpU0FpamVQMFFQbkk4eHJ4LVZ6QQ?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "政府広報オンライン",
+          "publishedAt": "2026-11-30T01:10:53.000Z",
+          "verifiedAt": "2026-11-30T12:08:20.267+09:00",
+          "active": true
+        }
+      ],
+      "id": "news-auto-20261130-negh3i",
+      "category": "other"
+    },
+    {
+      "title": "8月から“紙”の保険証は使用不可に マイナ保険証のトラブルはいまも 病院は心配｢期限切れのもので受診することが多いと…｣",
+      "status": "new",
+      "severity": "low",
+      "detectedAt": "2026-11-30T12:08:20.267+09:00",
+      "publishedAt": "2026-11-26T18:33:23.000Z",
+      "lastMaterialUpdateAt": "2026-11-26T18:33:23.000Z",
+      "summary": "本文未取得。出典を参照してください。",
+      "dailyDiff": "2026-11-30の自動収集で新規検知。",
+      "reviewState": "unreviewed",
+      "tags": [
+        "自動収集"
+      ],
+      "publicVoices": [],
+      "factChecks": [],
+      "sources": [
+        {
+          "type": "media",
+          "label": "TBS NEWS DIG",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1seDVVSDJZT2Y3dGZhdldwTVVhTUxQWUFrWXBjaVZ1ZE54d2s5ZGZvOG1LRF96MDVmQUVJYU5VOThJdkFMYnpBN2JtbWlJTEZySUNJU1E4eXVmUGRibWhj?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "TBS NEWS DIG",
+          "publishedAt": "2026-11-26T18:33:23.000Z",
+          "verifiedAt": "2026-11-30T12:08:20.267+09:00",
+          "active": true
+        }
+      ],
+      "id": "news-auto-20261126-7dt5h",
+      "category": "commentary",
+      "polarity": "negative"
     }
   ],
   "incidents": [
@@ -5967,7 +5965,7 @@
       "medicalImpact": "利用登録・認証導線に影響。オンライン資格確認自体への波及は確認されていない。",
       "officialStatus": "全面解消の明示なし。",
       "cyberAttack": false,
-      "dailyDiff": "11/27朝：検索で続報を確認できず。",
+      "dailyDiff": "11/30朝：認証／ログインの新規不具合報告は確認できず。11/27のJVN公表（脆弱性）は別案件として記録。",
       "sources": [
         {
           "type": "media",
@@ -6153,16 +6151,16 @@
       "publishedAt": "2026-09-03T08:07:00+09:00",
       "affectedCount": null,
       "affectedCountNote": "マイナポータル経由の旅券申請利用者、医療系API利用事業者",
-      "symptoms": "【完了】9〜10月の旅券申請停止・各API計画メンテナンス、11/7〜8・11/15・11/16・11/17・11/21〜23・11/22・11/24〜25・11/25夜（GビズIDメンテナンス）・11/27未明の各API停止（障害告知なし）。【予定】電子申請等情報受取等API・電子申請等API：12/12（土）22:00〜12/13（日）8:30。自己情報取得API：12/1（火）21:30〜12/2（水）8:00（一部の取得先からは取得可能な場合あり）、12/5（土）9:00〜12/7（月）0:00と12/19（土）0:00〜12/21（月）0:00（戸籍関係情報が取得不可）、12/20（日）0:00〜8:00、12/28（月）23:00〜12/29（火）8:00、1/9（土）21:00〜1/10（日）8:00。医療保険情報取得・PMH情報連携・利用者登録等・属性連携設定API：12/20 0:00〜8:00、12/28〜29、1/9〜10（いずれも初回利用時のみ不可）。PMH情報連携APIはさらに12/20（日）・12/27（日）の9:00〜17:00に予防接種情報が取得不可。健康保険証利用登録API：12/20 0:00〜8:00・12/28〜29は初回利用時のみ不可、1/9〜10は注記なし。法人設立・社会保険/税・在留の申請APIは今後の予定なし。",
+      "symptoms": "【完了】9〜10月の旅券申請停止・各API計画メンテナンス、11/7〜8・11/15・11/16・11/17・11/21〜23・11/22・11/24〜25・11/25夜（GビズIDメンテナンス）・11/27未明の各API停止（障害告知なし）。【予定】マイナポータル（マイナアプリ）経由の旅券オンライン申請：12/1（火）0:00〜2:30、12/5（土）4:00〜12/6（日）24:00、12/11（金）0:00〜4:00、12/18（金）18:00〜12/20（日）24:00、12/28（月）23:00〜12/29（火）8:00（石川県・奈良県の案内、11/26更新。12/1枠は奈良県のみ掲載）。電子申請等情報受取等API・電子申請等API：12/12（土）22:00〜12/13（日）8:30。自己情報取得API：12/1（火）21:30〜12/2（水）8:00（一部の取得先からは取得可能な場合あり）、12/5（土）9:00〜12/7（月）0:00と12/19（土）0:00〜12/21（月）0:00（戸籍関係情報が取得不可）、12/20（日）0:00〜8:00、12/28（月）23:00〜12/29（火）8:00、1/9（土）21:00〜1/10（日）8:00。医療保険情報取得・PMH情報連携・利用者登録等・属性連携設定API：12/20 0:00〜8:00、12/28〜29、1/9〜10（いずれも初回利用時のみ不可）。PMH情報連携APIはさらに12/20（日）・12/27（日）の9:00〜17:00に予防接種情報が取得不可。健康保険証利用登録API：12/20 0:00〜8:00・12/28〜29は初回利用時のみ不可、1/9〜10は注記なし。法人設立・社会保険/税・在留の申請APIは今後の予定なし。",
       "cause": "事前公表済みの計画メンテナンス。",
       "medicalImpact": "オンライン資格確認そのものの全国停止ではない。医療系APIは初回利用時のみの制限。",
       "officialStatus": "外務省・デジタル庁が事前公表済み。",
       "cyberAttack": false,
-      "summary": "11月の停止枠は11/27未明の電子申請等API（0:00〜6:00）・電子申請等情報受取等API（0:00〜4:00）を最後にすべて予定時刻を過ぎ、開発者サイトの稼働状況は「正常に稼働しております」で障害告知は出ていない。12月以降は12/1〜2の自己情報取得API、12/5〜7・12/19〜21の戸籍関係情報取得不可、12/12〜13の電子申請系API、12/20・12/28〜29・1/9〜10の医療系を含む複数API停止、12/20・12/27日中のPMH予防接種情報の取得不可が公告されている。",
-      "whatIsNew": "開発者サイトが11/25に更新。(1)11/27の電子申請等APIの停止時間が0:00〜6:00と記載（前回記録の1:00〜5:00から変更）、(2)PMH情報連携APIで12/27（日）9:00〜17:00に予防接種情報が取得できない枠が新たに掲載、(3)健康保険証利用登録APIは12/20・12/28〜29が「初回利用時のみ利用できません」と記載された（前回記録では利用不可）。1/9〜10は注記なし。",
+      "summary": "12月はマイナポータル経由の旅券オンライン申請が12/1未明・12/5〜6・12/11未明・12/18夕〜20・12/28〜29に停止すると、石川県・奈良県が11/26に案内（理由は石川県によると法務省・デジタル庁のシステムメンテナンス）。APIは12/1〜2の自己情報取得API、12/5〜7・12/19〜21の戸籍関係情報取得不可、12/12〜13の電子申請系API、12/20・12/28〜29・1/9〜10の医療系を含む複数API停止、12/20・12/27日中のPMH予防接種情報の取得不可が公告されている。開発者サイトの稼働状況は「正常に稼働しております」で障害告知なし。",
+      "whatIsNew": "11/30朝：12月の旅券オンライン申請の停止期間（5枠）を石川県・奈良県の旅券ページ（いずれも11/26更新）で確認。石川県は停止中は申請状況の確認もできないと記載、奈良県は12/1・12/11の枠は確認不可、他の枠は「やること」で確認可（補正の再申請は不可）と記載。外務省の旅券ページは取得できず（403）、外務省掲載の日程は未確認。開発者サイトは11/25更新のまま変更なし。",
       "audience": "マイナポータルで旅券申請する利用者、医療系API利用事業者",
-      "lastMaterialUpdateAt": "2026-11-26T08:00:00+09:00",
-      "dailyDiff": "11/27朝：開発者サイトは11/25更新のまま変更なし（稼働状況「正常」、障害告知なし）。11/25夜のGビズIDメンテナンス（法人設立・社会保険/税申請API、20:00〜21:30）と11/27未明の電子申請系APIの枠は予定時刻を経過。次は12/1（火）21:30〜の自己情報取得API。外務省の旅券ページは検索で10/9付以降の新規の停止告知を確認できず。",
+      "lastMaterialUpdateAt": "2026-11-30T08:00:00+09:00",
+      "dailyDiff": "11/30朝：12月の旅券オンライン申請停止（12/1 0:00〜2:30、12/5 4:00〜12/6 24:00、12/11 0:00〜4:00、12/18 18:00〜12/20 24:00、12/28 23:00〜12/29 8:00）を自治体の案内で新たに確認（重要更新）。開発者サイトは11/25更新のまま変更なし、障害告知なし。次は12/1（火）未明の旅券申請停止と同日21:30〜の自己情報取得API。",
       "tags": [
         "計画停止",
         "障害ではない",
@@ -6176,8 +6174,13 @@
       "quantitativeMetrics": [
         {
           "label": "次回の停止",
-          "value": "12/1（火）21:30〜12/2（水）8:00 自己情報取得API",
-          "note": "一部の取得先からは取得可能な場合あり。11/27未明の電子申請系APIの枠は経過"
+          "value": "12/1（火）0:00〜2:30 旅券オンライン申請 ／ 12/1（火）21:30〜12/2（水）8:00 自己情報取得API",
+          "note": "旅券の12/1枠は奈良県の案内のみに掲載"
+        },
+        {
+          "label": "旅券オンライン申請の停止（12月）",
+          "value": "12/1 0:00〜2:30 ／ 12/5 4:00〜12/6 24:00 ／ 12/11 0:00〜4:00 ／ 12/18 18:00〜12/20 24:00 ／ 12/28 23:00〜12/29 8:00",
+          "note": "石川県・奈良県の案内（11/26更新）。外務省ページは未確認"
         },
         {
           "label": "電子申請等API・電子申請等情報受取等API",
@@ -6224,6 +6227,11 @@
           "claim": "12/20や1/9〜10はマイナ保険証で受診できなくなる",
           "assessment": "scope_separation",
           "explanation": "停止するのは健康保険証の「利用登録」API等で、医療機関でのオンライン資格確認そのものの停止は公告されていない。医療保険情報取得APIは初回利用時のみ不可。"
+        },
+        {
+          "claim": "旅券のオンライン申請停止中は申請状況も一切確認できない",
+          "assessment": "scope_separation",
+          "explanation": "石川県は停止期間中は申請状況の確認もできないと案内。奈良県は12/1・12/11の枠は確認不可、12/5〜6・12/18〜20・12/28〜29は「やること」で確認可（補正のための再申請は不可）と案内しており、自治体で記載が異なる。"
         }
       ],
       "sources": [
@@ -6242,7 +6250,7 @@
           "url": "https://developers.digital.go.jp/documents/mynaportal-api/maintenance/",
           "linkText": "一次情報を開く",
           "publisher": "デジタル庁",
-          "verifiedAt": "2026-11-27T08:00:00+09:00",
+          "verifiedAt": "2026-11-30T08:00:00+09:00",
           "active": true
         },
         {
@@ -6252,6 +6260,26 @@
           "linkText": "一次情報を開く",
           "publisher": "成田市",
           "verifiedAt": "2026-11-11T08:00:00+09:00",
+          "active": true
+        },
+        {
+          "type": "primary",
+          "label": "石川県 旅券（パスポート）申請の案内（12月のオンライン申請停止期間、11/26更新）",
+          "url": "https://www.pref.ishikawa.lg.jp/kokusai/passport/passport.html",
+          "linkText": "一次情報を開く",
+          "publisher": "石川県",
+          "publishedAt": "2026-11-26T00:00:00+09:00",
+          "verifiedAt": "2026-11-30T08:00:00+09:00",
+          "active": true
+        },
+        {
+          "type": "primary",
+          "label": "奈良県 旅券事務所（パスポートのオンライン申請停止のお知らせ、11/26更新）",
+          "url": "https://www.pref.nara.lg.jp/n013/18114.html",
+          "linkText": "一次情報を開く",
+          "publisher": "奈良県",
+          "publishedAt": "2026-11-26T00:00:00+09:00",
+          "verifiedAt": "2026-11-30T08:00:00+09:00",
           "active": true
         }
       ],
@@ -6266,7 +6294,7 @@
       "status": "attention",
       "severity": "high",
       "publishedAt": "2026-09-02T00:00:00+09:00",
-      "lastMaterialUpdateAt": "2026-11-29T11:47:07.283+09:00",
+      "lastMaterialUpdateAt": "2026-11-30T12:08:20.267+09:00",
       "affectedCount": null,
       "affectedCountNote": "2026年度：カード更新590万件超・電子証明書更新1,430万件超の見込み",
       "symptoms": "立川市は待ち時間「60分以上」が多いと明記。姫路市はコールセンター電話がつながりにくい状態が継続。2016年度から本格交付した初回更新需要が集中している。",
@@ -6278,7 +6306,7 @@
       "summary": "2026年度はカード更新590万件超・電子証明書更新1,430万件超が見込まれる大規模更新ラッシュ年度。全国的に窓口の混雑が継続している。立川市は「60分以上待つことが多い」と明記。",
       "whatIsNew": "一宮市が10/7更新のページで、12/1から電子証明書の更新を予約制（電話・WEB）にすると案内した。12月以降に対象者が増えるためとしており、更新ラッシュへの対応が特別窓口（10/7開設）に続き予約制へ進んだ。",
       "audience": "電子証明書の更新期限を迎える保有者、自治体窓口",
-      "dailyDiff": "独立媒体10件の追加報道を自動検知（2026-11-29）。",
+      "dailyDiff": "独立媒体10件の追加報道を自動検知（2026-11-30）。",
       "tags": [
         "窓口混雑",
         "電子証明書更新",
@@ -6433,7 +6461,7 @@
           "linkText": "報道記事を開く",
           "publisher": "DXマガジン",
           "publishedAt": "2026-11-17T17:52:06+09:00",
-          "verifiedAt": "2026-11-29T11:47:07.283+09:00",
+          "verifiedAt": "2026-11-30T12:08:20.267+09:00",
           "active": true,
           "note": "自動収集"
         },
@@ -6444,7 +6472,18 @@
           "linkText": "報道記事を開く",
           "publisher": "燕市",
           "publishedAt": "2026-11-16T17:00:00+09:00",
-          "verifiedAt": "2026-11-29T11:47:07.283+09:00",
+          "verifiedAt": "2026-11-30T12:08:20.267+09:00",
+          "active": true,
+          "note": "自動収集"
+        },
+        {
+          "type": "media",
+          "label": "新潟市",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRk5IWXpjZHJqN24zcTh4SFZ0dmxPVk01bE9LN1VSOG8xX1kwcl96WmtMLTJLeEFWWWE0YU50Q0lNTTB4SnNRRkQwLXV1VVBuMmI3ZGY1N1Q4NERjVkxiRUlSMENxeS1CbkZoOTNEWHRpaG1NZVlnaFp5RDZ3ZmZpc0lzRkJNTkU?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "新潟市",
+          "publishedAt": "2026-11-25T08:00:00.000Z",
+          "verifiedAt": "2026-11-30T12:08:20.267+09:00",
           "active": true,
           "note": "自動収集"
         },
@@ -6455,7 +6494,7 @@
           "linkText": "報道記事を開く",
           "publisher": "岩出市",
           "publishedAt": "2026-11-24T08:00:00.000Z",
-          "verifiedAt": "2026-11-29T11:47:07.283+09:00",
+          "verifiedAt": "2026-11-30T12:08:20.267+09:00",
           "active": true,
           "note": "自動収集"
         },
@@ -6466,7 +6505,7 @@
           "linkText": "報道記事を開く",
           "publisher": "広島市公式ウェブサイト",
           "publishedAt": "2026-11-12T08:00:00.000Z",
-          "verifiedAt": "2026-11-29T11:47:07.283+09:00",
+          "verifiedAt": "2026-11-30T12:08:20.267+09:00",
           "active": true,
           "note": "自動収集"
         },
@@ -6477,7 +6516,7 @@
           "linkText": "報道記事を開く",
           "publisher": "沼津市ホームページ",
           "publishedAt": "2026-11-10T08:00:00.000Z",
-          "verifiedAt": "2026-11-29T11:47:07.283+09:00",
+          "verifiedAt": "2026-11-30T12:08:20.267+09:00",
           "active": true,
           "note": "自動収集"
         },
@@ -6488,7 +6527,7 @@
           "linkText": "報道記事を開く",
           "publisher": "堺市",
           "publishedAt": "2026-11-20T08:00:00.000Z",
-          "verifiedAt": "2026-11-29T11:47:07.283+09:00",
+          "verifiedAt": "2026-11-30T12:08:20.267+09:00",
           "active": true,
           "note": "自動収集"
         },
@@ -6499,7 +6538,7 @@
           "linkText": "報道記事を開く",
           "publisher": "尾道市",
           "publishedAt": "2026-11-17T08:00:00.000Z",
-          "verifiedAt": "2026-11-29T11:47:07.283+09:00",
+          "verifiedAt": "2026-11-30T12:08:20.267+09:00",
           "active": true,
           "note": "自動収集"
         },
@@ -6510,7 +6549,7 @@
           "linkText": "報道記事を開く",
           "publisher": "www.city.ome.tokyo.jp",
           "publishedAt": "2026-11-16T08:00:00.000Z",
-          "verifiedAt": "2026-11-29T11:47:07.283+09:00",
+          "verifiedAt": "2026-11-30T12:08:20.267+09:00",
           "active": true,
           "note": "自動収集"
         },
@@ -6521,18 +6560,7 @@
           "linkText": "報道記事を開く",
           "publisher": "伊東市",
           "publishedAt": "2026-11-16T08:00:00.000Z",
-          "verifiedAt": "2026-11-29T11:47:07.283+09:00",
-          "active": true,
-          "note": "自動収集"
-        },
-        {
-          "type": "media",
-          "label": "新潟市",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZWY1SGF4RmxxaFF5RE1MWG5FNVlCRXZfV1VLTDlLQmgwTF9KSnM4RVVRYzl2dWhMTG95TTQybmZtTG5kcU8tUkdvakRPZVhSVUVNSElJSVp4MTh6c3JqRFcyX1RzN2t5N1hzUmg2d190QVBWQ2JORGlGQV85WDEyR0lyZ25XVWhk?oc=5",
-          "linkText": "報道記事を開く",
-          "publisher": "新潟市",
-          "publishedAt": "2026-11-13T08:00:00.000Z",
-          "verifiedAt": "2026-11-29T11:47:07.283+09:00",
+          "verifiedAt": "2026-11-30T12:08:20.267+09:00",
           "active": true,
           "note": "自動収集"
         }
@@ -8427,7 +8455,7 @@
       "summary": "美容医療大手のSBCメディカルグループは11/19、外部の第三者のサイバー攻撃で顧客の個人情報が不正に取得されたと公表した（11/16に確認）。対象者数は日本語の第1報で1,030,349人、親会社IRで1,624,000人と記載に差がある。電子カルテの取得は確認されていないとしている。",
       "whatIsNew": "11/24朝の検索で新規記録。公式サイトの第1報と親会社IRのお知らせの内容を検索結果で確認（公式ページは自動取得で403のため本文の直接精読はできていない）。",
       "audience": "医療機関の情報セキュリティ担当、患者・利用者向け問い合わせ窓口",
-      "dailyDiff": "11/27朝：検索で続報を確認できず。",
+      "dailyDiff": "11/30朝：第2報以降の公表（原因・補償）は検索で確認できず。",
       "tags": [
         "サイバー攻撃",
         "不正アクセス",
@@ -8516,7 +8544,7 @@
       "summary": "横浜市は、医療費助成（小児・ひとり親・重度障害者）の医療証をマイナ保険証で利用した際、一部のレセプトコンピュータで自己負担額が本来の0円ではなく3割（または2割・1割）と表示される事例を案内ページに掲載している（最終更新11/2）。原因はデジタル庁の仕様変更時の市町村への周知不足と説明し、データ修正を調整中。当面は医療機関に手入力での0円修正を求め、住民には紙の医療証の持参を呼びかけている。",
       "whatIsNew": "11/26朝の検索で新規記録。市の案内ページ（最終更新2026年11月2日）で確認。前回までの更新では未記録だった。原因がデジタル庁側の仕様変更とされているため、他の自治体でも同様の表示が起きているかは未確認。",
       "audience": "医療費助成の受給者と家族、医療機関・薬局の受付、自治体の医療費助成担当、問い合わせ窓口",
-      "dailyDiff": "11/27朝：市の案内ページの更新・データ修正完了の告知は検索で確認できず。他自治体での同様の告知も確認できず。",
+      "dailyDiff": "11/30朝：横浜市・他自治体での同種の案内の追加は検索で確認できず。",
       "tags": [
         "医療費助成",
         "自己負担額",
@@ -8969,7 +8997,7 @@
           "active": true
         }
       ],
-      "dailyDiff": "11/27朝：検索で続報を確認できず。",
+      "dailyDiff": "11/30朝：新たな公式対応・主要媒体の続報は検索で確認できず。",
       "reviewState": "reviewed"
     },
     {
@@ -9102,7 +9130,7 @@
         "pr-misinfo-campaign-20261112",
         "pr-moj-love-20260821"
       ],
-      "dailyDiff": "11/27朝：11/26以降の新たな答弁・撤回表明・ドラマ本編公開は検索で確認できず。国会会議録は未確認。",
+      "dailyDiff": "11/30朝：11/27以降、政府側の新たな公式対応（掲載取りやめ・費用公表等）は検索で確認できず。11/27の厚労大臣会見で関連の質問があったとするX投稿はあるが、会見記録で未確認のため記載しない。",
       "reviewState": "reviewed"
     }
   ],
@@ -9137,6 +9165,11 @@
     }
   ],
   "archive": [
+    {
+      "date": "2026-11-29",
+      "title": "日次レポート",
+      "dataPath": "archive/2026-11-29.json"
+    },
     {
       "date": "2026-11-28",
       "title": "日次レポート",
@@ -9841,6 +9874,36 @@
       "relatedId": "news-kyoto-point-lawsuit-20261125"
     },
     {
+      "date": "2026-11-27",
+      "title": "JVNがマイナアプリの脆弱性3件を公表",
+      "description": "JVN#19729125。Ver2026.11.0より前が対象、最新版への更新で対処。",
+      "relatedId": "news-myna-app-jvn-20261127"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "旅券オンライン申請が停止（計画）",
+      "description": "12/1 0:00〜2:30。マイナポータル経由の旅券オンライン申請（奈良県の案内）。",
+      "relatedId": "incident-planned-outage-20260904"
+    },
+    {
+      "date": "2026-12-05",
+      "title": "旅券オンライン申請が停止（計画）",
+      "description": "12/5 4:00〜12/6 24:00。マイナポータル経由の旅券オンライン申請（石川県・奈良県の案内）。",
+      "relatedId": "incident-planned-outage-20260904"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "旅券オンライン申請が停止（計画）",
+      "description": "12/11 0:00〜4:00。マイナポータル経由の旅券オンライン申請（石川県・奈良県の案内）。",
+      "relatedId": "incident-planned-outage-20260904"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "旅券オンライン申請が停止（計画）",
+      "description": "12/18 18:00〜12/20 24:00。マイナポータル経由の旅券オンライン申請（石川県・奈良県の案内）。",
+      "relatedId": "incident-planned-outage-20260904"
+    },
+    {
       "date": "2026-12-20",
       "title": "医療系を含む複数APIが停止（計画）",
       "description": "12/20 0:00〜8:00。医療保険情報取得・PMH・利用者登録等・健康保険証利用登録・属性連携設定は初回利用時のみ不可、自己情報取得APIは停止。同日9:00〜17:00はPMHで予防接種情報が取得不可。",
@@ -9856,6 +9919,12 @@
       "date": "2026-12-28",
       "title": "医療系を含む複数APIが停止（計画）",
       "description": "12/28 23:00〜12/29 8:00。医療保険情報取得・PMH・健康保険証利用登録等は初回利用時のみ不可、自己情報取得APIは停止。",
+      "relatedId": "incident-planned-outage-20260904"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "旅券オンライン申請が停止（計画）",
+      "description": "12/28 23:00〜12/29 8:00。マイナポータル経由の旅券オンライン申請（石川県・奈良県の案内）。",
       "relatedId": "incident-planned-outage-20260904"
     },
     {
