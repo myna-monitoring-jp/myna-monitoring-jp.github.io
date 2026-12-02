@@ -1,7 +1,7 @@
 {
   "dataset": "live",
-  "generatedAt": "2026-12-01T19:22:58.907+09:00",
-  "reportDate": "2026-12-01",
+  "generatedAt": "2026-12-03T02:14:19.902+09:00",
+  "reportDate": "2026-12-03",
   "settings": {
     "dashboardQuietDays": 7,
     "newItemHours": 48,
@@ -10,7 +10,7 @@
   },
   "dataUpdate": {
     "state": "ok",
-    "lastSuccessfulUpdateAt": "2026-12-01T19:22:58.907+09:00"
+    "lastSuccessfulUpdateAt": "2026-12-03T02:14:19.902+09:00"
   },
   "headline": {
     "title": "今日の全体像",
@@ -181,7 +181,7 @@
       "summary": "デジタル庁は10/26、国家資格等のオンライン・デジタル化のページで「医師」「歯科医師」「薬剤師」「保健師」「助産師」「看護師」「医師臨床研修修了者」「歯科医師臨床研修修了者」「医師少数区域経験認定医師」の情報を更新した。同日、厚生労働省も「薬剤師免許に関するオンライン申請手続きのご案内」を新着に掲載した。厚労省ページは、マイナポータルを用いたオンライン手続きと、手続き後にマイナポータルでデジタル資格証を表示できること、マイナンバーカードを持たない外国籍の人は書面手続きとなることを案内している。",
       "whatIsNew": "10/26夕の確認で新規記録。デジタル庁・厚労省とも10/26付の更新。厚労省ページの本文から、既に免許を持つ人の初期設定（マイナポータルとの紐付け）が10/26から可能になったと読めるが、取得時に本文の一部が文字化けしており、開始日は確定できていない。",
       "audience": "医師・歯科医師・薬剤師・看護職など医療系国家資格の保有者・取得予定者、医療機関の人事担当",
-      "dailyDiff": "12/1朝：検索で続報を確認できず。",
+      "dailyDiff": "12/2朝：デジタル庁が12/1、「国家資格等のオンライン・デジタル化」の手続可能な資格に「管理栄養士」を追加（https://www.digital.go.jp/policies/government-certification）。対象資格の追加のみのため重要更新扱いにしない。",
       "tags": [
         "国家資格",
         "マイナポータル",
@@ -1106,11 +1106,11 @@
       "severity": "medium",
       "detectedAt": "2026-09-01T14:00:00+09:00",
       "publishedAt": "2026-09-01T14:00:00+09:00",
-      "lastMaterialUpdateAt": "2026-12-01T19:22:58.907+09:00",
+      "lastMaterialUpdateAt": "2026-12-03T02:14:19.902+09:00",
       "summary": "第214回社会保障審議会医療保険部会（ペーパーレス）の開催案内。関連して、マイナ保険証の受付に使う第2世代（次期）顔認証付きカードリーダーの販売が2026年度から順次始まったことが部会資料で示されている。",
       "whatIsNew": "部会の開催が公表された。",
       "audience": "医療機関、医療システムベンダー",
-      "dailyDiff": "独立媒体3件の追加報道を自動検知（2026-12-01）。",
+      "dailyDiff": "独立媒体3件の追加報道を自動検知（2026-12-03）。",
       "tags": [
         "審議会",
         "顔認証付きカードリーダー"
@@ -1143,7 +1143,7 @@
           "linkText": "報道記事を開く",
           "publisher": "ASCII.jp",
           "publishedAt": "2026-11-27T20:27:57+09:00",
-          "verifiedAt": "2026-12-01T19:22:58.907+09:00",
+          "verifiedAt": "2026-12-03T02:14:19.902+09:00",
           "active": true,
           "note": "自動収集"
         },
@@ -1154,7 +1154,7 @@
           "linkText": "報道記事を開く",
           "publisher": "Infoseek",
           "publishedAt": "2026-11-27T13:15:24+09:00",
-          "verifiedAt": "2026-12-01T19:22:58.907+09:00",
+          "verifiedAt": "2026-12-03T02:14:19.902+09:00",
           "active": true,
           "note": "自動収集"
         },
@@ -1165,7 +1165,7 @@
           "linkText": "報道記事を開く",
           "publisher": "PR TIMES",
           "publishedAt": "2026-11-27T11:00:02+09:00",
-          "verifiedAt": "2026-12-01T19:22:58.907+09:00",
+          "verifiedAt": "2026-12-03T02:14:19.902+09:00",
           "active": true,
           "note": "自動収集"
         }
@@ -2696,7 +2696,7 @@
           "active": true
         }
       ],
-      "dailyDiff": "12/1朝：デジタル庁が11/30に公式発表（重要更新）。11/19修正版提供・11/25強制アップデート、旧アプリ利用者に手動更新を要請。共同通信配信のYahoo!ニュース記事のコメントは8件・1件（12/1朝時点）で、有意な反応量は確認できず。",
+      "dailyDiff": "12/2朝：検索で続報（被害の報告・追加の公表）を確認できず。",
       "relatedIds": [
         "news-digital-phishing-20261130",
         "news-myna-app-auth-20260827"
@@ -2773,7 +2773,7 @@
         "news-myna-app-jvn-20261127",
         "incident-cert-renewal-congestion-20260902"
       ],
-      "dailyDiff": "12/1朝：新規記録。Yahoo!ニュース転載記事のコメントは7件（12/1朝時点）で、有意な反応量は確認できず。",
+      "dailyDiff": "12/2朝：検索で続報（被害件数・追加の注意喚起）を確認できず。",
       "reviewState": "reviewed"
     },
     {
@@ -2838,67 +2838,6 @@
       ],
       "dailyDiff": "12/1朝：新規記録。",
       "reviewState": "reviewed"
-    },
-    {
-      "title": "電子証明書の有効期限到達に伴う更新",
-      "status": "new",
-      "severity": "low",
-      "detectedAt": "2026-11-18T12:18:43.871+09:00",
-      "publishedAt": "2026-11-12T08:00:00.000Z",
-      "lastMaterialUpdateAt": "2026-11-12T08:00:00.000Z",
-      "summary": "本文未取得。出典を参照してください。",
-      "dailyDiff": "2026-11-18の自動収集で新規検知。",
-      "reviewState": "unreviewed",
-      "tags": [
-        "自動収集"
-      ],
-      "publicVoices": [],
-      "factChecks": [],
-      "sources": [
-        {
-          "type": "media",
-          "label": "広島市公式ウェブサイト",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMjBSTE5vajhrdUx5Q0hBajNQOGg3MkxDc3BjYUtKMjZJbkdueUhHaGI1dHhPX1ZVVjRYcDlxY2tOTjNLTTFsN0RuaV92a2VFaUUzbzhwSVJNcm1NRGFJTzhOTjBmN1drNnZvQXpxNlY4S0tIU3J3X2JZa3FuMk9YTw?oc=5",
-          "linkText": "報道記事を開く",
-          "publisher": "広島市公式ウェブサイト",
-          "publishedAt": "2026-11-12T08:00:00.000Z",
-          "verifiedAt": "2026-11-18T12:18:43.871+09:00",
-          "active": true
-        }
-      ],
-      "id": "news-auto-20261112-u7s32",
-      "category": "commentary",
-      "polarity": "neutral"
-    },
-    {
-      "title": "「マイナンバーカードの更新」と「電子証明書の更新」",
-      "status": "new",
-      "severity": "low",
-      "detectedAt": "2026-11-18T12:18:43.871+09:00",
-      "publishedAt": "2026-10-29T07:00:00.000Z",
-      "lastMaterialUpdateAt": "2026-10-29T07:00:00.000Z",
-      "summary": "本文未取得。出典を参照してください。",
-      "dailyDiff": "2026-11-18の自動収集で新規検知。",
-      "reviewState": "unreviewed",
-      "tags": [
-        "自動収集"
-      ],
-      "publicVoices": [],
-      "factChecks": [],
-      "sources": [
-        {
-          "type": "media",
-          "label": "姫路市",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE05bHRIbm50Y3ptVUhYa1Fpd3ZHSnhRSTJlSWNNWEpQZEJ6OHAxbzY1Y0tVdERlUXNnZnQtT1lQV3ZiSHJ5T2NabElwYkU3alBqZjRkM0E5YTQyU2VsTEpiOTRhUQ?oc=5",
-          "linkText": "報道記事を開く",
-          "publisher": "姫路市",
-          "publishedAt": "2026-10-29T07:00:00.000Z",
-          "verifiedAt": "2026-11-18T12:18:43.871+09:00",
-          "active": true
-        }
-      ],
-      "id": "news-auto-20261029-5d0bud",
-      "category": "reference"
     },
     {
       "title": "空き家活用株式会社、最大29万664件の個人情報漏えいのおそれ データベース接続元制限に設定不備、自治体受託情報も対象",
@@ -5815,7 +5754,8 @@
         }
       ],
       "id": "news-auto-20261201-uagm3z",
-      "category": "reference"
+      "category": "commentary",
+      "polarity": "neutral"
     },
     {
       "title": "公金受取口座として登録可能な口座の金融機関・店舗一覧（銀行）を更新しました",
@@ -5965,7 +5905,8 @@
         }
       ],
       "id": "news-auto-20261126-f4jzmg",
-      "category": "reference"
+      "category": "commentary",
+      "polarity": "neutral"
     },
     {
       "title": "健康保険（協会けんぽ）の窓口負担は、70歳の誕生日の翌月から原則「2割」。マイナ保険証で資格確認できれば高齢受給者証の提示は不要（LIMO）",
@@ -6121,6 +6062,190 @@
       "id": "news-auto-20261130-k7d0zi",
       "category": "commentary",
       "polarity": "neutral"
+    },
+    {
+      "title": "第223回社会保障審議会医療保険部会（ペーパーレス）の開催について",
+      "status": "new",
+      "severity": "low",
+      "detectedAt": "2026-12-03T02:14:19.902+09:00",
+      "publishedAt": "2026-12-01T14:00:00+09:00",
+      "lastMaterialUpdateAt": "2026-12-01T14:00:00+09:00",
+      "summary": "マガジン「AIレーダー 医療・介護の制度」の第3回です。前の週に厚生労働省から出たもの・話し合われたものを、元の資料で確かめてまとめています。決まったものには「確定」、審議会での議論には「案」と付けています。 📌 今週いちばん大事なこと ...",
+      "dailyDiff": "2026-12-03の自動収集で新規検知。",
+      "reviewState": "unreviewed",
+      "tags": [
+        "自動収集"
+      ],
+      "publicVoices": [],
+      "factChecks": [],
+      "sources": [
+        {
+          "type": "media",
+          "label": "厚生労働省",
+          "url": "https://www.mhlw.go.jp/stf/newpage_77713.html",
+          "linkText": "報道記事を開く",
+          "publisher": "厚生労働省",
+          "publishedAt": "2026-12-01T14:00:00+09:00",
+          "verifiedAt": "2026-12-03T02:14:19.902+09:00",
+          "active": true
+        }
+      ],
+      "id": "news-auto-20261201-nxybs1",
+      "category": "reference"
+    },
+    {
+      "title": "休日にマイナンバーカードの受け取り、電子証明書の更新ができます",
+      "status": "new",
+      "severity": "low",
+      "detectedAt": "2026-12-03T02:14:19.902+09:00",
+      "publishedAt": "2026-11-17T08:00:00.000Z",
+      "lastMaterialUpdateAt": "2026-11-17T08:00:00.000Z",
+      "summary": "本文未取得。出典を参照してください。",
+      "dailyDiff": "2026-12-03の自動収集で新規検知。",
+      "reviewState": "unreviewed",
+      "tags": [
+        "自動収集"
+      ],
+      "publicVoices": [],
+      "factChecks": [],
+      "sources": [
+        {
+          "type": "media",
+          "label": "福津市",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMi1iSjFIcG44ZXNUd3FtUTZDdWJMcW5jS1dHaUtSSkFsRUthWnRCbUVYSVo0NFY4QmxJaHl0SXZvb2VtNnAzUDNqMmxsa2FLREs2ajJaRzZkZVU0MTdHNnk5LVptdTJGLWJzWnFMYzhPSzZDNkRCd05peHlBaVBpVzdoUHJTZw?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "福津市",
+          "publishedAt": "2026-11-17T08:00:00.000Z",
+          "verifiedAt": "2026-12-03T02:14:19.902+09:00",
+          "active": true
+        }
+      ],
+      "id": "news-auto-20261117-kfor",
+      "category": "reference"
+    },
+    {
+      "title": "マイナ保険証の利用率は2026年9月に「7割超」。紙の健康保険証の有効期限切れから1年、1年前の4割台から上がった（LIMO）",
+      "status": "new",
+      "severity": "low",
+      "detectedAt": "2026-12-03T02:14:19.902+09:00",
+      "publishedAt": "2026-12-01T19:49:00+09:00",
+      "lastMaterialUpdateAt": "2026-12-01T19:49:00+09:00",
+      "summary": "1年間の動きを月ごとに見ると、2025年11月の49.48％から12月の63.24％へ、1か月で13.76ポイント上がりました。紙の健康保険証の有効期限が切れた2025年12月1日を含む月です。厚生労働省が公表している2024年1月以降の利用率で、1か月の上がり幅がいちばん大きい月です。",
+      "dailyDiff": "2026-12-03の自動収集で新規検知。",
+      "reviewState": "unreviewed",
+      "tags": [
+        "自動収集"
+      ],
+      "publicVoices": [],
+      "factChecks": [],
+      "sources": [
+        {
+          "type": "media",
+          "label": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IMW9SUHA4XzNuNmZOcDdtcGhKUk1rSWhNYVJNYWxIT3duNkVaMUN4RWRjOGs4OFBRdWNyN1pWZVhHN1pLZWIyWjhJdWhjRjhsX1h0bFdvbzA3OUtCZExzbE9aVUwxa3AzM0Zrcy1POWFoZUtvN3JrVmJuVnRSaTQ?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "Yahoo!ニュース",
+          "publishedAt": "2026-12-01T19:49:00+09:00",
+          "verifiedAt": "2026-12-03T02:14:19.902+09:00",
+          "active": true
+        }
+      ],
+      "id": "news-auto-20261201-d1izh3",
+      "category": "commentary",
+      "polarity": "neutral"
+    },
+    {
+      "title": "【マイナ保険証】2026年9月の利用率は「73.14％」、受診した人の7割超が利用。1年前より28.74ポイント上昇",
+      "status": "new",
+      "severity": "low",
+      "detectedAt": "2026-12-03T02:14:19.902+09:00",
+      "publishedAt": "2026-12-01T19:49:00+09:00",
+      "lastMaterialUpdateAt": "2026-12-01T19:49:00+09:00",
+      "summary": "2026年9月のマイナ保険証の利用率は73.14％でした。厚生労働省は、医療機関を受診した人の7割以上がマイナ保険証を利用していると説明しています。",
+      "dailyDiff": "2026-12-03の自動収集で新規検知。",
+      "reviewState": "unreviewed",
+      "tags": [
+        "自動収集"
+      ],
+      "publicVoices": [],
+      "factChecks": [],
+      "sources": [
+        {
+          "type": "media",
+          "label": "LIMO | くらしとお金の経済メディア",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA0STFFcWEzVFV3dE1PTnMzOERtTk8wS2ZyT2czeHJnc29LZUJRVktYVTZ5T0VRQndUMmJmQVBHek9UWnJrZThFejJOeHc?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "LIMO | くらしとお金の経済メディア",
+          "publishedAt": "2026-12-01T19:49:00+09:00",
+          "verifiedAt": "2026-12-03T02:14:19.902+09:00",
+          "active": true
+        }
+      ],
+      "id": "news-auto-20261201-rpwwde",
+      "category": "commentary",
+      "polarity": "neutral"
+    },
+    {
+      "title": "ライフネット生命が仮想マイナポータルデータを活用した給付金請求勧奨の実証を開始",
+      "status": "new",
+      "severity": "low",
+      "detectedAt": "2026-12-03T02:14:19.902+09:00",
+      "publishedAt": "2026-12-01T16:22:31+09:00",
+      "lastMaterialUpdateAt": "2026-12-01T16:22:31+09:00",
+      "summary": "「請求漏れゼロ」を目指し、年1回の請求勧奨から個別のプッシュ型へ転換 ...",
+      "dailyDiff": "2026-12-03の自動収集で新規検知。",
+      "reviewState": "unreviewed",
+      "tags": [
+        "自動収集"
+      ],
+      "publicVoices": [],
+      "factChecks": [],
+      "sources": [
+        {
+          "type": "media",
+          "label": "ニュースメディアVOIX",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xSTJLeW1BZ1FWRG9uUlByYWY2RlA5cGFGUXBJbjRtaTZkR041TW91MjUwRGZKS09Jbnk4ZThxZDl5QXB1bXZUOG1WcU5LT1k?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "ニュースメディアVOIX",
+          "publishedAt": "2026-12-01T16:22:31+09:00",
+          "verifiedAt": "2026-12-03T02:14:19.902+09:00",
+          "active": true
+        }
+      ],
+      "id": "news-auto-20261201-o1zivh",
+      "category": "commentary",
+      "polarity": "positive"
+    },
+    {
+      "title": "マイナポータルの偽サイトに誘導する詐欺メールに要注意--「電子証明書がまもなく失効」などと記載",
+      "status": "new",
+      "severity": "low",
+      "detectedAt": "2026-12-03T02:14:19.902+09:00",
+      "publishedAt": "2026-11-30T09:18:00.000Z",
+      "lastMaterialUpdateAt": "2026-11-30T09:18:00.000Z",
+      "summary": "本文未取得。出典を参照してください。",
+      "dailyDiff": "2026-12-03の自動収集で新規検知。",
+      "reviewState": "unreviewed",
+      "tags": [
+        "自動収集"
+      ],
+      "publicVoices": [],
+      "factChecks": [],
+      "sources": [
+        {
+          "type": "media",
+          "label": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EazJ5U1R5RVVFalJfV3k0SWFEZ1ZQVVFQcGM2TGV1QkNDZ1QweGVId1FHdEFXcTUyWHhtWk43eTJtZnQ1V0M0dTJzazdFQnhxZFdCYVFmWnVqaHBXZzRUSnJLallCTWN4NTRyV2RGV3JVZ1Y2UEt4OFBnMUZXaE0?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "Yahoo!ニュース",
+          "publishedAt": "2026-11-30T09:18:00.000Z",
+          "verifiedAt": "2026-12-03T02:14:19.902+09:00",
+          "active": true
+        }
+      ],
+      "id": "news-auto-20261130-5x6f5x",
+      "category": "commentary",
+      "polarity": "negative"
     }
   ],
   "incidents": [
@@ -6518,7 +6643,7 @@
       "publishedAt": "2026-09-03T08:07:00+09:00",
       "affectedCount": null,
       "affectedCountNote": "マイナポータル経由の旅券申請利用者、医療系API利用事業者",
-      "symptoms": "【完了】9〜11月の旅券申請停止・各API計画メンテナンス（障害告知なし）、12/1 0:00〜2:30の旅券オンライン申請停止。【予定】マイナポータル（マイナアプリ）経由の旅券オンライン申請：12/5（土）4:00〜12/6（日）24:00、12/11（金）0:00〜4:00、12/18（金）18:00〜12/20（日）24:00、12/28（月）23:00〜12/29（火）8:00（石川県・奈良県・埼玉県の案内）。自己情報取得API：12/1（火）21:30〜12/2（水）8:00、12/4（金）21:00〜12/5（土）8:00、12/19（土）17:00〜12/21（月）0:00（いずれも一部の取得先からは取得可能な場合あり）、12/5（土）9:00〜12/7（月）0:00と12/19（土）0:00〜12/21（月）0:00（戸籍関係情報が取得不可）、12/12（土）3:00〜5:00（初回利用時のみ不可）、12/20（日）0:00〜8:00、12/28（月）23:00〜12/29（火）8:00、1/9（土）21:00〜1/10（日）8:00。医療保険情報取得・PMH情報連携API：12/4 21:00〜12/5 8:00、12/12 3:00〜5:00、12/20 0:00〜8:00、12/28〜29、1/9〜10（いずれも初回利用時のみ不可）。PMH情報連携APIはさらに12/20（日）・12/27（日）の9:00〜17:00に予防接種情報が取得不可。利用者登録等・属性連携設定API：12/12 3:00〜5:00、12/20、12/28〜29、1/9〜10（初回利用時のみ不可）。健康保険証利用登録API：12/12 3:00〜5:00と1/9〜10は注記なし、12/20・12/28〜29は初回利用時のみ不可。法人設立・社会保険/税・在留の申請API：12/12（土）22:00〜12/13（日）2:00、12/21（月）0:00〜4:00、法人設立・社会保険/税は12/17（木）20:00〜12/18（金）1:00（GビズIDメンテナンス）も。電子申請等API・電子申請等情報受取等API：12/12（土）22:00〜12/13（日）8:30。",
+      "symptoms": "【完了】9〜11月の旅券申請停止・各API計画メンテナンス（障害告知なし）、12/1 0:00〜2:30の旅券オンライン申請停止、12/1（火）21:30〜12/2（水）8:00の自己情報取得API。【予定】マイナポータル（マイナアプリ）経由の旅券オンライン申請：12/5（土）4:00〜12/6（日）24:00、12/11（金）0:00〜4:00、12/18（金）18:00〜12/20（日）24:00、12/28（月）23:00〜12/29（火）8:00（石川県・奈良県・埼玉県の案内）。自己情報取得API：12/4（金）21:00〜12/5（土）8:00、12/19（土）17:00〜12/21（月）0:00（いずれも一部の取得先からは取得可能な場合あり）、12/5（土）9:00〜12/7（月）0:00と12/19（土）0:00〜12/21（月）0:00（戸籍関係情報が取得不可）、12/12（土）3:00〜5:00（初回利用時のみ不可）、12/20（日）0:00〜8:00、12/28（月）23:00〜12/29（火）8:00、1/9（土）21:00〜1/10（日）8:00。医療保険情報取得・PMH情報連携API：12/4 21:00〜12/5 8:00、12/12 3:00〜5:00、12/20 0:00〜8:00、12/28〜29、1/9〜10（いずれも初回利用時のみ不可）。PMH情報連携APIはさらに12/20（日）・12/27（日）の9:00〜17:00に予防接種情報が取得不可。利用者登録等・属性連携設定API：12/12 3:00〜5:00、12/20、12/28〜29、1/9〜10（初回利用時のみ不可）。健康保険証利用登録API：12/12 3:00〜5:00と1/9〜10は注記なし、12/20・12/28〜29は初回利用時のみ不可。法人設立・社会保険/税・在留の申請API：12/12（土）22:00〜12/13（日）2:00、12/21（月）0:00〜4:00、法人設立・社会保険/税は12/17（木）20:00〜12/18（金）1:00（GビズIDメンテナンス）も。電子申請等API・電子申請等情報受取等API：12/12（土）22:00〜12/13（日）8:30。",
       "cause": "事前公表済みの計画メンテナンス。",
       "medicalImpact": "オンライン資格確認そのものの全国停止ではない。医療系APIは初回利用時のみの制限。",
       "officialStatus": "外務省・デジタル庁が事前公表済み。",
@@ -6527,7 +6652,7 @@
       "whatIsNew": "12/1朝：開発者サイトが11/30に更新され、12/4（金）21:00〜12/5（土）8:00、12/12（土）3:00〜5:00、12/17（木）20:00〜12/18（金）1:00、12/21（月）0:00〜4:00の停止枠などを新たに確認。12/1 0:00〜2:30の旅券申請停止は埼玉県の案内でも確認（完了）。外務省の旅券ページは未確認。",
       "audience": "マイナポータルで旅券申請する利用者、医療系API利用事業者",
       "lastMaterialUpdateAt": "2026-12-01T08:00:00+09:00",
-      "dailyDiff": "12/1朝：開発者サイトの11/30更新で12/4〜5・12/12未明・12/17〜18・12/21未明の停止枠を新たに確認（重要更新）。障害告知なし。次は12/1（火）21:30〜12/2（水）8:00の自己情報取得API、12/4（金）21:00〜の医療系を含む3API。",
+      "dailyDiff": "12/2朝：開発者サイトは11/30更新のまま（新しい停止枠の追加なし）、稼働状況は「正常に稼働しております」で障害告知なし。12/1（火）21:30〜12/2（水）8:00の自己情報取得APIの枠は今朝終了。次は12/4（金）21:00〜12/5（土）8:00の医療系を含む3API、12/5（土）4:00〜の旅券オンライン申請停止。外務省の旅券ページは今回も取得できず（403）。",
       "tags": [
         "計画停止",
         "障害ではない",
@@ -6541,7 +6666,7 @@
       "quantitativeMetrics": [
         {
           "label": "次回の停止",
-          "value": "12/1（火）21:30〜12/2（水）8:00 自己情報取得API ／ 12/4（金）21:00〜12/5（土）8:00 自己情報取得・医療保険情報取得・PMH情報連携API",
+          "value": "12/4（金）21:00〜12/5（土）8:00 自己情報取得・医療保険情報取得・PMH情報連携API ／ 12/5（土）9:00〜12/7（月）0:00 戸籍関係情報が取得不可",
           "note": "医療系は初回利用時のみ不可"
         },
         {
@@ -6674,7 +6799,7 @@
       "status": "attention",
       "severity": "high",
       "publishedAt": "2026-09-02T00:00:00+09:00",
-      "lastMaterialUpdateAt": "2026-12-01T19:22:58.907+09:00",
+      "lastMaterialUpdateAt": "2026-12-03T02:14:19.902+09:00",
       "affectedCount": null,
       "affectedCountNote": "2026年度：カード更新590万件超・電子証明書更新1,430万件超の見込み",
       "symptoms": "立川市は待ち時間「60分以上」が多いと明記。姫路市はコールセンター電話がつながりにくい状態が継続。2016年度から本格交付した初回更新需要が集中している。",
@@ -6686,7 +6811,7 @@
       "summary": "2026年度はカード更新590万件超・電子証明書更新1,430万件超が見込まれる大規模更新ラッシュ年度。全国的に窓口の混雑が継続している。立川市は「60分以上待つことが多い」と明記。",
       "whatIsNew": "一宮市が10/7更新のページで、12/1から電子証明書の更新を予約制（電話・WEB）にすると案内した。12月以降に対象者が増えるためとしており、更新ラッシュへの対応が特別窓口（10/7開設）に続き予約制へ進んだ。",
       "audience": "電子証明書の更新期限を迎える保有者、自治体窓口",
-      "dailyDiff": "独立媒体4件の追加報道を自動検知（2026-12-01）。",
+      "dailyDiff": "独立媒体8件の追加報道を自動検知（2026-12-03）。",
       "tags": [
         "窓口混雑",
         "電子証明書更新",
@@ -6840,19 +6965,19 @@
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRk5IWXpjZHJqN24zcTh4SFZ0dmxPVk01bE9LN1VSOG8xX1kwcl96WmtMLTJLeEFWWWE0YU50Q0lNTTB4SnNRRkQwLXV1VVBuMmI3ZGY1N1Q4NERjVkxiRUlSMENxeS1CbkZoOTNEWHRpaG1NZVlnaFp5RDZ3ZmZpc0lzRkJNTkU?oc=5",
           "linkText": "報道記事を開く",
           "publisher": "新潟市",
-          "publishedAt": "2026-11-25T08:00:00.000Z",
-          "verifiedAt": "2026-12-01T19:22:58.907+09:00",
+          "publishedAt": "2026-11-25T17:00:00+09:00",
+          "verifiedAt": "2026-12-03T02:14:19.902+09:00",
           "active": true,
           "note": "自動収集"
         },
         {
           "type": "media",
-          "label": "沼津市ホームページ",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVEVXNlIxRTBhbTY3eDY5SU5ZNmlnLTFGV2R1RExPaEtzUnJ3LUpvNWxoTXNuYXBTaWdFME9ieUM3UG1HS3o1WWpUa2lXOHhQRWRsNDl1YW5qMDJ5VWV0OFJpajktYTZVNk1LLUwtUGltYkNiMkdsVjhvQ1NvWVdzY0pmb1pQeGVmN2c?oc=5",
+          "label": "岩出市",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kNm5ZbXlMVC1sRGh2bHRRSEdkU2hILWFEbEsyWXp5VFZ6c1VTa0hnNVBOMDVPUEQ1X0xyNHNqTjRvZWVOOGpRY3M4UjVfOVYxamFvTDdqamFRSG1x?oc=5",
           "linkText": "報道記事を開く",
-          "publisher": "沼津市ホームページ",
-          "publishedAt": "2026-12-01T06:30:19.000Z",
-          "verifiedAt": "2026-12-01T19:22:58.907+09:00",
+          "publisher": "岩出市",
+          "publishedAt": "2026-11-24T08:00:00.000Z",
+          "verifiedAt": "2026-12-03T02:14:19.902+09:00",
           "active": true,
           "note": "自動収集"
         },
@@ -6863,7 +6988,29 @@
           "linkText": "報道記事を開く",
           "publisher": "広島市公式ウェブサイト",
           "publishedAt": "2026-11-12T08:00:00.000Z",
-          "verifiedAt": "2026-12-01T19:22:58.907+09:00",
+          "verifiedAt": "2026-12-03T02:14:19.902+09:00",
+          "active": true,
+          "note": "自動収集"
+        },
+        {
+          "type": "media",
+          "label": "堺市",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOem92cGNWaDI5cF8xNWdDcXp1MWRKQkZSdmtQSlRBRXhVRFFvU1JDUnNCbjY3bkI4cUc1RmU0SnkzRTQ0OUJxcU9hM3FUbmdhQ0oyaXdnUllHNEJSc05GZ1lBTXBHWXpUZGYwdzAybzh3aExLemRzVFpDY185OGtOT1JWNFE1VWFzU3Q2WEtaeDFqekxCdXU1dWwzMA?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "堺市",
+          "publishedAt": "2026-11-20T08:00:00.000Z",
+          "verifiedAt": "2026-12-03T02:14:19.902+09:00",
+          "active": true,
+          "note": "自動収集"
+        },
+        {
+          "type": "media",
+          "label": "燕市",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MdXRBYW5rNkpSLXBpSjBZMEhScjlOeHpWeG9WbUZaRlhWZFBLMEp3Y0hlZDB2U2xueG9PMFZNNThfMEYzLU84OFlSVWtyUzloLUEzNnFHRXg3c2dnVVppSVZob0d3SmZtVzljZmVOSWdSMVhtY3p3eFg2Xzl1MUk?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "燕市",
+          "publishedAt": "2026-11-16T08:00:00.000Z",
+          "verifiedAt": "2026-12-03T02:14:19.902+09:00",
           "active": true,
           "note": "自動収集"
         },
@@ -6874,7 +7021,29 @@
           "linkText": "報道記事を開く",
           "publisher": "www.city.ome.tokyo.jp",
           "publishedAt": "2026-11-16T08:00:00.000Z",
-          "verifiedAt": "2026-12-01T19:22:58.907+09:00",
+          "verifiedAt": "2026-12-03T02:14:19.902+09:00",
+          "active": true,
+          "note": "自動収集"
+        },
+        {
+          "type": "media",
+          "label": "伊東市",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObEZxT3dhbmpWZ1BTd1F3aTl5eXFkS0tCMTdBbWMtYmxXQlhVSDhyaWFGUDZ3QmhIa1h0MDQxMHJBeXozUjZ4OGFZWTVVMnEzeFZDeTc5ckJHMkFvTnJyYVhsT3RsUGNtUW5aNE1lSGkyLWFJbkRybjZyNEx5LU1qb0hmNWsxczEwR3Jfb0doRnM3Q185Mk1GelhpMlVhOG9t?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "伊東市",
+          "publishedAt": "2026-11-16T08:00:00.000Z",
+          "verifiedAt": "2026-12-03T02:14:19.902+09:00",
+          "active": true,
+          "note": "自動収集"
+        },
+        {
+          "type": "media",
+          "label": "福津市",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMi1iSjFIcG44ZXNUd3FtUTZDdWJMcW5jS1dHaUtSSkFsRUthWnRCbUVYSVo0NFY4QmxJaHl0SXZvb2VtNnAzUDNqMmxsa2FLREs2ajJaRzZkZVU0MTdHNnk5LVptdTJGLWJzWnFMYzhPSzZDNkRCd05peHlBaVBpVzdoUHJTZw?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "福津市",
+          "publishedAt": "2026-11-17T08:00:00.000Z",
+          "verifiedAt": "2026-12-03T02:14:19.902+09:00",
           "active": true,
           "note": "自動収集"
         }
@@ -8908,27 +9077,27 @@
     {
       "id": "incident-atsugi-hp-webyoyaku-20261127",
       "incidentCategory": "medical_it_cyber",
-      "title": "厚木市立病院のWeb予約システム「Hospital Manager」で運営会社に不正アクセス：サービス停止、個人情報が一部流出した可能性（報道では最大2,800件）",
-      "entityName": "厚木市立病院（予約システムの運営会社名は未公表）",
+      "title": "病院Web予約システム「Hospital Manager」に不正アクセス：提供元メディカルノートが12/1に公表、予約者情報1万2,428件が漏えいのおそれ（厚木市立病院・富山赤十字病院など）、同社は全サービスを停止",
+      "entityName": "メディカルノート（Hospital Manager提供元）／厚木市立病院・富山赤十字病院 ほか",
       "systemName": "Web予約システム「Hospital Manager」",
-      "status": "new",
-      "severity": "medium",
-      "occurredAt": null,
+      "status": "attention",
+      "severity": "high",
+      "occurredAt": "2026-11-25T00:00:00+09:00",
       "publishedAt": "2026-11-27T00:00:00+09:00",
       "detectedAt": "2026-12-01T08:00:00+09:00",
-      "lastMaterialUpdateAt": "2026-12-01T08:00:00+09:00",
-      "affectedCount": null,
-      "affectedCountNote": "病院のお知らせに件数の記載なし。神奈川新聞は厚木市の11/30発表として「最大2,800件」と報道（記事本文・市の発表本文は未確認）。",
-      "symptoms": "Web予約システムを停止。インターネット・アプリでの予約の確認・変更・取消ができない。紹介状持参の患者は平日8:30〜11:00に窓口で受付。",
-      "cause": "予約システムの運営会社への第三者による不正アクセス。手口は未公表。",
-      "personalDataImpact": "運営会社から「一部流出した可能性がある」との報告を受けたと病院が記載。流出した項目は病院のお知らせに記載なし（報道では氏名・生年月日・住所・健康状態の登録内容などとされるが未確認）。",
+      "lastMaterialUpdateAt": "2026-12-02T08:00:00+09:00",
+      "affectedCount": 12428,
+      "affectedCountNote": "Hospital Managerの予約者情報1万2,428件（漏えいまたはそのおそれ、ITmedia報道によるメディカルノート12/1発表の内容）。病院別は厚木市立病院 最大のべ2,800件、富山赤十字病院 48人分。別に一般向け「Medical Note ID」のメールアドレス等 約57.7万件。メディカルノートの発表本文は未取得のため、件数は報道ベース。",
+      "symptoms": "メディカルノートが12/1 0:00から全サービスを一時停止。Hospital Managerを使う病院のWeb予約が停止（復旧のめど未定）。厚木市立病院は紹介状持参の患者を平日8:30〜11:00に窓口で受付。",
+      "cause": "11/25〜26にメディカルノートのサービスへの不正アクセス。手口は未公表。外部の専門会社によるフォレンジック調査を実施予定。",
+      "personalDataImpact": "予約者の氏名・生年月日・住所・電話番号・メールアドレス・予約内容・問診回答・健康状態の登録内容・診察券画像など（病院により異なる）。両病院の担当職員3人程度の氏名・メール・ログインIDも漏えいの可能性。別サービス「Medical Note ID」でメールアドレス等約57.7万件、非公開の医療相談内容5,858件（3,684人分、氏名・連絡先は含まない）、受信メール1万4,624通も漏えいのおそれ。医師免許証などの画像は取得された可能性ありとしている（報道）。",
       "medicalImpact": "Web予約のみ停止。窓口での受付は継続。",
       "cyberAttack": true,
-      "officialStatus": "病院が11/27に「WEB予約システムの停止について」を掲載。運営会社が個人情報への影響の有無を含めて調査中。不審なメール・SMS・電話への注意を呼びかけ。",
-      "summary": "厚木市立病院は11/27、予約システム「Hospital Manager」の運営会社に第三者による不正アクセスが確認され、サービスを停止していると公表した。運営会社から個人情報が一部流出した可能性があるとの報告を受けたとしている。神奈川新聞は11/30、厚木市の発表として最大2,800件の個人情報が漏えいした可能性があると報じた。",
-      "whatIsNew": "12/1朝の検索で新規記録。病院のお知らせ（11/27）で停止と流出の可能性を確認。件数は報道のみで、市の発表本文は未確認。同じ予約システムを使う他の医療機関への影響は未確認。",
-      "audience": "医療機関の委託先・クラウドサービス管理担当、医療情報セキュリティの担当",
-      "dailyDiff": "12/1朝：新規記録。運営会社名・他の医療機関への影響は未公表・未確認。",
+      "officialStatus": "厚木市立病院が11/27に停止を公表。厚木市が11/30に最大2,800件と発表（報道）。メディカルノートが12/1に「当社サービスへの不正アクセスによる個人情報の漏洩に関するお詫びとお知らせ」を掲載し、対象者へ12/1以降メールで順次連絡。メール内リンクからパスワードやクレジットカード番号の入力は求めないとしている。",
+      "summary": "医療機関向けWeb予約システム「Hospital Manager」を提供するメディカルノート（東京都港区）は12/1、同社サービスが11/25〜26に不正アクセスを受け、Hospital Managerで予約した人の氏名・連絡先・予約内容など1万2,428件が漏えいしたか、そのおそれがあると発表した（ITmedia報道）。厚木市立病院（最大のべ2,800件）に加え、10月から導入していた富山赤十字病院（48人分）も影響を公表。一般向けの「Medical Note ID」でもメールアドレス等約57.7万件や非公開の医療相談内容5,858件が漏えいのおそれがある。同社は12/1 0:00から全サービスを停止し、復旧のめどは立っていない。",
+      "whatIsNew": "12/2朝：提供元がメディカルノートであることと、同社の12/1発表（予約者情報1万2,428件、Medical Note ID約57.7万件、全サービス停止）を確認（重要更新）。富山赤十字病院も影響を公表。メディカルノートのお知らせはページ題名のみ確認でき、本文（件数等）は取得できず、件数はITmediaの報道による。富山赤十字病院・厚木市の発表PDFは未取得。他の利用病院の一覧は未公表。ランサムウェアとの記載はない。",
+      "audience": "医療機関の委託先・クラウドサービス管理担当、医療情報セキュリティの担当、Web予約・問診サービスを使う医療機関",
+      "dailyDiff": "12/2朝：提供元メディカルノートが12/1に公表し、影響が厚木市立病院以外（富山赤十字病院など）と一般向けMedical Note ID（約57.7万件）に広がったため重要更新。status を attention、重要度を high に変更。",
       "tags": [
         "サイバー攻撃",
         "不正アクセス",
@@ -8938,25 +9107,60 @@
       ],
       "matchKeywords": [
         "厚木市立病院",
-        "Hospital Manager"
+        "Hospital Manager",
+        "メディカルノート",
+        "富山赤十字病院",
+        "Medical Note ID"
       ],
       "quantitativeMetrics": [
         {
-          "label": "漏えいの可能性",
-          "value": "最大2,800件",
-          "note": "神奈川新聞の報道（厚木市の11/30発表として）。一次情報は未確認"
+          "label": "Hospital Managerの漏えい（おそれを含む）",
+          "value": "1万2,428件",
+          "note": "メディカルノート12/1発表（ITmedia報道）。発表本文は未取得"
         },
         {
-          "label": "Web予約システム",
-          "value": "停止中（11/27時点）"
+          "label": "厚木市立病院",
+          "value": "最大のべ2,800件",
+          "note": "厚木市の11/30発表（報道）"
+        },
+        {
+          "label": "富山赤十字病院",
+          "value": "48人分",
+          "note": "報道による。病院の告知本文は未取得"
+        },
+        {
+          "label": "Medical Note ID（一般向け）",
+          "value": "約57.7万件",
+          "note": "メールアドレス等。一部アカウントでパスワードの不正変更を確認"
+        },
+        {
+          "label": "非公開の医療相談内容",
+          "value": "5,858件（3,684人分）",
+          "note": "氏名・連絡先は含まない"
+        },
+        {
+          "label": "サービス",
+          "value": "12/1 0:00から全サービス停止（復旧のめど未定）"
         }
       ],
       "publicVoices": [],
       "communicationRisks": [
-        "病院を名乗る不審なメール・SMS・電話による二次被害の可能性（病院が注意喚起）",
-        "同じ予約システムを使う他の医療機関に影響が広がる可能性（未確認）"
+        "メディカルノートや病院を名乗る不審なメール・SMS・電話による二次被害の可能性（同社・病院が注意喚起）",
+        "同じ予約システムを使う他の医療機関の公表が続く可能性（利用病院の一覧は未公表）",
+        "メドレー「@link」（10月）、小田原市立総合医療センター（Actmedical）に続く医療系クラウドサービスの被害として、医療DX・オンライン資格確認の安全性への不安と結び付けて語られる可能性（今回の事案はオンライン資格確認とは別のシステム）"
       ],
-      "factChecks": [],
+      "factChecks": [
+        {
+          "claim": "マイナ保険証・オンライン資格確認の情報が漏れた",
+          "assessment": "scope_separation",
+          "explanation": "漏えいのおそれがあるのは民間企業メディカルノートのWeb予約・医療情報サービスの登録情報。オンライン資格確認のシステムが不正アクセスを受けたとの公表はない。"
+        },
+        {
+          "claim": "ランサムウェア攻撃による被害",
+          "assessment": "unconfirmed",
+          "explanation": "報道では「不正アクセス」とのみ記載され、ランサムウェアとの説明はない。手口は未公表。"
+        }
+      ],
       "sources": [
         {
           "type": "primary",
@@ -8969,6 +9173,16 @@
           "active": true
         },
         {
+          "type": "primary",
+          "label": "メディカルノート 当社サービスへの不正アクセスによる個人情報の漏洩に関するお詫びとお知らせ（12/1）",
+          "url": "https://medicalnote.co.jp/posts/klyniEA8",
+          "linkText": "一次情報を開く",
+          "publisher": "メディカルノート",
+          "publishedAt": "2026-12-01T00:00:00+09:00",
+          "verifiedAt": "2026-12-02T08:00:00+09:00",
+          "active": true
+        },
+        {
           "type": "media",
           "label": "神奈川新聞 厚木市立病院、最大2800件の個人情報漏えいか システムに不正アクセス（11/30）",
           "url": "https://www.kanaloco.jp/news/government/article-1324846.html",
@@ -8976,6 +9190,16 @@
           "publisher": "神奈川新聞",
           "publishedAt": "2026-11-30T00:00:00+09:00",
           "verifiedAt": "2026-12-01T08:00:00+09:00",
+          "active": true
+        },
+        {
+          "type": "media",
+          "label": "ITmedia NEWS 病院Web予約システムに不正アクセス、患者の氏名や予約内容1万2428件漏えいか 富山赤十字病院など（12/2）",
+          "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003619/",
+          "linkText": "報道を開く",
+          "publisher": "ITmedia NEWS",
+          "publishedAt": "2026-12-02T09:37:00+09:00",
+          "verifiedAt": "2026-12-02T08:00:00+09:00",
           "active": true
         }
       ],
@@ -9559,6 +9783,11 @@
     }
   ],
   "archive": [
+    {
+      "date": "2026-12-01",
+      "title": "日次レポート",
+      "dataPath": "archive/2026-12-01.json"
+    },
     {
       "date": "2026-11-30",
       "title": "日次レポート",
@@ -10373,6 +10602,12 @@
       "title": "法人設立・社会保険/税・在留の申請APIが停止（計画）",
       "description": "12/21 0:00〜4:00。",
       "relatedId": "incident-planned-outage-20260904"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "メディカルノート、Hospital Managerへの不正アクセスを公表・全サービス停止",
+      "description": "予約者情報1万2,428件、Medical Note ID約57.7万件が漏えいのおそれ（報道）。富山赤十字病院も影響を公表。",
+      "relatedId": "incident-atsugi-hp-webyoyaku-20261127"
     }
   ],
   "corrections": [
