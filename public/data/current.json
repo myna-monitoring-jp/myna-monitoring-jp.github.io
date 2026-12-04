@@ -1,6 +1,6 @@
 {
   "dataset": "live",
-  "generatedAt": "2026-12-04T06:20:15.650+09:00",
+  "generatedAt": "2026-12-04T19:55:21.390+09:00",
   "reportDate": "2026-12-04",
   "settings": {
     "dashboardQuietDays": 7,
@@ -10,7 +10,7 @@
   },
   "dataUpdate": {
     "state": "ok",
-    "lastSuccessfulUpdateAt": "2026-12-04T06:20:15.650+09:00"
+    "lastSuccessfulUpdateAt": "2026-12-04T19:55:21.390+09:00"
   },
   "headline": {
     "title": "今日の全体像",
@@ -31,7 +31,7 @@
       "summary": "政府は10/26に第1回「サイバーセキュリティに関する関係閣僚会議」を開き、11/6の第2回会議で「サイバーセキュリティ緊急対策パッケージ」を決定した。柱は(1)AIも活用した基本的な対策の徹底、(2)情報収集・捜査・分析体制の強化、(3)攻撃への戦略的対処、(4)被害者支援と二次被害の防止の4つ。報道では、同日の閣議で予備費約100億円の使用を決定、IPAに高性能AIを使う「トップガン人材チーム」を11月中に立ち上げ、被害組織に派遣する「官民サイバー救援隊」を創設するとされる。背景として、既知の脆弱性の放置や設定不備など基本的対策の不足が漏えい事案に共通していることを挙げている。",
       "whatIsNew": "11/6、第2回関係閣僚会議で緊急対策パッケージを決定。本文と概要が内閣官房サイトに掲載された（本文冒頭に「令和8年11月6日 サイバーセキュリティに関する関係閣僚会議決定」）。予備費約100億円は報道ベースで、閣議決定の一次資料は未確認。",
       "audience": "自治体・医療機関の情報セキュリティ担当、政府システム担当、広報・問い合わせ窓口",
-      "dailyDiff": "12/1朝：検索で続報を確認できず。",
+      "dailyDiff": "12/4朝：検索で続報を確認できず。",
       "tags": [
         "サイバーセキュリティ",
         "政府",
@@ -181,7 +181,7 @@
       "summary": "デジタル庁は10/26、国家資格等のオンライン・デジタル化のページで「医師」「歯科医師」「薬剤師」「保健師」「助産師」「看護師」「医師臨床研修修了者」「歯科医師臨床研修修了者」「医師少数区域経験認定医師」の情報を更新した。同日、厚生労働省も「薬剤師免許に関するオンライン申請手続きのご案内」を新着に掲載した。厚労省ページは、マイナポータルを用いたオンライン手続きと、手続き後にマイナポータルでデジタル資格証を表示できること、マイナンバーカードを持たない外国籍の人は書面手続きとなることを案内している。",
       "whatIsNew": "10/26夕の確認で新規記録。デジタル庁・厚労省とも10/26付の更新。厚労省ページの本文から、既に免許を持つ人の初期設定（マイナポータルとの紐付け）が10/26から可能になったと読めるが、取得時に本文の一部が文字化けしており、開始日は確定できていない。",
       "audience": "医師・歯科医師・薬剤師・看護職など医療系国家資格の保有者・取得予定者、医療機関の人事担当",
-      "dailyDiff": "12/3朝：検索で続報を確認できず（12/1の管理栄養士追加以降、新しい資格の追加なし）。",
+      "dailyDiff": "12/4朝：検索で続報を確認できず。",
       "tags": [
         "国家資格",
         "マイナポータル",
@@ -289,7 +289,7 @@
           "note": "10/22時点で確認されていない"
         }
       ],
-      "dailyDiff": "12/1朝：検索で続報を確認できず。",
+      "dailyDiff": "12/4朝：検索で続報を確認できず。",
       "tags": [
         "漏えい",
         "委託先",
@@ -412,7 +412,7 @@
           "note": "10/22未明から（J-LIS、報道）。10/28朝もHTTP 503で再開告知は確認できず"
         }
       ],
-      "dailyDiff": "12/1朝：検索で続報を確認できず。",
+      "dailyDiff": "12/4朝：検索で続報を確認できず。",
       "tags": [
         "脆弱性",
         "サイバー",
@@ -562,7 +562,7 @@
       "summary": "デジタル庁が大学の学園祭でマイナンバーカード対面確認アプリを使った年齢確認の取り組みを推進。10/5更新の実施予定一覧では、4大学・6学園祭（東京都市大学「横浜祭」9/12-13・「世田谷祭」10/31-11/1、長岡技術科学大学「技大祭」9/19-20、信州大学「光芒祭」10/24・「落葉松祭」11/7、京都大学「11月祭」11/20-23）。iPhoneのマイナ機能では「20歳以上か否か」の情報のみ共有し、氏名・住所等の不要な個人情報は開示されない設計。",
       "whatIsNew": "10/20にデジタル庁がページを更新し、10/20以降に実施する学園祭ではAndroidのマイナンバーカードも「マイナンバーカード対面確認アプリ」での年齢確認に使えると追記。実施予定は7学園祭（うち9月の2件は実施済みとみられるが結果は未掲載）。",
       "audience": "大学学園祭関係者、マイナンバーカード対面確認アプリ導入を検討する事業者",
-      "dailyDiff": "12/1朝：検索で続報を確認できず。",
+      "dailyDiff": "12/4朝：検索で続報を確認できず。",
       "tags": [
         "利活用",
         "年齢確認",
@@ -665,7 +665,7 @@
         }
       ],
       "lastMaterialUpdateAt": "2026-10-21T08:00:00+09:00",
-      "dailyDiff": "12/1朝：検索で続報を確認できず。",
+      "dailyDiff": "12/4朝：検索で続報を確認できず。",
       "tags": [
         "制度変更",
         "デジタル庁",
@@ -824,7 +824,7 @@
           "note": "独立媒体による記事化は未確認"
         }
       ],
-      "dailyDiff": "12/1朝：検索で続報を確認できず。",
+      "dailyDiff": "12/4朝：検索で続報を確認できず。",
       "tags": [
         "既存批判あり",
         "広告掲載中",
@@ -930,7 +930,7 @@
       "summary": "一部端末・利用環境でログインが完了しない事象。直近では新たな大規模波及は確認できず、公式の明確な続報を待つ状態。",
       "whatIsNew": "8/27の報道以降、追加の公式発表は確認できていない。",
       "audience": "マイナアプリで初回利用登録・認証を行う利用者",
-      "dailyDiff": "12/1朝：認証・ログイン問題の新規報告は確認できず。11/30にデジタル庁が脆弱性の修正・強制アップデートを公表（news-myna-app-jvn-20261127で記録）。",
+      "dailyDiff": "12/4朝：検索で続報を確認できず。",
       "tags": [
         "全面解消の明示なし",
         "オン資とは別"
@@ -1066,7 +1066,7 @@
           "note": "今年度末時点・デジタル庁まとめ"
         }
       ],
-      "dailyDiff": "12/1朝：検索で続報を確認できず。",
+      "dailyDiff": "12/4朝：検索で続報を確認できず。",
       "tags": [
         "制度拡大",
         "自治体"
@@ -1106,7 +1106,7 @@
       "severity": "medium",
       "detectedAt": "2026-09-01T14:00:00+09:00",
       "publishedAt": "2026-09-01T14:00:00+09:00",
-      "lastMaterialUpdateAt": "2026-12-04T06:20:15.650+09:00",
+      "lastMaterialUpdateAt": "2026-12-04T19:55:21.390+09:00",
       "summary": "第214回社会保障審議会医療保険部会（ペーパーレス）の開催案内。関連して、マイナ保険証の受付に使う第2世代（次期）顔認証付きカードリーダーの販売が2026年度から順次始まったことが部会資料で示されている。",
       "whatIsNew": "部会の開催が公表された。",
       "audience": "医療機関、医療システムベンダー",
@@ -1143,7 +1143,7 @@
           "linkText": "報道記事を開く",
           "publisher": "ニッキンONLINE",
           "publishedAt": "2026-12-02T16:10:00+09:00",
-          "verifiedAt": "2026-12-04T06:20:15.650+09:00",
+          "verifiedAt": "2026-12-04T19:55:21.390+09:00",
           "active": true,
           "note": "自動収集"
         },
@@ -1154,7 +1154,7 @@
           "linkText": "報道記事を開く",
           "publisher": "ASCII.jp",
           "publishedAt": "2026-11-27T20:27:57+09:00",
-          "verifiedAt": "2026-12-04T06:20:15.650+09:00",
+          "verifiedAt": "2026-12-04T19:55:21.390+09:00",
           "active": true,
           "note": "自動収集"
         },
@@ -1165,7 +1165,7 @@
           "linkText": "報道記事を開く",
           "publisher": "Infoseek",
           "publishedAt": "2026-11-27T13:15:24+09:00",
-          "verifiedAt": "2026-12-04T06:20:15.650+09:00",
+          "verifiedAt": "2026-12-04T19:55:21.390+09:00",
           "active": true,
           "note": "自動収集"
         },
@@ -1176,7 +1176,7 @@
           "linkText": "報道記事を開く",
           "publisher": "PR TIMES",
           "publishedAt": "2026-11-27T11:00:02+09:00",
-          "verifiedAt": "2026-12-04T06:20:15.650+09:00",
+          "verifiedAt": "2026-12-04T19:55:21.390+09:00",
           "active": true,
           "note": "自動収集"
         }
@@ -1196,7 +1196,7 @@
       "summary": "9月2日公開の松本デジタル大臣の9月1日会見要旨で、FY2027のデジタル庁概算要求は約1兆295億円と説明。1億枚を超えたカードを行政手続等でさらに使えるよう、利用シーン拡大の費用を反映するとしている。Androidへのカード機能搭載は今秋を目途とする方針。",
       "whatIsNew": "9/2に会見要旨が公開され、利用シーン拡大の方針が改めて示された。",
       "audience": "マイナンバーカード保有者、行政手続のオンライン化に関わる事業者",
-      "dailyDiff": "12/1朝：検索で続報を確認できず。",
+      "dailyDiff": "12/4朝：検索で続報を確認できず。",
       "tags": [
         "概算要求",
         "デジタル庁",
@@ -1270,7 +1270,7 @@
       "summary": "宮城県が9月2日、県公式アプリ「ポケットサイン」上で生成AIチャットボット「AIみやぎ県」の実証を開始。県ホームページの情報を基に24時間回答し、当面は分野を限定して運用する。本格提供は2027年1月予定。",
       "whatIsNew": "9/2に実証が開始された。",
       "audience": "宮城県民、自治体の窓口・問い合わせ対応",
-      "dailyDiff": "12/1朝：検索で続報を確認できず。",
+      "dailyDiff": "12/4朝：検索で続報を確認できず。",
       "tags": [
         "利活用",
         "JPKI",
@@ -1373,7 +1373,7 @@
       "summary": "社会保険診療報酬支払基金が2026年10月1日付で「医療情報基盤・診療報酬審査支払機構」（略称：DX審査支払機構、英称：HPDX）に改組される。全医療機関・薬局のオンライン資格確認に関わる組織名称が変わる。改組に伴い、10/1にホームページが hpdx.or.jp へ、10/5にオンライン請求システム・特定健診等システムが hpdx 系ドメインへ変更される。医療機関・保険者側には接続先の再セットアップ作業が発生し、期限は請求システムが令和9年3月末、健診システムが令和9年8月末。マイナアプリの利用規約も10/1から変更される（9/18告知済み）。本部事務所は9/24に港区新橋から江東区豊洲に移転（地方拠点・電話・レセプト提出先に変更なし）。",
       "whatIsNew": "改組に伴うシステムURL変更と再セットアップ期限を新たに確認した。10/1にホームページ、10/5にオンライン請求システム（医療機関向け／保険者向け）と特定健診・保健指導システムのドメインが hpdx 系へ切り替わり、医療機関・保険者側に再セットアップ作業が求められる。",
       "audience": "全医療機関・薬局、保険者、オンライン請求・特定健診システムを運用する医療IT事業者",
-      "dailyDiff": "12/1朝：検索で続報を確認できず。",
+      "dailyDiff": "12/4朝：検索で続報を確認できず。",
       "tags": [
         "制度変更",
         "10/1施行",
@@ -1481,7 +1481,7 @@
       "summary": "2026年7月28日に発生した令和8年熊本地震（最大震度7）への対応として、デジタル庁は災害対策本部を設置しD-CERTを延べ214人日（9/7時点）派遣中。ガバメントAI「源内」を被災自治体に9/30まで提供延長。マイナ保険証・資格確認書がなくても医療機関を受診可能な特例を厚労省が即日適用した。マイナポータルからの罹災証明書オンライン申請も対応自治体で可能。",
       "whatIsNew": "9/7にデジタル庁が対応状況の更新を公表。D-CERT延べ214人日派遣、源内AI提供期間を9/30まで延長。",
       "audience": "熊本県の被災者・自治体、被災地で医療機関を受診する被災者",
-      "dailyDiff": "12/1朝：検索で続報を確認できず。",
+      "dailyDiff": "12/4朝：検索で続報を確認できず。",
       "tags": [
         "災害対応",
         "D-CERT",
@@ -1550,7 +1550,7 @@
       "summary": "9/18に古川デジタル大臣が就任した。9/24に交代式を実施。9/25の初回会見要旨が9/28に掲載され、主な内容はGビズポータルへの電子署名機能追加と前大臣からの引き継ぎ（自治体給付システム課題）。マイナンバーカード・マイナ保険証関連の直接言及は会見要旨に確認できず、政策継続方針の変更を示す情報は現時点で存在しない。",
       "whatIsNew": "10/5に10/2会見要旨が掲載され、大臣自らAndroidのマイナンバーカードの10/20リリース予定に言及した。マイナ政策の継続を確認できる初の大臣発言。",
       "audience": "マイナ保険証・マイナポータル関連の政策担当者・事業者",
-      "dailyDiff": "12/1朝：検索で続報を確認できず。",
+      "dailyDiff": "12/4朝：検索で続報を確認できず。",
       "tags": [
         "大臣交代",
         "政策継続を確認",
@@ -1654,7 +1654,7 @@
       "publishedAt": "2026-09-02T00:00:00+09:00",
       "lastMaterialUpdateAt": "2026-09-03T08:07:00+09:00",
       "summary": "デジタル庁が9月2日、政府情報システムの利用者満足度評価の取組ページを更新。統一指標に基づく定量的な満足度・利便性フィードバックを各システム上で直接収集し、各府省の改善につなげる仕組みを整備するとしている。",
-      "dailyDiff": "12/1朝：検索で続報を確認できず。",
+      "dailyDiff": "12/4朝：検索で続報を確認できず。",
       "tags": [
         "行政DX",
         "利用者視点"
@@ -1695,7 +1695,7 @@
       "summary": "デジタル庁が9/25、令和8年度「属性証明の課題整理に関する有識者会議」第1回（9/11・書面開催）の議事次第・設置要綱・開催概要案を公開した。同会議は、デジタルにおける「身元・資格・属性等」の証明（属性証明）の実現に向けて、検証可能なデジタル認証情報（VC）とデジタルIDウォレット（DIW）の利活用で想定されるリスクへの技術面・運用面の対策を議論する場。令和7年度は第1回（2025年10月23日）・第2回（2026年2月26日）を経て2026年4月に報告書が公表されており、令和8年度の検討が始まった形。",
       "whatIsNew": "9/25に令和8年度第1回の資料がデジタル庁サイトに掲載された。会議自体は9/11に書面開催されている。",
       "audience": "本人確認・年齢確認サービスを提供する事業者、デジタルIDウォレットの実装に関わる医療・金融分野の事業者",
-      "dailyDiff": "12/1朝：検索で続報を確認できず。",
+      "dailyDiff": "12/4朝：検索で続報を確認できず。",
       "tags": [
         "属性証明",
         "VC/DIW",
@@ -1809,7 +1809,7 @@
           "value": "2026年10月1日"
         }
       ],
-      "dailyDiff": "12/1朝：検索で続報を確認できず。",
+      "dailyDiff": "12/4朝：検索で続報を確認できず。",
       "tags": [
         "漏えい",
         "サイバー攻撃",
@@ -1890,7 +1890,7 @@
       "summary": "医療法等改正法により厚生労働大臣が作成することとされた「医療情報化推進方針」について、第1期の対象期間が2026年10月1日〜2030年3月31日とされている。2026年8月27日の第213回社会保障審議会医療保険部会に方針案が示され、医療情報化推進の意義と基本的な方向、国・DX審査支払機構・国民健康保険団体連合会の取組を定める構成となっている。対象期間は3年以上6年以内で、医療計画・介護保険事業計画のスケジュールを踏まえ第1期は3年半、その後は当面3年ごとに見直す予定とされている。10/1に改組されたDX審査支払機構が本方針に基づき中期計画・年度計画を策定することになっており、オンライン資格確認・電子カルテ情報共有サービスの今後の拡張を規定する上位文書にあたる。",
       "whatIsNew": "10/13朝の確認で、第1期の始期が10/1であることと、方針の公布通知が関係団体に発出されていることを把握した。全国訪問看護事業協会が掲載した厚生労働省老健局の通知では、電子カルテ情報共有サービスの共有情報の拡大として、2026年度から介護事業所向け診療情報提供書、2027年度以降に訪問看護指示書・計画書・報告書等の開発・実装を目指すとされている。",
       "audience": "オンライン資格確認・電子カルテ情報共有サービスに関わる医療機関・保険者・医療IT事業者、介護・訪問看護事業者",
-      "dailyDiff": "12/1朝：検索で続報を確認できず。",
+      "dailyDiff": "12/4朝：検索で続報を確認できず。",
       "tags": [
         "医療DX",
         "制度の上位文書",
@@ -1980,7 +1980,7 @@
       "summary": "旭化成セラピューティクスが10/6、医療従事者向け情報提供サイト「Pharma DIGITAL」の会員データベースが不正アクセスを受け、個人情報が漏えいした可能性があると公表した。10/2に運営委託先の医薬情報ネットから報告を受けてサイトを即時停止し、侵入経路は是正済みとしている。対象は医療従事者約51万4,000名（氏名・所属施設名・施設住所・職種・診療科など）、これに加えてメールアドレス等が対象となる約4万4,000名、同社従業員約700名（氏名・メールアドレス・写真）。要配慮個人情報は保管しておらず、不正利用は現時点で確認されていないとしている。患者情報への言及はない。",
       "whatIsNew": "10/14朝の確認で、10/6の公表を新たに把握した。前回までの更新では未記録だった。",
       "audience": "医療機関の職員（医師・薬剤師等）、医療機関の情報セキュリティ担当",
-      "dailyDiff": "12/1朝：検索で続報を確認できず。",
+      "dailyDiff": "12/4朝：検索で続報を確認できず。",
       "tags": [
         "サイバー攻撃",
         "医療従事者情報",
@@ -2190,7 +2190,7 @@
         "incident-medley-atlink-20261014",
         "news-php2shell-20261021"
       ],
-      "dailyDiff": "12/1朝：検索で続報を確認できず。",
+      "dailyDiff": "12/4朝：検索で続報を確認できず。",
       "reviewState": "reviewed"
     },
     {
@@ -2207,7 +2207,7 @@
       "summary": "デジタル庁は10/27、全国の自治体等を対象に「マイナポータル自治体手続申請サービス」の本格運用を開始したと掲載した。これまで「ぴったりサービス」で提供してきた申請機能の移行先で、10/27から順次移行し、移行前の手続は引き続きぴったりサービスで提供する。住民側はマイナンバーカードでの本人確認・カード情報や申請用プロフィールの自動入力・申請状況と文書ファイルの確認、自治体側はオンラインでの修正依頼や審査後の文書ファイル発行ができる。",
       "whatIsNew": "10/27朝の確認で新規記録。デジタル庁の新着（10/27）。",
       "audience": "自治体の電子申請担当、マイナポータルで自治体手続を申請する住民、問い合わせ窓口",
-      "dailyDiff": "12/1朝：検索で続報を確認できず。",
+      "dailyDiff": "12/4朝：検索で続報を確認できず。",
       "tags": [
         "マイナポータル",
         "自治体",
@@ -2272,7 +2272,7 @@
       "summary": "デジタル庁は11/17付の報道発表で、マイクロソフト社の障害によるメール不着等の事象が解消したと公表した。古川大臣は11/17の会見で、11/13の障害により政府の情報システム基盤（GSS）でも一時メール等が利用できなくなり、首相から各府省庁へメール以外の連絡手段の確保などの指示があったと説明した。マイナンバー関連サービスへの影響は、確認した範囲では言及がない。",
       "whatIsNew": "11/20朝の確認で新規掲載。デジタル庁の新着一覧（11/17付）と大臣会見要旨（11/17実施・11/18掲載）で確認。報道発表本文は未精読（タイトルのみ確認）。",
       "audience": "政府・自治体の情報システム担当、広報・問い合わせ窓口",
-      "dailyDiff": "12/1朝：検索で続報を確認できず。",
+      "dailyDiff": "12/4朝：検索で続報を確認できず。",
       "tags": [
         "障害",
         "政府情報システム",
@@ -2325,7 +2325,7 @@
       "summary": "デジタル庁は11/20、ガバメントソリューションサービス（GSS）で提供するファイル共有サービス上のファイルの一部が外部に漏えいした可能性があると公表した。11/12に正規の共有相手先以外の者からのアクセスの可能性を検知し、同日サービスを停止。調査で7/30〜11/12の間に当該アクセスがあったことを確認した。ファイルには個人情報が含まれることも想定され、個人情報保護委員会に報告済み。二次被害は現時点で確認されていない。",
       "whatIsNew": "11/24の古川大臣会見（要旨は11/25掲載）で、大臣が経緯を説明。警察等と連携し、外部の専門事業者の協力も得て調査中とした。原因・検知が遅れた理由は「調査中」として回答せず、9月のGSS不正アクセス事案（約24.6万件）に続く事案であることを「大変重く受け止めている」と述べた。公表は特定の基準によらず、個人情報が含まれる可能性があると判断した時点で行ったと説明。GSSでは一般論として機密性の高い情報は扱わないことになっている趣旨の発言もあった。ファイル数・人数・影響府省庁・侵入経路は引き続き未公表（未確認）。",
       "audience": "府省庁・自治体の情報システム／情報セキュリティ担当、GSSでファイルを共有した外部事業者、広報・問い合わせ窓口",
-      "dailyDiff": "12/1朝：デジタル庁の新着一覧（11/27〜12/1分）に続報の掲載は確認できず。",
+      "dailyDiff": "12/4朝：検索で続報を確認できず。",
       "tags": [
         "不正アクセス",
         "情報漏えい",
@@ -2503,7 +2503,7 @@
           "active": true
         }
       ],
-      "dailyDiff": "12/1朝：検索で続報を確認できず。",
+      "dailyDiff": "12/4朝：検索で続報を確認できず。",
       "reviewState": "reviewed"
     },
     {
@@ -2583,7 +2583,7 @@
         "news-php2shell-20261021",
         "news-cyber-ministerial-20261026"
       ],
-      "dailyDiff": "12/1朝：検索で続報を確認できず。",
+      "dailyDiff": "12/4朝：検索で続報を確認できず。",
       "reviewState": "reviewed"
     },
     {
@@ -2707,7 +2707,7 @@
           "active": true
         }
       ],
-      "dailyDiff": "12/3朝：古川デジタル大臣が12/1の記者会見で本件に言及し、旧マイナポータルアプリを使わずマイナアプリへ更新するよう改めて呼びかけ（https://www.digital.go.jp/speech/minister-261201-01）。既公表内容の再説明のため重要更新扱いにしない。被害の報告は確認できず。",
+      "dailyDiff": "12/4朝：検索で続報（被害の報告・追加の修正）を確認できず。",
       "relatedIds": [
         "news-digital-phishing-20261130",
         "news-myna-app-auth-20260827"
@@ -2784,7 +2784,7 @@
         "news-myna-app-jvn-20261127",
         "incident-cert-renewal-congestion-20260902"
       ],
-      "dailyDiff": "12/3朝：検索で続報（被害件数・追加の注意喚起）を確認できず。",
+      "dailyDiff": "12/4朝：検索で続報を確認できず。",
       "reviewState": "reviewed"
     },
     {
@@ -2847,317 +2847,150 @@
       "relatedIds": [
         "news-fy2027-budget-request-20260902"
       ],
-      "dailyDiff": "12/1朝：新規記録。",
+      "dailyDiff": "12/4朝：X上で「任意利用の事実上の強制ではないか」との疑問が見られるが、拡散規模・主要媒体への波及は確認できず。公式の続報なし。",
       "reviewState": "reviewed"
     },
     {
-      "title": "どうして政府広報に「陰謀論YouTuber」だったのか…上限1.5億円で請け負った広告会社に聞いてはみたが",
+      "id": "news-mhlw-tomoiku-breach-20261203",
+      "title": "厚労省の委託事業「共育（トモイク）プロジェクト」サイトに不正アクセス：メールアドレス・電話番号など6,508名分が漏えいのおそれ（12/3公表、委託先は博報堂、再委託先はコクーンエイト）",
+      "category": "incident",
+      "polarity": "negative_watch",
       "status": "new",
       "severity": "low",
-      "detectedAt": "2026-11-20T11:50:12.347+09:00",
-      "publishedAt": "2026-11-18T20:00:00.000Z",
-      "lastMaterialUpdateAt": "2026-11-18T20:00:00.000Z",
-      "summary": "本文未取得。出典を参照してください。",
-      "dailyDiff": "2026-11-20の自動収集で新規検知。",
-      "reviewState": "unreviewed",
+      "detectedAt": "2026-12-04T08:00:00+09:00",
+      "publishedAt": "2026-12-03T00:00:00+09:00",
+      "lastMaterialUpdateAt": "2026-12-04T08:00:00+09:00",
+      "pinned": false,
+      "summary": "厚生労働省は12/3、委託事業「共働き・共育て推進事業（共育（トモイク）プロジェクト）」を受託する博報堂と再委託先のコクーンエイトから、同社が運営するウェブサイトへの第三者による不正アクセスで個人情報が漏えいしたおそれがあると報告を受けたと公表した。投稿型コンテンツの利用者やイベント申込者のメールアドレス・電話番号、一部企業担当者の氏名・連絡先など合計6,508名分。改ざん・削除の形跡や悪用・二次被害は確認されていないとしている。",
+      "whatIsNew": "12/4朝の検索で新規記録（厚労省の報道発表 12/3、共同通信も配信）。マイナ保険証・オンライン資格確認とは無関係の広報系サイト。検知日時・手口は未公表。",
+      "audience": "厚労省の広報・委託事業の担当、省庁サイトのセキュリティ担当",
+      "quantitativeMetrics": [
+        {
+          "label": "漏えいのおそれ",
+          "value": "6,508名分",
+          "note": "メールアドレス・電話番号、一部企業担当者の氏名・連絡先等"
+        },
+        {
+          "label": "悪用・二次被害",
+          "value": "確認されていない",
+          "note": "12/3公表時点"
+        }
+      ],
       "tags": [
-        "自動収集",
-        "広報候補"
+        "不正アクセス",
+        "委託先",
+        "厚生労働省",
+        "省庁サイト"
+      ],
+      "matchKeywords": [
+        "共育プロジェクト",
+        "トモイク",
+        "コクーンエイト"
       ],
       "publicVoices": [],
-      "factChecks": [],
+      "communicationRisks": [
+        "厚労省をかたる不審メールによる二次被害の可能性（厚労省が注意喚起）",
+        "JANIS・医薬品安定供給システムに続く厚労省関連の漏えいとして「厚労省のセキュリティ管理」への批判にまとめて語られる可能性"
+      ],
+      "factChecks": [
+        {
+          "claim": "マイナ保険証や医療情報が漏れた",
+          "assessment": "scope_separation",
+          "explanation": "対象は共働き・共育ての広報事業のサイトで、漏えいのおそれがあるのはメールアドレス・電話番号等。医療情報やマイナンバーに関する記載はない。"
+        }
+      ],
       "sources": [
         {
-          "type": "media",
-          "label": "東京新聞",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1abThqNjR4UGh1N01tUGdEVUpNQ1hKQmhMR01WRU1LcHFwWGFuTWwtVzIxRDNQd0FILThlSlFDdW9melk1U3lRU3ZlT05fNDBJMG84?oc=5",
-          "linkText": "報道記事を開く",
-          "publisher": "東京新聞",
-          "publishedAt": "2026-11-18T20:00:00.000Z",
-          "verifiedAt": "2026-11-20T11:50:12.347+09:00",
+          "type": "primary",
+          "label": "厚生労働省 委託事業に係る不正アクセスによる個人情報の漏えいのおそれについて（12/3）",
+          "url": "https://www.mhlw.go.jp/stf/newpage_77767.html",
+          "linkText": "一次情報を開く",
+          "publisher": "厚生労働省",
+          "publishedAt": "2026-12-03T00:00:00+09:00",
+          "verifiedAt": "2026-12-04T08:00:00+09:00",
           "active": true
         }
       ],
-      "id": "news-auto-20261118-foapl4",
-      "category": "other"
+      "relatedIds": [
+        "incident-janis-amr-20261027",
+        "incident-mhlw-iyakuhin-supply-20261117"
+      ],
+      "dailyDiff": "12/4朝：新規記録。",
+      "reviewState": "reviewed"
     },
     {
-      "title": "木原官房長官「広告会社の提案」 政府広報に陰謀論系人材起用で",
+      "id": "news-tsumura-karte-20261201",
+      "title": "ツムラの医療関係者向けサイト：外部サービス「KARTE」「ChatPlus」への不正アクセスでシステムID 52,933件が漏えい（12/1公表、氏名・施設名・パスワードは含まないと説明）",
+      "category": "incident",
+      "polarity": "negative_watch",
       "status": "new",
       "severity": "low",
-      "detectedAt": "2026-11-20T11:50:12.347+09:00",
-      "publishedAt": "2026-11-18T10:10:16.000Z",
-      "lastMaterialUpdateAt": "2026-11-18T10:10:16.000Z",
-      "summary": "本文未取得。出典を参照してください。",
-      "dailyDiff": "2026-11-20の自動収集で新規検知。",
-      "reviewState": "unreviewed",
+      "detectedAt": "2026-12-04T08:00:00+09:00",
+      "publishedAt": "2026-12-01T00:00:00+09:00",
+      "lastMaterialUpdateAt": "2026-12-04T08:00:00+09:00",
+      "pinned": false,
+      "summary": "ツムラは12/1、医療関係者向けサイトで使う外部サービスへの不正アクセスで、一部利用者の情報が漏えいまたはそのおそれがあると公表した。プレイドの「KARTE」でシステムユニークID 52,933件の漏えいを確認（氏名・施設名・メールアドレスは含まず、ログインID・パスワードとも異なると説明）。KARTE連携用クラウドの認証情報も影響を受け、メールアドレスと閲覧履歴77件が漏えいのおそれ。チャットサービス（ChatPlus）関連でも2,238 IDが対象の可能性。不正利用は確認していないとしている。",
+      "whatIsNew": "12/4朝の検索で新規記録（ツムラのお知らせ 12/1、日経・NHKが報道）。KARTEへの不正アクセス（プレイドが11/13に検知）の影響企業の一つで、医療従事者向けサイトでの波及例。",
+      "audience": "製薬企業の医療従事者向けサイト担当、医療機関の情報セキュリティ担当",
+      "quantitativeMetrics": [
+        {
+          "label": "KARTEのシステムID",
+          "value": "52,933件",
+          "note": "漏えいを確認。氏名・施設名・メールアドレスは含まないと説明"
+        },
+        {
+          "label": "メールアドレス・閲覧履歴",
+          "value": "77件",
+          "note": "漏えいのおそれ（取得の事実は未確認）"
+        },
+        {
+          "label": "ChatPlus関連",
+          "value": "2,238 ID",
+          "note": "IPアドレス・利用環境等が対象の可能性。KARTE分と一部重複"
+        }
+      ],
       "tags": [
-        "自動収集",
-        "広報候補"
+        "不正アクセス",
+        "委託先",
+        "製薬企業",
+        "医療従事者",
+        "KARTE"
+      ],
+      "matchKeywords": [
+        "ツムラ",
+        "KARTE",
+        "プレイド",
+        "ChatPlus"
       ],
       "publicVoices": [],
-      "factChecks": [],
+      "communicationRisks": [
+        "ツムラや関係企業をかたる不審メール・SMSの可能性（ツムラが注意喚起）",
+        "KARTE利用企業の公表が続いており、他の医療・製薬関連サイトにも波及する可能性"
+      ],
+      "factChecks": [
+        {
+          "claim": "医師の氏名や患者情報が漏れた",
+          "assessment": "unconfirmed",
+          "explanation": "ツムラは漏えいしたシステムIDに氏名・施設名・メールアドレスは含まれないと説明。患者情報についての記載はない。"
+        }
+      ],
       "sources": [
         {
-          "type": "media",
-          "label": "河北新報オンライン",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAwMlpZR0tJZnZhdTVFRnJyRHV1YUxQQlA2UjZwVFdzaEVLbHRTMkhreWNLZmxNSXpPSlB1RkdWZnlPNUZ5ZDhjNXR4a1ZER1BzMHppRzFTOVRDYkJRRnNjVkJ2SQ?oc=5",
-          "linkText": "報道記事を開く",
-          "publisher": "河北新報オンライン",
-          "publishedAt": "2026-11-18T10:10:16.000Z",
-          "verifiedAt": "2026-11-20T11:50:12.347+09:00",
+          "type": "primary",
+          "label": "ツムラ 医療関係者向けサイトで利用する外部サービスへの不正アクセスに関するお知らせ（12/1）",
+          "url": "https://www.tsumura.co.jp/news/topics/2026/202612011500.html",
+          "linkText": "一次情報を開く",
+          "publisher": "株式会社ツムラ",
+          "publishedAt": "2026-12-01T00:00:00+09:00",
+          "verifiedAt": "2026-12-04T08:00:00+09:00",
           "active": true
         }
       ],
-      "id": "news-auto-20261118-lw9ydr",
-      "category": "other"
-    },
-    {
-      "title": "木原官房長官「広告会社の提案」",
-      "status": "new",
-      "severity": "low",
-      "detectedAt": "2026-11-20T11:50:12.347+09:00",
-      "publishedAt": "2026-11-18T10:10:16.000Z",
-      "lastMaterialUpdateAt": "2026-11-18T10:10:16.000Z",
-      "summary": "本文未取得。出典を参照してください。",
-      "dailyDiff": "2026-11-20の自動収集で新規検知。",
-      "reviewState": "unreviewed",
-      "tags": [
-        "自動収集",
-        "広報候補"
+      "relatedIds": [
+        "news-asahikasei-pharmadigital-20261006"
       ],
-      "publicVoices": [],
-      "factChecks": [],
-      "sources": [
-        {
-          "type": "media",
-          "label": "下野新聞社",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDMl9mc0huYXNkZHk2SWFuVUpYbmdRVDNHNDdqYUpGSGJkLV8yOWNFRndUMTlXZWpOajJZdThRZHpiY29Yd1k3cmxmZXBKSUNuQ08xZmZXMWp4QjZJMVE?oc=5",
-          "linkText": "報道記事を開く",
-          "publisher": "下野新聞社",
-          "publishedAt": "2026-11-18T10:10:16.000Z",
-          "verifiedAt": "2026-11-20T11:50:12.347+09:00",
-          "active": true
-        }
-      ],
-      "id": "news-auto-20261118-blaho0",
-      "category": "other"
-    },
-    {
-      "title": "【重要】マイナンバーカード交付予約受付で利用する外部メール送信サービスへの不正アクセスおよび個人情報漏えいについて",
-      "status": "new",
-      "severity": "medium",
-      "detectedAt": "2026-11-20T11:50:12.347+09:00",
-      "publishedAt": "2026-11-13T08:00:00.000Z",
-      "lastMaterialUpdateAt": "2026-11-13T08:00:00.000Z",
-      "summary": "本文未取得。出典を参照してください。",
-      "dailyDiff": "2026-11-20の自動収集で新規検知。",
-      "reviewState": "unreviewed",
-      "tags": [
-        "自動収集",
-        "不具合候補（自治体・保険者）"
-      ],
-      "publicVoices": [],
-      "factChecks": [],
-      "sources": [
-        {
-          "type": "media",
-          "label": "栃木県高根沢町",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBtOThTOERZTFlZR19jOGFqWk1fY21qSzZFeU1PYmtONFR0eDVZakY0SUZIT1NMLWhVY3M4MGRpeG42aExmaEUyeEh3WG9TWlJRV291TUQwemQ0dDJoNWxwOGR4VDBkTWF3OTZndTR2UDFKdEg3LVFNWDhxQmRmQQ?oc=5",
-          "linkText": "報道記事を開く",
-          "publisher": "栃木県高根沢町",
-          "publishedAt": "2026-11-13T08:00:00.000Z",
-          "verifiedAt": "2026-11-20T11:50:12.347+09:00",
-          "active": true
-        }
-      ],
-      "id": "news-auto-20261113-49mhzk",
-      "category": "other"
-    },
-    {
-      "title": "マイナンバーカード受取・電子証明書更新は予約制",
-      "status": "new",
-      "severity": "low",
-      "detectedAt": "2026-11-20T11:50:12.347+09:00",
-      "publishedAt": "2026-11-16T08:00:00.000Z",
-      "lastMaterialUpdateAt": "2026-11-16T08:00:00.000Z",
-      "summary": "本文未取得。出典を参照してください。",
-      "dailyDiff": "2026-11-20の自動収集で新規検知。",
-      "reviewState": "unreviewed",
-      "tags": [
-        "自動収集"
-      ],
-      "publicVoices": [],
-      "factChecks": [],
-      "sources": [
-        {
-          "type": "media",
-          "label": "www.city.ome.tokyo.jp",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBvX3Jxak56bGphRm9lWUF3V0h5T1hsdTYwUTlYdnR0bkdKV055S3U1aV9reWVIUHhmQm12MkhvTngtSXYwNl9VVjVwWW9ZcHhiRDltT0h6SGhCdnI1MzJLYQ?oc=5",
-          "linkText": "報道記事を開く",
-          "publisher": "www.city.ome.tokyo.jp",
-          "publishedAt": "2026-11-16T08:00:00.000Z",
-          "verifiedAt": "2026-11-20T11:50:12.347+09:00",
-          "active": true
-        }
-      ],
-      "id": "news-auto-20261116-6c582h",
-      "category": "reference"
-    },
-    {
-      "title": "CLINITがクリニック向けに「30分無料セキュリティチェック」を開始する意義",
-      "status": "new",
-      "severity": "low",
-      "detectedAt": "2026-11-20T11:50:12.347+09:00",
-      "publishedAt": "2026-11-19T21:38:10+09:00",
-      "lastMaterialUpdateAt": "2026-11-19T21:38:10+09:00",
-      "summary": "CLINITでは、クリニック向けに「30分無料セキュリティチェック」をオンラインで実施しています。厚生労働省のチェックリストをベースに、現在のIT環境や対策状況をヒアリングし、優先して確認すべき課題や今後の進め方をご案内します。",
-      "dailyDiff": "2026-11-20の自動収集で新規検知。",
-      "reviewState": "unreviewed",
-      "tags": [
-        "自動収集"
-      ],
-      "publicVoices": [],
-      "factChecks": [],
-      "sources": [
-        {
-          "type": "media",
-          "label": "ニュースメディアVOIX",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVLUJMMUZvRDcxS2NsUG9mRmtVUGdtY08yYTd1TERrOGp6anFxcHJXdHhYV0NXZnBIUGg0SXM5NHRrdkpiRWxwSGYwMUl2X3NiZ2tPbmNKVk5iVUZJelRzOXRCY1BkWFd5LWc?oc=5",
-          "linkText": "報道記事を開く",
-          "publisher": "ニュースメディアVOIX",
-          "publishedAt": "2026-11-19T21:38:10+09:00",
-          "verifiedAt": "2026-11-20T11:50:12.347+09:00",
-          "active": true
-        }
-      ],
-      "id": "news-auto-20261119-h3aum6",
-      "category": "commentary",
-      "polarity": "neutral"
-    },
-    {
-      "title": "CLINIT、クリニック向け「30分無料セキュリティチェック」受付を開始",
-      "status": "new",
-      "severity": "low",
-      "detectedAt": "2026-11-20T11:50:12.347+09:00",
-      "publishedAt": "2026-11-19T21:30:32+09:00",
-      "lastMaterialUpdateAt": "2026-11-19T21:30:32+09:00",
-      "summary": "［CLINIT株式会社］厚労省チェックリストをもとに、優先すべき課題と進め方をオンラインで案内。現状確認から設定改善・復旧準備までの支援にも対応。CLINIT（クリニット）株式会社（東京都品川区、代表取締役：松本 健一郎）は、クリニック向けの「30分無料セキュリティチェック」の受付を開始しました。",
-      "dailyDiff": "2026-11-20の自動収集で新規検知。",
-      "reviewState": "unreviewed",
-      "tags": [
-        "自動収集"
-      ],
-      "publicVoices": [],
-      "factChecks": [],
-      "sources": [
-        {
-          "type": "media",
-          "label": "ニコニコニュース",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyS2taNlI2aVNnREZHYVZjREkzakVCWFVRQ0xhVXZoRlN2UlNwUTBkUDAtRUVoU0VpNkwyWHVnMFJ1MzQ3dHhxOXJnSUFnVXQwSkR3c3Z2bUJOWTBENTB0eFc3R1ZEMHlQ?oc=5",
-          "linkText": "報道記事を開く",
-          "publisher": "ニコニコニュース",
-          "publishedAt": "2026-11-19T21:30:32+09:00",
-          "verifiedAt": "2026-11-20T11:50:12.347+09:00",
-          "active": true
-        }
-      ],
-      "id": "news-auto-20261119-3yibgi",
-      "category": "commentary",
-      "polarity": "neutral"
-    },
-    {
-      "title": "CLINIT、クリニック向け「30分無料セキュリティチェック」受付を開始",
-      "status": "new",
-      "severity": "low",
-      "detectedAt": "2026-11-20T11:50:12.347+09:00",
-      "publishedAt": "2026-11-19T14:46:00+09:00",
-      "lastMaterialUpdateAt": "2026-11-19T14:46:00+09:00",
-      "summary": "CLINITでは、クリニック向けに「30分無料セキュリティチェック」をオンラインで実施しています。厚生労働省のチェックリストをベースに、現在のIT環境や対策状況をヒアリングし、優先して確認すべき課題や今後の進め方をご案内します。",
-      "dailyDiff": "2026-11-20の自動収集で新規検知。",
-      "reviewState": "unreviewed",
-      "tags": [
-        "自動収集"
-      ],
-      "publicVoices": [],
-      "factChecks": [],
-      "sources": [
-        {
-          "type": "media",
-          "label": "時事ドットコム",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44TGdneno4UDU4U3BDM0VBalIyWVJlRTRNT3dsWUJPbmxvSVYyOTJ6SDBFamhfUGFOS3ZuUElnelV3Z1JFV2pOQ1RURXphSkxHQVRJeVVnN0oyVGdRRFgtRFhja0ZYblhoQ0cw?oc=5",
-          "linkText": "報道記事を開く",
-          "publisher": "時事ドットコム",
-          "publishedAt": "2026-11-19T14:46:00+09:00",
-          "verifiedAt": "2026-11-20T11:50:12.347+09:00",
-          "active": true
-        }
-      ],
-      "id": "news-auto-20261119-gv4eoe",
-      "category": "commentary",
-      "polarity": "neutral"
-    },
-    {
-      "title": "不動産クラウドファンディングサービス「TORCHES」にオンライン本人確認サービス「LIQUID eKYC」を提供",
-      "status": "new",
-      "severity": "low",
-      "detectedAt": "2026-11-20T11:50:12.347+09:00",
-      "publishedAt": "2026-11-19T13:04:23+09:00",
-      "lastMaterialUpdateAt": "2026-11-19T13:04:23+09:00",
-      "summary": "こんにちは、みるです🌿 突然だけど、みんなは「不動産クラウドファンディング」って知ってる？ 実は私、ずっと気になってはいたものの、なかなか始められずにいたんだよね。 というのも…… 正直、なんだか怪しくない？って思ってた😂 例えば、 登録するだけで数千円もらえるって本当？",
-      "dailyDiff": "2026-11-20の自動収集で新規検知。",
-      "reviewState": "unreviewed",
-      "tags": [
-        "自動収集"
-      ],
-      "publicVoices": [],
-      "factChecks": [],
-      "sources": [
-        {
-          "type": "media",
-          "label": "株式会社Liquid",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1JSlhYYjJzZzFENDljdTVHeW56YU9vLTI3WUhZbGlDYUs1NXpiZFNVWm1NdXlSOFdMSUk2ZnN3U0Y4YnA1ZVlYNkUyLXNnUnRwMTJDaThEUDRSQ0Vj?oc=5",
-          "linkText": "報道記事を開く",
-          "publisher": "株式会社Liquid",
-          "publishedAt": "2026-11-19T13:04:23+09:00",
-          "verifiedAt": "2026-11-20T11:50:12.347+09:00",
-          "active": true
-        }
-      ],
-      "id": "news-auto-20261119-69gfv9",
-      "category": "commentary",
-      "polarity": "neutral"
-    },
-    {
-      "title": "住民記録システム移行作業でテストデータを誤送信しマイナンバーカード失効",
-      "status": "new",
-      "severity": "low",
-      "detectedAt": "2026-11-20T11:50:12.347+09:00",
-      "publishedAt": "2026-11-16T23:05:08.000Z",
-      "lastMaterialUpdateAt": "2026-11-16T23:05:08.000Z",
-      "summary": "本文未取得。出典を参照してください。",
-      "dailyDiff": "2026-11-20の自動収集で新規検知。",
-      "reviewState": "unreviewed",
-      "tags": [
-        "自動収集"
-      ],
-      "publicVoices": [],
-      "factChecks": [],
-      "sources": [
-        {
-          "type": "media",
-          "label": "ScanNetSecurity",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1acHpCYUppNW9DUVpoWkt1QXJpYWFNcTZsbjIyeHYwMVNGMHREaVRtOGpraW15bUQ2RC0xa21oMlltM20tY0JMZ1dIanV3bUJFWml0OEZQN0JTXzdfZEJrZ3FYZ3NxeUR2cHFFbQ?oc=5",
-          "linkText": "報道記事を開く",
-          "publisher": "ScanNetSecurity",
-          "publishedAt": "2026-11-16T23:05:08.000Z",
-          "verifiedAt": "2026-11-20T11:50:12.347+09:00",
-          "active": true
-        }
-      ],
-      "id": "news-auto-20261116-np3y2z",
-      "category": "commentary",
-      "polarity": "neutral"
+      "dailyDiff": "12/4朝：新規記録。",
+      "reviewState": "reviewed"
     },
     {
       "title": "マイナンバーカード・インフォ（民間事業者向け情報）Vol.161、162、163を掲載しました",
@@ -6039,7 +5872,8 @@
         }
       ],
       "id": "news-auto-20261203-3721kv",
-      "category": "reference"
+      "category": "commentary",
+      "polarity": "neutral"
     },
     {
       "title": "【注意喚起】マイナンバーカード更新を装った詐欺メールについて",
@@ -6293,7 +6127,7 @@
       "detectedAt": "2026-12-04T06:20:15.650+09:00",
       "publishedAt": "2026-12-02T16:10:00+09:00",
       "lastMaterialUpdateAt": "2026-12-02T16:10:00+09:00",
-      "summary": "SB C&amp;S（東京都港区、草川和哉代表取締役社長 兼 CEO）は27日、パナソニック コネクトグループ（ケン・セイングループCEO）が展開する医療機関・薬局向け「顔認証付きカードリーダー」の新モデルの取り扱いを開始すると発表した。",
+      "summary": "SB C&S（東京都港区、草川和哉代表取締役社長 兼 CEO）は27日、パナソニック コネクトグループ（ケン・セイングループCEO）が展開する医療機関・薬局向け「顔認証付きカードリーダー」の新モデルの取り扱いを開始すると発表した。",
       "dailyDiff": "2026-12-04の自動収集で新規検知。",
       "reviewState": "unreviewed",
       "tags": [
@@ -6409,6 +6243,312 @@
       "id": "news-auto-20261202-gn1irq",
       "category": "commentary",
       "polarity": "negative"
+    },
+    {
+      "title": "マイナンバーカードの普及と利活用に関するダッシュボードを更新しました",
+      "status": "new",
+      "severity": "low",
+      "detectedAt": "2026-12-04T19:55:21.390+09:00",
+      "publishedAt": "2026-12-04T06:00:00.000Z",
+      "lastMaterialUpdateAt": "2026-12-04T06:00:00.000Z",
+      "summary": "本文未取得。出典を参照してください。",
+      "dailyDiff": "2026-12-04の自動収集で新規検知。",
+      "reviewState": "unreviewed",
+      "tags": [
+        "自動収集"
+      ],
+      "publicVoices": [],
+      "factChecks": [],
+      "sources": [
+        {
+          "type": "media",
+          "label": "デジタル庁",
+          "url": "https://www.digital.go.jp/resources/govdashboard/mynumber_card_penetration_usage",
+          "linkText": "報道記事を開く",
+          "publisher": "デジタル庁",
+          "publishedAt": "2026-12-04T06:00:00.000Z",
+          "verifiedAt": "2026-12-04T19:55:21.390+09:00",
+          "active": true
+        }
+      ],
+      "id": "news-auto-20261204-ja390o",
+      "category": "reference"
+    },
+    {
+      "title": "マイナンバーカードの署名用電子証明書の失効について",
+      "status": "new",
+      "severity": "low",
+      "detectedAt": "2026-12-04T19:55:21.390+09:00",
+      "publishedAt": "2026-12-03T23:57:47.000Z",
+      "lastMaterialUpdateAt": "2026-12-03T23:57:47.000Z",
+      "summary": "本文未取得。出典を参照してください。",
+      "dailyDiff": "2026-12-04の自動収集で新規検知。",
+      "reviewState": "unreviewed",
+      "tags": [
+        "自動収集"
+      ],
+      "publicVoices": [],
+      "factChecks": [],
+      "sources": [
+        {
+          "type": "media",
+          "label": "本庄市ホームページ",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jTDlVY0U1Sjk1eGt1QWQ4TkpHZm5fOFVIUEdQeEwxaFNudUNlbjN2UVRHZEUyOG9HNlNwUUdXSGhfR25iY3VhMXBTQ1Y3a2FPcGlUUmtBZGt5dm5MWFN1OV9Nd1lITmdY?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "本庄市ホームページ",
+          "publishedAt": "2026-12-03T23:57:47.000Z",
+          "verifiedAt": "2026-12-04T19:55:21.390+09:00",
+          "active": true
+        }
+      ],
+      "id": "news-auto-20261203-k2ohd5",
+      "category": "reference"
+    },
+    {
+      "title": "マイナンバーカードや電子証明書の更新等を装った詐欺メールにご注意ください",
+      "status": "new",
+      "severity": "low",
+      "detectedAt": "2026-12-04T19:55:21.390+09:00",
+      "publishedAt": "2026-12-03T14:00:07+09:00",
+      "lastMaterialUpdateAt": "2026-12-03T14:00:07+09:00",
+      "summary": "■3行でまとめると ・11月28日ごろから、デジタル庁を名乗って「マイナンバーカードの電子証明書を更新して」とうながす偽メールが、いくつも見つかっています。 ・電子証明書の更新は市区町村の窓口でしかできません。スマホやパソコンからは申し込めません。 ...",
+      "dailyDiff": "2026-12-04の自動収集で新規検知。",
+      "reviewState": "unreviewed",
+      "tags": [
+        "自動収集"
+      ],
+      "publicVoices": [],
+      "factChecks": [],
+      "sources": [
+        {
+          "type": "media",
+          "label": "精華町",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9CQ1pGY3F4Zk9fX3owRTZ6ei1ZZFFEclM5SDM2UmhWeTZ5RzN5V0QwUHNFTzJnVjNDUU5kS2pKM3FDaUJPa3B2cjBiY1pLd0pRSUpTOV9fbkRZbEZMZHVVVW9SUkV0NHg4VVppQzJMOA?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "精華町",
+          "publishedAt": "2026-12-03T14:00:07+09:00",
+          "verifiedAt": "2026-12-04T19:55:21.390+09:00",
+          "active": true
+        }
+      ],
+      "id": "news-auto-20261203-jsen3d",
+      "category": "reference"
+    },
+    {
+      "title": "マイナンバーカード更新に関する詐欺メールにご注意ください！",
+      "status": "new",
+      "severity": "low",
+      "detectedAt": "2026-12-04T19:55:21.390+09:00",
+      "publishedAt": "2026-12-01T18:11:15.000Z",
+      "lastMaterialUpdateAt": "2026-12-01T18:11:15.000Z",
+      "summary": "本文未取得。出典を参照してください。",
+      "dailyDiff": "2026-12-04の自動収集で新規検知。",
+      "reviewState": "unreviewed",
+      "tags": [
+        "自動収集"
+      ],
+      "publicVoices": [],
+      "factChecks": [],
+      "sources": [
+        {
+          "type": "media",
+          "label": "加須市",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxR3hRbHBXaUcxM2ctQzBmY25FOFBEU0RjRlQ5M1k5NWlFM2U5V2NYbk9aS1V2cUtxUHNCREVveFRZQTV0aVZ1TkhoeFUtdE9lVW1hTXZoNTFoYmlhbXFwUU05b2pRazBWY3h3NG5law?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "加須市",
+          "publishedAt": "2026-12-01T18:11:15.000Z",
+          "verifiedAt": "2026-12-04T19:55:21.390+09:00",
+          "active": true
+        }
+      ],
+      "id": "news-auto-20261201-cjxnjm",
+      "category": "reference"
+    },
+    {
+      "title": "【厚生労働省】修学旅行や部活動でマイナ保険証を持参できない場合は？資格情報のPDFや資格確認書の写しで受診する方法",
+      "status": "new",
+      "severity": "low",
+      "detectedAt": "2026-12-04T19:55:21.390+09:00",
+      "publishedAt": "2026-12-04T07:33:23+09:00",
+      "lastMaterialUpdateAt": "2026-12-04T07:33:23+09:00",
+      "summary": "スマートフォンをマイナ保険証として使える医療機関・薬局が増えています。厚生労働省の資料では、2026年6月7日時点でスマホで受付ができる施設は12万5047でした。",
+      "dailyDiff": "2026-12-04の自動収集で新規検知。",
+      "reviewState": "unreviewed",
+      "tags": [
+        "自動収集"
+      ],
+      "publicVoices": [],
+      "factChecks": [],
+      "sources": [
+        {
+          "type": "media",
+          "label": "DXマガジン",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yakcyVnN5VnVQaXhKZFJMOGFzMkZkLV9ONHNodW01Y1d2X0tHMzJydnNNTHNyb2cxbXd2UThKQ2owX29uMmxhQlhvYmVPWlExc3c?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "DXマガジン",
+          "publishedAt": "2026-12-04T07:33:23+09:00",
+          "verifiedAt": "2026-12-04T19:55:21.390+09:00",
+          "active": true
+        }
+      ],
+      "id": "news-auto-20261204-hs4d5n",
+      "category": "commentary",
+      "polarity": "neutral"
+    },
+    {
+      "title": "10月20日にAndroidのマイナンバーカードが開始。スマホのマイナ保険証の利用は累計500万件超。受付できる施設はいくつ？",
+      "status": "new",
+      "severity": "low",
+      "detectedAt": "2026-12-04T19:55:21.390+09:00",
+      "publishedAt": "2026-12-03T17:48:00+09:00",
+      "lastMaterialUpdateAt": "2026-12-03T17:48:00+09:00",
+      "summary": "スマートフォンをマイナ保険証として使える医療機関・薬局が増えています。厚生労働省の資料では、2026年6月7日時点でスマホで受付ができる施設は12万5047でした。",
+      "dailyDiff": "2026-12-04の自動収集で新規検知。",
+      "reviewState": "unreviewed",
+      "tags": [
+        "自動収集"
+      ],
+      "publicVoices": [],
+      "factChecks": [],
+      "sources": [
+        {
+          "type": "media",
+          "label": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRVRoU3UzYjUydVp0VG5FLTNqVjNvUDNSRmE2cHNiaHhiLUpzWFBIZ2lFU2oyT2kzWTZ5WlpIbFhxQ3RwUV9iNnVKUkJndGtrcjdOZ2FLX3VDeHdyYUttZlRXcjEzRDlQX1JTMERoVjE0MjlTXy0takcxMXNBUmJWd2VXQ3Q3TFRS?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "Yahoo!ニュース",
+          "publishedAt": "2026-12-03T17:48:00+09:00",
+          "verifiedAt": "2026-12-04T19:55:21.390+09:00",
+          "active": true
+        }
+      ],
+      "id": "news-auto-20261203-mo8omj",
+      "category": "commentary",
+      "polarity": "neutral"
+    },
+    {
+      "title": "健康保険組合向け電子申請、2027年2月中旬からe-Govに移行！マイナポータル経由の申請も延長",
+      "status": "new",
+      "severity": "low",
+      "detectedAt": "2026-12-04T19:55:21.390+09:00",
+      "publishedAt": "2026-12-03T15:58:12+09:00",
+      "lastMaterialUpdateAt": "2026-12-03T15:58:12+09:00",
+      "summary": "本文未取得。出典を参照してください。",
+      "dailyDiff": "2026-12-04の自動収集で新規検知。",
+      "reviewState": "unreviewed",
+      "tags": [
+        "自動収集"
+      ],
+      "publicVoices": [],
+      "factChecks": [],
+      "sources": [
+        {
+          "type": "media",
+          "label": "創業手帳株式会社",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBaQ3hQS01CUFJBbEVtTnBfdDJnU3lRcUVPUC1mc0o0QTc4TTVHdzFOY0xiVGU1Z3pUa21fbGdOck1zeFByUzAybDRGanJhRnJ4ZVpN?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "創業手帳株式会社",
+          "publishedAt": "2026-12-03T15:58:12+09:00",
+          "verifiedAt": "2026-12-04T19:55:21.390+09:00",
+          "active": true
+        }
+      ],
+      "id": "news-auto-20261203-lo3azv",
+      "category": "commentary",
+      "polarity": "neutral"
+    },
+    {
+      "title": "【マイナ保険証】12月11日以降、マイナポータルの医療費通知情報に10月の診療分が加わる。課税所得500万円の人が今年医療費を20万円払っていれば、医療費控除で所得税は「2万円」軽くなる計算（LIMO）",
+      "status": "new",
+      "severity": "low",
+      "detectedAt": "2026-12-04T19:55:21.390+09:00",
+      "publishedAt": "2026-12-03T05:59:00+09:00",
+      "lastMaterialUpdateAt": "2026-12-03T05:59:00+09:00",
+      "summary": "「保険証を出してください」と言われて、昔ながらの紙（カード型）の健康保険証を出そうとしていませんか。実は、従来の健康保険証の有効期限は2025年12月1日で終了しています。知らないまま受診に行くと、受付で戸惑うことになります。今の仕組みを整理しました ...",
+      "dailyDiff": "2026-12-04の自動収集で新規検知。",
+      "reviewState": "unreviewed",
+      "tags": [
+        "自動収集"
+      ],
+      "publicVoices": [],
+      "factChecks": [],
+      "sources": [
+        {
+          "type": "media",
+          "label": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfNmE4ODNLMm91N1F4RkV2bDZGOWpDTWhmTTl5NU9NU2FlcU5HT2hTWUtFMGFkWG1oMEV3bnQtSEpERGU2aHBORkdna29paFBsZ3RlcHh0a1JveWROUzhUWjRuZjFZYWhSelpmUFdhcGh2RnlmNWhBbDl4bE5qSTA?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "Yahoo!ニュース",
+          "publishedAt": "2026-12-03T05:59:00+09:00",
+          "verifiedAt": "2026-12-04T19:55:21.390+09:00",
+          "active": true
+        }
+      ],
+      "id": "news-auto-20261203-aicyot",
+      "category": "commentary",
+      "polarity": "neutral"
+    },
+    {
+      "title": "マイナンバーカード｢保有率が低い市区町村｣｢保有率が高い市区町村｣ランキングTOP300！ 14ページ目 | ライフ",
+      "status": "new",
+      "severity": "medium",
+      "detectedAt": "2026-12-04T19:55:21.390+09:00",
+      "publishedAt": "2026-12-03T05:00:00+09:00",
+      "lastMaterialUpdateAt": "2026-12-03T05:00:00+09:00",
+      "summary": "そこで総務省のデータを基に、人口3万人以上の全国743市区町村を対象に、マイナンバーカードの保有率が低い自治体、高い自治体をそれぞれランキングにした。なお、保有枚数は累計の交付枚数とは異なり、死亡や有効期限切れなどによって廃止されたカードの枚数を除い ...",
+      "dailyDiff": "2026-12-04の自動収集で新規検知。",
+      "reviewState": "unreviewed",
+      "tags": [
+        "自動収集"
+      ],
+      "publicVoices": [],
+      "factChecks": [],
+      "sources": [
+        {
+          "type": "media",
+          "label": "東洋経済オンライン",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yVmM2SWI3REFIamJJN2dxNmNoYVpTb084bkh0cDVUSDV4QmJuNlFIV04zdHBwTXJYLUhXVGtkQVU2Y040QWJpWGZQYnVsVTRwUGF1amVQamp3QzFI?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "東洋経済オンライン",
+          "publishedAt": "2026-12-03T05:00:00+09:00",
+          "verifiedAt": "2026-12-04T19:55:21.390+09:00",
+          "active": true
+        }
+      ],
+      "id": "news-auto-20261203-23tp9g",
+      "category": "commentary",
+      "polarity": "neutral"
+    },
+    {
+      "title": "【マイナ保険証】配偶者や子どもの扶養が12月に変わる家庭は、保険証の切り替えが反映される前の受診に注意。全額を立て替えても、小学校入学前の子どもなら「8割」が戻る（LIMO）",
+      "status": "new",
+      "severity": "low",
+      "detectedAt": "2026-12-04T19:55:21.390+09:00",
+      "publishedAt": "2026-12-02T13:39:00+09:00",
+      "lastMaterialUpdateAt": "2026-12-02T13:39:00+09:00",
+      "summary": "マイナ保険証の資格情報が切り替わる前に受診して、医療費の全額（10割）を払った。健康保険の扶養に入ったばかりの家族なら、保険で計算した医療費の7割（小学校入学前の子どもは8割）が療養費としてあとから戻ります。医療費1万円の受診なら、戻るのは7000円です。",
+      "dailyDiff": "2026-12-04の自動収集で新規検知。",
+      "reviewState": "unreviewed",
+      "tags": [
+        "自動収集"
+      ],
+      "publicVoices": [],
+      "factChecks": [],
+      "sources": [
+        {
+          "type": "media",
+          "label": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNZXd3UVpSOXBJNGEydERLMWMwZFlaQkdITmt2NDFTb3RkcC05dWF2Zm1xVnBDbnYxU0Noa3N2U3J5emZ4OFlzN01UaF82MktmRVBnS2NkODk1dzhOU1JwRks3MGZrazVyd2d1UHU1R2NSN015YU5Tc2xKamFHZk0?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "Yahoo!ニュース",
+          "publishedAt": "2026-12-02T13:39:00+09:00",
+          "verifiedAt": "2026-12-04T19:55:21.390+09:00",
+          "active": true
+        }
+      ],
+      "id": "news-auto-20261202-6zyqjo",
+      "category": "commentary",
+      "polarity": "neutral"
     }
   ],
   "incidents": [
@@ -6430,7 +6570,7 @@
       "medicalImpact": "窓口で過大な自己負担が発生する可能性。",
       "officialStatus": "8/30に市が調査状況を更新。対象人数の確定は未了。",
       "cyberAttack": false,
-      "dailyDiff": "12/1朝：検索で続報を確認できず。",
+      "dailyDiff": "12/4朝：検索で続報を確認できず。",
       "tags": [
         "負担割合",
         "限度額区分"
@@ -6535,7 +6675,7 @@
       "medicalImpact": "資格反映の遅延が生じる可能性。",
       "officialStatus": "公式の追加公表なし。",
       "cyberAttack": false,
-      "dailyDiff": "12/1朝：検索で続報を確認できず。",
+      "dailyDiff": "12/4朝：検索で続報を確認できず。",
       "sources": [
         {
           "type": "primary",
@@ -6561,7 +6701,7 @@
       "affectedCountNote": "更新待ち",
       "cause": "連携工程を確認中。",
       "cyberAttack": false,
-      "dailyDiff": "12/1朝：検索で続報を確認できず。",
+      "dailyDiff": "12/4朝：検索で続報を確認できず。",
       "sources": [
         {
           "type": "primary",
@@ -6588,7 +6728,7 @@
       "cause": "資格登録・連携工程を確認中。",
       "medicalImpact": "資格確認ができない可能性。",
       "cyberAttack": false,
-      "dailyDiff": "12/1朝：検索で続報を確認できず。",
+      "dailyDiff": "12/4朝：検索で続報を確認できず。",
       "sources": [
         {
           "type": "primary",
@@ -6620,7 +6760,7 @@
       "medicalImpact": "利用登録・認証導線に影響。オンライン資格確認自体への波及は確認されていない。",
       "officialStatus": "全面解消の明示なし。",
       "cyberAttack": false,
-      "dailyDiff": "12/1朝：認証／ログインの新規不具合報告は確認できず。脆弱性の修正公表（11/30）は別案件として記録。",
+      "dailyDiff": "12/4朝：検索で続報を確認できず。",
       "sources": [
         {
           "type": "media",
@@ -6696,7 +6836,7 @@
       "medicalImpact": "オンライン資格確認自体は通常どおり利用可能。",
       "officialStatus": "事前公表済み。",
       "cyberAttack": false,
-      "dailyDiff": "12/1朝：検索で続報を確認できず。",
+      "dailyDiff": "12/4朝：検索で続報を確認できず。",
       "tags": [
         "計画停止",
         "障害ではない"
@@ -6738,7 +6878,7 @@
       "cause": "通信障害",
       "medicalImpact": "連携医療機関における検査結果参照に支障。",
       "cyberAttack": false,
-      "dailyDiff": "12/1朝：検索で続報を確認できず。",
+      "dailyDiff": "12/4朝：検索で続報を確認できず。",
       "sources": [
         {
           "type": "primary",
@@ -6769,7 +6909,7 @@
       "medicalImpact": "医療機関ブランドと検索流入の信頼性に影響。",
       "cyberAttack": true,
       "officialStatus": "事業者が経緯を公表、調査中。",
-      "dailyDiff": "12/1朝：検索で続報を確認できず。",
+      "dailyDiff": "12/4朝：検索で続報を確認できず。",
       "tags": [
         "サイバー攻撃",
         "SEOポイズニング"
@@ -6815,7 +6955,7 @@
       "whatIsNew": "12/1朝：開発者サイトが11/30に更新され、12/4（金）21:00〜12/5（土）8:00、12/12（土）3:00〜5:00、12/17（木）20:00〜12/18（金）1:00、12/21（月）0:00〜4:00の停止枠などを新たに確認。12/1 0:00〜2:30の旅券申請停止は埼玉県の案内でも確認（完了）。外務省の旅券ページは未確認。",
       "audience": "マイナポータルで旅券申請する利用者、医療系API利用事業者",
       "lastMaterialUpdateAt": "2026-12-01T08:00:00+09:00",
-      "dailyDiff": "12/3朝：開発者サイトは11/30更新のまま（新しい停止枠の追加なし）、稼働状況は「正常に稼働しております」で障害告知なし。次は12/4（金）21:00〜12/5（土）8:00の医療系を含む3API、12/5（土）4:00〜12/6（日）24:00の旅券オンライン申請停止、12/5（土）9:00〜12/7（月）0:00の戸籍関係情報。外務省の旅券ページは今回も未確認。",
+      "dailyDiff": "12/4朝：開発者サイトは11/30更新のまま（新しい停止枠の追加なし）、稼働状況は「正常に稼働しております」で障害告知なし。今夜12/4（金）21:00〜12/5（土）8:00に自己情報取得API・医療保険情報取得API・PMH情報連携APIの計画メンテナンス、12/5（土）9:00〜12/7（月）0:00は戸籍関係情報が取得不可。次の大きな枠は12/12（土）3:00〜5:00（利用登録系含む）と12/12（土）22:00〜12/13（日）の申請系API。外務省の旅券ページは取得できず（403）、12/5〜12/6の旅券オンライン申請停止は既報の案内のまま未再確認。",
       "tags": [
         "計画停止",
         "障害ではない",
@@ -6962,7 +7102,7 @@
       "status": "attention",
       "severity": "high",
       "publishedAt": "2026-09-02T00:00:00+09:00",
-      "lastMaterialUpdateAt": "2026-12-04T06:20:15.650+09:00",
+      "lastMaterialUpdateAt": "2026-12-04T19:55:21.390+09:00",
       "affectedCount": null,
       "affectedCountNote": "2026年度：カード更新590万件超・電子証明書更新1,430万件超の見込み",
       "symptoms": "立川市は待ち時間「60分以上」が多いと明記。姫路市はコールセンター電話がつながりにくい状態が継続。2016年度から本格交付した初回更新需要が集中している。",
@@ -7124,12 +7264,23 @@
         },
         {
           "type": "media",
+          "label": "精華町",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9CQ1pGY3F4Zk9fX3owRTZ6ei1ZZFFEclM5SDM2UmhWeTZ5RzN5V0QwUHNFTzJnVjNDUU5kS2pKM3FDaUJPa3B2cjBiY1pLd0pRSUpTOV9fbkRZbEZMZHVVVW9SUkV0NHg4VVppQzJMOA?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "精華町",
+          "publishedAt": "2026-12-03T14:00:07+09:00",
+          "verifiedAt": "2026-12-04T19:55:21.390+09:00",
+          "active": true,
+          "note": "自動収集"
+        },
+        {
+          "type": "media",
           "label": "新潟市",
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRk5IWXpjZHJqN24zcTh4SFZ0dmxPVk01bE9LN1VSOG8xX1kwcl96WmtMLTJLeEFWWWE0YU50Q0lNTTB4SnNRRkQwLXV1VVBuMmI3ZGY1N1Q4NERjVkxiRUlSMENxeS1CbkZoOTNEWHRpaG1NZVlnaFp5RDZ3ZmZpc0lzRkJNTkU?oc=5",
           "linkText": "報道記事を開く",
           "publisher": "新潟市",
           "publishedAt": "2026-11-25T17:00:00+09:00",
-          "verifiedAt": "2026-12-04T06:20:15.650+09:00",
+          "verifiedAt": "2026-12-04T19:55:21.390+09:00",
           "active": true,
           "note": "自動収集"
         },
@@ -7140,7 +7291,7 @@
           "linkText": "報道記事を開く",
           "publisher": "岩出市",
           "publishedAt": "2026-11-24T08:00:00.000Z",
-          "verifiedAt": "2026-12-04T06:20:15.650+09:00",
+          "verifiedAt": "2026-12-04T19:55:21.390+09:00",
           "active": true,
           "note": "自動収集"
         },
@@ -7151,7 +7302,7 @@
           "linkText": "報道記事を開く",
           "publisher": "堺市",
           "publishedAt": "2026-11-20T08:00:00.000Z",
-          "verifiedAt": "2026-12-04T06:20:15.650+09:00",
+          "verifiedAt": "2026-12-04T19:55:21.390+09:00",
           "active": true,
           "note": "自動収集"
         },
@@ -7162,7 +7313,7 @@
           "linkText": "報道記事を開く",
           "publisher": "燕市",
           "publishedAt": "2026-11-16T08:00:00.000Z",
-          "verifiedAt": "2026-12-04T06:20:15.650+09:00",
+          "verifiedAt": "2026-12-04T19:55:21.390+09:00",
           "active": true,
           "note": "自動収集"
         },
@@ -7173,7 +7324,7 @@
           "linkText": "報道記事を開く",
           "publisher": "www.city.ome.tokyo.jp",
           "publishedAt": "2026-11-16T08:00:00.000Z",
-          "verifiedAt": "2026-12-04T06:20:15.650+09:00",
+          "verifiedAt": "2026-12-04T19:55:21.390+09:00",
           "active": true,
           "note": "自動収集"
         },
@@ -7184,18 +7335,7 @@
           "linkText": "報道記事を開く",
           "publisher": "伊東市",
           "publishedAt": "2026-11-16T08:00:00.000Z",
-          "verifiedAt": "2026-12-04T06:20:15.650+09:00",
-          "active": true,
-          "note": "自動収集"
-        },
-        {
-          "type": "media",
-          "label": "福津市",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMi1iSjFIcG44ZXNUd3FtUTZDdWJMcW5jS1dHaUtSSkFsRUthWnRCbUVYSVo0NFY4QmxJaHl0SXZvb2VtNnAzUDNqMmxsa2FLREs2ajJaRzZkZVU0MTdHNnk5LVptdTJGLWJzWnFMYzhPSzZDNkRCd05peHlBaVBpVzdoUHJTZw?oc=5",
-          "linkText": "報道記事を開く",
-          "publisher": "福津市",
-          "publishedAt": "2026-11-17T08:00:00.000Z",
-          "verifiedAt": "2026-12-04T06:20:15.650+09:00",
+          "verifiedAt": "2026-12-04T19:55:21.390+09:00",
           "active": true,
           "note": "自動収集"
         }
@@ -7225,7 +7365,7 @@
       "summary": "PMHによる医療費助成のオンライン資格確認について、FY2027以降の運営費を自治体がどう負担するかの事務連絡が掲載された。具体額は未確認。",
       "whatIsNew": "9/1付の事務連絡が自治体サイトに掲載された。",
       "audience": "PMH参加自治体、医療費助成の実施主体",
-      "dailyDiff": "12/1朝：検索で続報を確認できず。",
+      "dailyDiff": "12/4朝：検索で続報を確認できず。",
       "tags": [
         "PMH",
         "自治体運用費"
@@ -7472,7 +7612,7 @@
       "summary": "カーシェアリングサービス「タイムズカー」のWebサイトが9/25に不正アクセスを受け、約660万アカウントの個人情報と運転免許証等の顔写真付き本人確認書類画像約160万件が流出した。マイナンバーの漏洩は確認されていないが、JAEA不正アクセス事案（10/1公表）と時期が近接しており、身分証画像漏洩事案が短期間に2件重なる状況となっている。",
       "whatIsNew": "10/8朝の確認で、9/25のパーク24公表と9/29大臣会見での言及を新たに把握した。身分証画像の大規模漏洩として記録する。",
       "audience": "タイムズカー会員（現・退会済みを含む）、運転免許証等の画像をオンラインで提出する利用者全般",
-      "dailyDiff": "12/1朝：検索で続報を確認できず。",
+      "dailyDiff": "12/4朝：検索で続報を確認できず。",
       "tags": [
         "サイバー攻撃",
         "身分証画像漏洩",
@@ -7641,7 +7781,7 @@
       "summary": "ソフトバンク子会社のIDCフロンティアが提供する「IDCFクラウド」が10月7日未明にランサムウェア攻撃を受け、契約する495の企業・自治体に影響が出ている。10/14の第5報で同社は、被害を受けた東日本リージョン1の4ゾーン（tesla／henry／pascal／joule）について仮想サーバー内データの照会・持ち出しの痕跡は確認されず「外部へのデータの流出はなかったと判断」したと公表。スナップショットを利用していた194の利用者はバックアップの取り出しが可能と確認された一方、クラウドポータルでは48社の登録情報への不正照会が判明した。小平市・茨城県の公式サイトは10/15時点でも臨時ページのままで、行政の情報提供機能が民間クラウド事業者のインシデントで1週間以上停止している事例として記録する。",
       "whatIsNew": "10/27にIDCフロンティアが第7報を公表：侵入経路をポータル認証システムのOSS脆弱性と特定し、仮想化基盤の管理者権限が奪われたと説明。不正照会を受けたポータル登録情報は48社→最大71社（個人名等を含むのは2社→最大31社）に拡大し、最大4件のパスワード不正変更も判明。バックアップを取り出せる顧客は194社→206社。再発防止策として認証基盤の外部IdPへの刷新、IP制限・多要素認証の必須化、SBOM化などを挙げた。",
       "audience": "自治体のホームページ・電子申請を運用する情報政策担当、民間クラウドに行政サービスを委託している自治体・保険者",
-      "dailyDiff": "12/1朝：検索で続報を確認できず。",
+      "dailyDiff": "12/4朝：検索で続報を確認できず。",
       "tags": [
         "サイバー攻撃",
         "ランサムウェア",
@@ -7868,7 +8008,7 @@
       "summary": "東温市が10/5付で、システム障害によりマイナンバーカードに関する全ての手続き（カードの交付・電子証明書の更新等）が行えないと案内している。原因・影響人数・復旧見込みはいずれも未公表で、10/13時点でもページは10/5付のまま更新されていない。全国的な障害を示すJ-LIS等の公式告知は確認できておらず、現時点では単一自治体の事象として記録する。2026年度は電子証明書の更新ラッシュと重なっており、窓口停止が長引けば更新待ちが積み上がる可能性がある。",
       "whatIsNew": "10/13朝の確認で、東温市の10/5付の手続き停止案内を新たに把握した。10/9の更新時点では未記録。",
       "audience": "東温市でマイナンバーカードの交付・電子証明書更新を予定している市民",
-      "dailyDiff": "12/1朝：検索で続報を確認できず。",
+      "dailyDiff": "12/4朝：検索で続報を確認できず。",
       "tags": [
         "自治体",
         "窓口停止",
@@ -7950,7 +8090,7 @@
       "summary": "メドレーの産婦人科向け業務支援システム「@link」と患者向けアプリが第三者の不正アクセスを受け、10/14深夜から停止している。メドレーは10/23、9月下旬〜10月中旬に不正設置されたプログラム経由でデータベースから情報が取得され、患者の氏名・誕生月日・ログインID/パスワード・利用医療機関名・最終来院日等が外部に漏えいしたことを確認したと公表した。漏えい件数は未公表で調査継続中。サービスは全機能を作り直して再開する方針で、対象者には医療機関と連携して順次通知する。",
       "whatIsNew": "10/23公表で「漏えいの可能性」から「漏えいを確認」に変わった。漏えい項目・侵入期間（9月下旬〜10月中旬）・ログインパスワードを含むことが判明し、パスワード使い回しの変更を呼びかけ。",
       "audience": "@link利用の産婦人科医療機関と受診者・妊産婦、医療機関の情報セキュリティ担当",
-      "dailyDiff": "12/1朝：続報は検索で確認できず。厚木市立病院のWeb予約システム停止（11/27）は「Hospital Manager」で、@linkとは別のシステム（incident-atsugi-hp-webyoyaku-20261127で記録）。",
+      "dailyDiff": "12/4朝：検索で続報を確認できず。",
       "tags": [
         "サイバー攻撃",
         "患者情報",
@@ -8117,7 +8257,7 @@
       "summary": "荒尾市で、機器更新に起因するシステム障害によりマイナンバーカード・住民票関連の一部窓口手続きが10/16から停止していた。10/23更新で、カードの券面変更・新規申請・番号付き住民票・転入手続の4業務が復旧した。住民票の広域交付と戸籍の附票の写し（10/13以降の住所変更者）の2業務は停止が続き、復旧時期は未定。",
       "whatIsNew": "10/23更新で6業務中4業務が復旧。カード関連手続きは再開した。残る2業務は復旧時期未定。",
       "audience": "荒尾市でカード関連・住民票関連の手続きを予定している市民",
-      "dailyDiff": "12/1朝：検索で続報を確認できず。",
+      "dailyDiff": "12/4朝：検索で続報を確認できず。",
       "tags": [
         "自治体",
         "窓口停止",
@@ -8340,7 +8480,7 @@
       "summary": "アルカディアが提供する自治体防災メール配信「SpeeCAN RAIDEN」と、聴覚・言語障害者が消防に通報する「NET119」、消防団向け「119RAIDEN」が不正アクセスを受けた。10/13未明には防災メールの仕組みからフィッシングメール約142万通が送られた。漏えいの可能性があるのはSpeeCAN RAIDENでメールアドレス約313.6万件など（推定）、NET119で9,020件。名古屋市（NET119登録者557名）、秋田市・由利本荘市、志摩市など多くの自治体・消防本部が注意喚起を出している。",
       "whatIsNew": "第24報（10/30 17:30）でスマホサイトにログイン時2段階認証を追加。第25報（11/2 17:00）で、メール送信APIの不正利用の原因（アカウント漏えい＋総当たり、URLパースコンフュージョン脆弱性）を公表し、アカウント・パスワード変更後にメール送信API連携機能を再開する方針を示した（再開時期は未記載）。ダークウェブ調査の結果は後日報告。",
       "audience": "自治体の防災・消防担当、防災メールやNET119の登録住民（特に聴覚・言語障害のある人）",
-      "dailyDiff": "12/1朝：検索で続報を確認できず。",
+      "dailyDiff": "12/4朝：検索で続報を確認できず。",
       "tags": [
         "サイバー攻撃",
         "自治体",
@@ -8485,7 +8625,7 @@
       "summary": "佐賀大学で9/24、事務部門のNASがランサムウェアによるとみられる被害を受けた。大学は10/30、学生・教職員・関係者等約8万人分の氏名・住所・パスワード等に加え、附属病院の患者の診療科・傷病名・受診日等の要配慮個人情報が流出した可能性があると公表した。患者の人数は調査中。大学を装った不審なメール・SMS・電話への注意を呼びかけている。",
       "whatIsNew": "11/4朝の確認で新規記録（10/30公表、前回10/30朝の確認時点では未公表）。大学の報道発表とNHK報道で確認。",
       "audience": "佐賀大学の学生・教職員・附属病院の受診者、医療機関・大学病院の情報セキュリティ担当",
-      "dailyDiff": "12/1朝：検索で続報を確認できず。",
+      "dailyDiff": "12/4朝：検索で続報を確認できず。",
       "tags": [
         "サイバー攻撃",
         "ランサムウェア",
@@ -8727,7 +8867,7 @@
       "summary": "アララのメール配信サービス「アララメッセージ」が不正アクセスを受け、重複を除き約8,100万件のメールアドレスが持ち出された。契約企業は最大約380社と推計されている。自治体にも波及し、仙台市ではTKCが運営するマイナンバーカード交付予約・管理システムの受付完了メールに使われていたため、11/4までに登録された12,211件のメールアドレスが対象となった（漏えいの有無・件数は調査中）。予約システム自体は利用でき、通知メールのみ停止している。",
       "whatIsNew": "11/11朝の確認で新規記録。アララ第3報（11/6）で件数が約8,100万件に拡大。仙台市が11/6にマイナンバーカード交付予約システムでの影響を公表。",
       "audience": "自治体のマイナンバーカード交付担当・広報担当、カード交付予約の利用者",
-      "dailyDiff": "12/1朝：検索で続報を確認できず。",
+      "dailyDiff": "12/4朝：検索で続報を確認できず。",
       "tags": [
         "サイバー攻撃",
         "不正アクセス",
@@ -8858,7 +8998,7 @@
       "summary": "小田原市立総合医療センターが導入している小児科の予約システム「Actmedical」が10/18に不正アクセスを受けた。病院は11/5、登録者約2万2千件の診察券番号・氏名・生年月日・性別・電話番号が漏えいした可能性があると公表した。漏えいの事実は現時点で確認されておらず、予約は電話で受け付けている。",
       "whatIsNew": "11/11朝の確認で新規記録（病院ページ最終更新11/5）。",
       "audience": "医療機関の情報セキュリティ担当、予約システム等の外部サービスを使う医療機関",
-      "dailyDiff": "12/1朝：検索で続報を確認できず。",
+      "dailyDiff": "12/4朝：検索で続報を確認できず。",
       "tags": [
         "サイバー攻撃",
         "不正アクセス",
@@ -8935,7 +9075,7 @@
       "summary": "厚労省は、所管するJANISの運営委託先（JIHS）がサイバー攻撃を受け、医療機関の担当者等最大21,023名分の利用者情報が漏えいした可能性があると公表した。システムは10/27から停止中で、再開時期は未定。",
       "whatIsNew": "11/17朝の検索で新規記録。厚労省ページ（11/12更新）で件数と停止継続を確認。",
       "audience": "医療機関の感染対策・情報セキュリティ担当、厚労省所管システムを運営する委託先管理の担当",
-      "dailyDiff": "12/1朝：検索で続報を確認できず。",
+      "dailyDiff": "12/4朝：検索で続報を確認できず。",
       "tags": [
         "サイバー攻撃",
         "不正アクセス",
@@ -9013,7 +9153,7 @@
       "summary": "厚労省は、運用保守を委託するNTTデータから不正アクセスの報告を受け、医薬品の供給状況を収集・公表する「医薬品安定供給・流通確認システム」を11/17から停止したと11/18に公表した。一部企業担当者の氏名・連絡先が漏えいした可能性があり、影響範囲は調査中。",
       "whatIsNew": "11/19朝の検索で新規記録。厚労省ページ（11/18付）で停止・漏えい可能性・再開見通しを確認。",
       "audience": "医療機関・薬局の医薬品供給情報の担当、製造販売業者（報告システム利用企業）、厚労省所管システムの委託先管理担当",
-      "dailyDiff": "12/1朝：検索で続報を確認できず。",
+      "dailyDiff": "12/4朝：検索で続報を確認できず。",
       "tags": [
         "サイバー攻撃",
         "不正アクセス",
@@ -9090,7 +9230,7 @@
       "summary": "美容医療大手のSBCメディカルグループは11/19、外部の第三者のサイバー攻撃で顧客の個人情報が不正に取得されたと公表した（11/16に確認）。対象者数は日本語の第1報で1,030,349人、親会社IRで1,624,000人と記載に差がある。電子カルテの取得は確認されていないとしている。",
       "whatIsNew": "11/24朝の検索で新規記録。公式サイトの第1報と親会社IRのお知らせの内容を検索結果で確認（公式ページは自動取得で403のため本文の直接精読はできていない）。",
       "audience": "医療機関の情報セキュリティ担当、患者・利用者向け問い合わせ窓口",
-      "dailyDiff": "12/1朝：検索で続報を確認できず。",
+      "dailyDiff": "12/4朝：検索で続報を確認できず。",
       "tags": [
         "サイバー攻撃",
         "不正アクセス",
@@ -9179,7 +9319,7 @@
       "summary": "横浜市は、医療費助成（小児・ひとり親・重度障害者）の医療証をマイナ保険証で利用した際、一部のレセプトコンピュータで自己負担額が本来の0円ではなく3割（または2割・1割）と表示される事例を案内ページに掲載している（最終更新11/2）。原因はデジタル庁の仕様変更時の市町村への周知不足と説明し、データ修正を調整中。当面は医療機関に手入力での0円修正を求め、住民には紙の医療証の持参を呼びかけている。",
       "whatIsNew": "11/26朝の検索で新規記録。市の案内ページ（最終更新2026年11月2日）で確認。前回までの更新では未記録だった。原因がデジタル庁側の仕様変更とされているため、他の自治体でも同様の表示が起きているかは未確認。",
       "audience": "医療費助成の受給者と家族、医療機関・薬局の受付、自治体の医療費助成担当、問い合わせ窓口",
-      "dailyDiff": "12/1朝：検索で続報を確認できず。",
+      "dailyDiff": "12/4朝：検索で続報を確認できず。",
       "tags": [
         "医療費助成",
         "自己負担額",
@@ -9249,7 +9389,7 @@
       "summary": "医療機関向けWeb予約システム「Hospital Manager」を提供するメディカルノート（東京都港区）は12/1、同社サービスが11/25〜26に不正アクセスを受け、Hospital Managerで予約した人の氏名・連絡先・予約内容など1万2,428件が漏えいしたか、そのおそれがあると発表した（ITmedia報道）。厚木市立病院（最大のべ2,800件）に加え、10月から導入していた富山赤十字病院（48人分）も影響を公表。一般向けの「Medical Note ID」でもメールアドレス等約57.7万件や非公開の医療相談内容5,858件が漏えいのおそれがある。同社は12/1 0:00から全サービスを停止し、復旧のめどは立っていない。",
       "whatIsNew": "12/3朝：がん研有明病院が12/2（17時追記）に、Hospital Managerへの不正アクセスに伴いオンライン予約を一時停止していると公表（同院患者の漏えい件数は記載なし）。NHKが12/2に全国ニュースで報道。富山赤十字病院の件数は患者48人と職員3人の計51人分（北國新聞報道）。メディカルノートの発表本文は引き続き取得できず、件数はITmedia・NHK報道による。他の利用病院の一覧は未公表。",
       "audience": "医療機関の委託先・クラウドサービス管理担当、医療情報セキュリティの担当、Web予約・問診サービスを使う医療機関",
-      "dailyDiff": "12/3朝：利用病院として新たにがん研有明病院が公表し、NHKも報道したため重要更新（対象範囲の拡大・独立した追加報道）。反応量（コメント数等）の有意な増加は確認していない。",
+      "dailyDiff": "12/4朝：がん研有明病院が12/2 17時に追記（Medical Note IDの一部アカウントでパスワードの不正変更を確認、オンラインセカンドオピニオンの受付停止を継続）。いずれも既報の範囲内で、メディカルノートのサービス再開時期・追加の利用病院の公表は検索で確認できず。重要更新扱いにしない。",
       "tags": [
         "サイバー攻撃",
         "不正アクセス",
@@ -9411,7 +9551,7 @@
       "summary": "健康保険組合・企業向けに健診予約などを提供するバリューHRは11/25、「健診予約システム管理者版」が11/21に外部から不正アクセスを受け、利用者の個人情報を含む健診予約情報が閲覧・取得された可能性があると公表した。管理者版のログインを停止し、外部の専門機関と調査している。利用企業のヒューマンリソシアは12/1、従業員等45名分について、氏名・住所に加え健保名や保険証の記号・番号などが漏えいしたと公表した。",
       "whatIsNew": "12/3朝の検索で新規記録。バリューHRの公表（11/25）と利用企業ヒューマンリソシアの第二報（12/1）を確認。全体の件数、影響を受けた健保組合・企業の数は未公表。弘前市も11/27に「市が利用する健診予約システム」への不正アクセスで利用を停止したと報道されているが、同じ事業者かどうかは確認できていない。",
       "audience": "健康保険組合・企業の人事・健保担当、健診機関、医療情報セキュリティの担当",
-      "dailyDiff": "12/3朝：新規記録。件数・影響範囲は未公表。保険証の記号・番号が含まれる例があるため、健保名をかたる不審連絡に注意。",
+      "dailyDiff": "12/4朝：バリューHRの続報（件数・利用先）は検索で確認できず。",
       "tags": [
         "サイバー攻撃",
         "不正アクセス",
@@ -9649,7 +9789,7 @@
         "10月以降は送付対象がより高齢の世代に移るため、45日以内の返送という要件が実行されにくくなる可能性",
         "簡易書留での送付に便乗した詐欺が発生する可能性"
       ],
-      "dailyDiff": "12/1朝：検索で続報を確認できず。",
+      "dailyDiff": "12/4朝：検索で続報を確認できず。",
       "tags": [
         "掲載中"
       ],
@@ -9715,7 +9855,7 @@
       "summary": "防災週間（8/30〜9/5）は終了。掲載期間中に大規模な否定的反応は確認していない。",
       "controversyLevel": 0,
       "mediaPickupCount": 0,
-      "dailyDiff": "12/1朝：検索で続報を確認できず。",
+      "dailyDiff": "12/4朝：検索で続報を確認できず。",
       "tags": [
         "掲載終了"
       ],
@@ -9760,7 +9900,7 @@
           "unit": "件"
         }
       ],
-      "dailyDiff": "12/1朝：検索で続報を確認できず。",
+      "dailyDiff": "12/4朝：検索で続報を確認できず。",
       "tags": [
         "実務的安心材料",
         "効果確認済み"
@@ -9893,7 +10033,7 @@
           "active": true
         }
       ],
-      "dailyDiff": "12/1朝：検索で続報を確認できず。",
+      "dailyDiff": "12/4朝：検索で続報を確認できず。",
       "reviewState": "reviewed"
     },
     {
@@ -10026,7 +10166,7 @@
         "pr-misinfo-campaign-20261112",
         "pr-moj-love-20260821"
       ],
-      "dailyDiff": "12/3朝：検索で新しい公式対応（起用の撤回・ページの変更）や国会での新たな追及を確認できず。日刊ゲンダイが「続編制作中」と報じているが公式発表はなく、重要更新扱いにしない。",
+      "dailyDiff": "12/4朝：検索で新しい公式対応（起用の撤回・続編の公開）や国会での新たな追及を確認できず。",
       "reviewState": "reviewed"
     }
   ],
@@ -10903,6 +11043,18 @@
       "title": "バリューHR、健診予約システム管理者版への不正アクセスを公表",
       "description": "11/21に不正アクセス。健診予約情報が閲覧・取得された可能性。12/1に利用企業が45名分の漏えいを公表。",
       "relatedId": "incident-valuehr-kenshin-20261121"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "ツムラ、医療関係者向けサイトの外部サービス（KARTE等）への不正アクセスを公表",
+      "description": "システムID 52,933件の漏えいを確認。メールアドレス・閲覧履歴77件が漏えいのおそれ。",
+      "relatedId": "news-tsumura-karte-20261201"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "厚労省、委託事業「共育プロジェクト」サイトへの不正アクセスを公表",
+      "description": "メールアドレス・電話番号など6,508名分が漏えいのおそれ。悪用は確認されていない。",
+      "relatedId": "news-mhlw-tomoiku-breach-20261203"
     }
   ],
   "corrections": [
