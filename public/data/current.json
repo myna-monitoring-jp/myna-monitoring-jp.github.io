@@ -1,7 +1,7 @@
 {
   "dataset": "live",
-  "generatedAt": "2026-12-05T12:44:12.592+09:00",
-  "reportDate": "2026-12-05",
+  "generatedAt": "2026-12-06T11:58:02.619+09:00",
+  "reportDate": "2026-12-06",
   "settings": {
     "dashboardQuietDays": 7,
     "newItemHours": 48,
@@ -10,7 +10,7 @@
   },
   "dataUpdate": {
     "state": "ok",
-    "lastSuccessfulUpdateAt": "2026-12-05T12:44:12.592+09:00"
+    "lastSuccessfulUpdateAt": "2026-12-06T11:58:02.619+09:00"
   },
   "headline": {
     "title": "今日の全体像",
@@ -1106,11 +1106,11 @@
       "severity": "medium",
       "detectedAt": "2026-09-01T14:00:00+09:00",
       "publishedAt": "2026-09-01T14:00:00+09:00",
-      "lastMaterialUpdateAt": "2026-12-05T12:44:12.592+09:00",
+      "lastMaterialUpdateAt": "2026-12-06T11:58:02.619+09:00",
       "summary": "第214回社会保障審議会医療保険部会（ペーパーレス）の開催案内。関連して、マイナ保険証の受付に使う第2世代（次期）顔認証付きカードリーダーの販売が2026年度から順次始まったことが部会資料で示されている。",
       "whatIsNew": "部会の開催が公表された。",
       "audience": "医療機関、医療システムベンダー",
-      "dailyDiff": "独立媒体4件の追加報道を自動検知（2026-12-05）。",
+      "dailyDiff": "独立媒体1件の追加報道を自動検知（2026-12-06）。",
       "tags": [
         "審議会",
         "顔認証付きカードリーダー"
@@ -1143,40 +1143,7 @@
           "linkText": "報道記事を開く",
           "publisher": "ニッキンONLINE",
           "publishedAt": "2026-12-02T16:10:00+09:00",
-          "verifiedAt": "2026-12-05T12:44:12.592+09:00",
-          "active": true,
-          "note": "自動収集"
-        },
-        {
-          "type": "media",
-          "label": "ASCII.jp",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9SOFVIblh4ZFJjZk1hRVpwU1VNem9xUDR1cEFSckJhYWJMXzRwRjlNZEZkV0lPUW9wM2xVZ1MtR0xHbF9oc0JaeEg5RGJ2WVhYdFhIUA?oc=5",
-          "linkText": "報道記事を開く",
-          "publisher": "ASCII.jp",
-          "publishedAt": "2026-11-27T20:27:57+09:00",
-          "verifiedAt": "2026-12-05T12:44:12.592+09:00",
-          "active": true,
-          "note": "自動収集"
-        },
-        {
-          "type": "media",
-          "label": "Infoseek",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1xNV9BUWJyWXdRNlpuLUZNTk5iMlpzaEZDSHRwcUhXLUdzc09Pb2wwOEt3aTMxTnFYc1dEZHdDdWtibjg1bnoyYnlrMmZKLTAwQzczeFhPV1BJQ0doT0RZUEpBb2c2VDVXYjVQOThzcmZ5UQ?oc=5",
-          "linkText": "報道記事を開く",
-          "publisher": "Infoseek",
-          "publishedAt": "2026-11-27T13:15:24+09:00",
-          "verifiedAt": "2026-12-05T12:44:12.592+09:00",
-          "active": true,
-          "note": "自動収集"
-        },
-        {
-          "type": "media",
-          "label": "PR TIMES",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5EYlJCX1M0akpLWVVEX1JQY3cxTzctR296Rk5lMERkclp2SnhZd1dTZWRBb2V0V0Zqa3IwODhSV1RyT3o1NmduTUt6c1JzVm03Z2E2dzJadG9CNnVRWEhIVG1nWWtDNUhsMXc?oc=5",
-          "linkText": "報道記事を開く",
-          "publisher": "PR TIMES",
-          "publishedAt": "2026-11-27T11:00:02+09:00",
-          "verifiedAt": "2026-12-05T12:44:12.592+09:00",
+          "verifiedAt": "2026-12-06T11:58:02.619+09:00",
           "active": true,
           "note": "自動収集"
         }
@@ -2991,401 +2958,6 @@
       ],
       "dailyDiff": "12/4朝：新規記録。",
       "reviewState": "reviewed"
-    },
-    {
-      "title": "【ご注意ください】パスポートに関する手続きができない日時について",
-      "status": "new",
-      "severity": "low",
-      "detectedAt": "2026-11-22T10:53:37.340+09:00",
-      "publishedAt": "2026-11-18T08:00:00.000Z",
-      "lastMaterialUpdateAt": "2026-11-18T08:00:00.000Z",
-      "summary": "本文未取得。出典を参照してください。",
-      "dailyDiff": "2026-11-22の自動収集で新規検知。",
-      "reviewState": "unreviewed",
-      "tags": [
-        "自動収集"
-      ],
-      "publicVoices": [],
-      "factChecks": [],
-      "sources": [
-        {
-          "type": "media",
-          "label": "新潟市",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBCQTdXODNta2ZsNm1FalZzMllCcUxRWkl2VWUxLWRQVzVFQ3Q3VzB4YUN1dEVjSFNKVFZtMGNjVzVCQjFfMlo3M2s5TGJIRWF0NDM3YVZDZFprWkNlS0MzOXE1Vmw1ZDlCQVgtSTNRRVJGcng5cnRiYWN5eUZpZw?oc=5",
-          "linkText": "報道記事を開く",
-          "publisher": "新潟市",
-          "publishedAt": "2026-11-18T08:00:00.000Z",
-          "verifiedAt": "2026-11-22T10:53:37.340+09:00",
-          "active": true
-        }
-      ],
-      "id": "news-auto-20261118-3neig",
-      "category": "reference"
-    },
-    {
-      "title": "国外からオンライン申請する｜外務省",
-      "status": "new",
-      "severity": "low",
-      "detectedAt": "2026-11-22T10:53:37.340+09:00",
-      "publishedAt": "2026-11-18T08:00:00.000Z",
-      "lastMaterialUpdateAt": "2026-11-18T08:00:00.000Z",
-      "summary": "本文未取得。出典を参照してください。",
-      "dailyDiff": "2026-11-22の自動収集で新規検知。",
-      "reviewState": "unreviewed",
-      "tags": [
-        "自動収集"
-      ],
-      "publicVoices": [],
-      "factChecks": [],
-      "sources": [
-        {
-          "type": "media",
-          "label": "Ministry of Foreign Affairs of Japan",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNcU5uaEwwQ0w1ZWNsbVRWUWs3UjhzV2w4aHFIbFdPejFfV3lhZDlXQXMxMUVycjJPQXhuZkJFRk1XeTZUdEljMnhReG1tSE80XzdqNVdhMF9KaVlvdkk4b3NMUGU5SDFibmtiaHpn?oc=5",
-          "linkText": "報道記事を開く",
-          "publisher": "Ministry of Foreign Affairs of Japan",
-          "publishedAt": "2026-11-18T08:00:00.000Z",
-          "verifiedAt": "2026-11-22T10:53:37.340+09:00",
-          "active": true
-        }
-      ],
-      "id": "news-auto-20261118-nfgbzw",
-      "category": "commentary",
-      "polarity": "neutral"
-    },
-    {
-      "title": "『マイナ救急』運用中！！",
-      "status": "new",
-      "severity": "low",
-      "detectedAt": "2026-11-22T10:53:37.340+09:00",
-      "publishedAt": "2026-11-16T08:00:00.000Z",
-      "lastMaterialUpdateAt": "2026-11-16T08:00:00.000Z",
-      "summary": "本文未取得。出典を参照してください。",
-      "dailyDiff": "2026-11-22の自動収集で新規検知。",
-      "reviewState": "unreviewed",
-      "tags": [
-        "自動収集"
-      ],
-      "publicVoices": [],
-      "factChecks": [],
-      "sources": [
-        {
-          "type": "media",
-          "label": "加古川市",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRkFUZHFYNlNXc0dtZm4xR1NyR2Q4WWNRWGNuOU9pVHl2cTZoOFFEZ0podUpWU3ZwYkdWNTVXTnpWUkttWVk1aW42MDhZMWhXNHRqOEFuWVhJSmN4cnFRaXh0SHBBX2ZHalItWTRqR1ZuOUhlUm5SWU93MXFPMnpFSS1McEphWlVORXRwVlRtdw?oc=5",
-          "linkText": "報道記事を開く",
-          "publisher": "加古川市",
-          "publishedAt": "2026-11-16T08:00:00.000Z",
-          "verifiedAt": "2026-11-22T10:53:37.340+09:00",
-          "active": true
-        }
-      ],
-      "id": "news-auto-20261116-nrvqdc",
-      "category": "reference"
-    },
-    {
-      "title": "マイナンバーカード及び電子証明書の更新",
-      "status": "new",
-      "severity": "low",
-      "detectedAt": "2026-11-22T10:53:37.340+09:00",
-      "publishedAt": "2026-11-16T08:00:00.000Z",
-      "lastMaterialUpdateAt": "2026-11-16T08:00:00.000Z",
-      "summary": "本文未取得。出典を参照してください。",
-      "dailyDiff": "2026-11-22の自動収集で新規検知。",
-      "reviewState": "unreviewed",
-      "tags": [
-        "自動収集"
-      ],
-      "publicVoices": [],
-      "factChecks": [],
-      "sources": [
-        {
-          "type": "media",
-          "label": "燕市",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MdXRBYW5rNkpSLXBpSjBZMEhScjlOeHpWeG9WbUZaRlhWZFBLMEp3Y0hlZDB2U2xueG9PMFZNNThfMEYzLU84OFlSVWtyUzloLUEzNnFHRXg3c2dnVVppSVZob0d3SmZtVzljZmVOSWdSMVhtY3p3eFg2Xzl1MUk?oc=5",
-          "linkText": "報道記事を開く",
-          "publisher": "燕市",
-          "publishedAt": "2026-11-16T08:00:00.000Z",
-          "verifiedAt": "2026-11-22T10:53:37.340+09:00",
-          "active": true
-        }
-      ],
-      "id": "news-auto-20261116-wtu9ob",
-      "category": "reference"
-    },
-    {
-      "title": "マイナンバーカード電子証明書更新手続について",
-      "status": "new",
-      "severity": "low",
-      "detectedAt": "2026-11-22T10:53:37.340+09:00",
-      "publishedAt": "2026-11-16T08:00:00.000Z",
-      "lastMaterialUpdateAt": "2026-11-16T08:00:00.000Z",
-      "summary": "本文未取得。出典を参照してください。",
-      "dailyDiff": "2026-11-22の自動収集で新規検知。",
-      "reviewState": "unreviewed",
-      "tags": [
-        "自動収集"
-      ],
-      "publicVoices": [],
-      "factChecks": [],
-      "sources": [
-        {
-          "type": "media",
-          "label": "伊東市",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObEZxT3dhbmpWZ1BTd1F3aTl5eXFkS0tCMTdBbWMtYmxXQlhVSDhyaWFGUDZ3QmhIa1h0MDQxMHJBeXozUjZ4OGFZWTVVMnEzeFZDeTc5ckJHMkFvTnJyYVhsT3RsUGNtUW5aNE1lSGkyLWFJbkRybjZyNEx5LU1qb0hmNWsxczEwR3Jfb0doRnM3Q185Mk1GelhpMlVhOG9t?oc=5",
-          "linkText": "報道記事を開く",
-          "publisher": "伊東市",
-          "publishedAt": "2026-11-16T08:00:00.000Z",
-          "verifiedAt": "2026-11-22T10:53:37.340+09:00",
-          "active": true
-        }
-      ],
-      "id": "news-auto-20261116-6uel4x",
-      "category": "reference"
-    },
-    {
-      "title": "マイナンバーカード出張申請会（電子証明書更新手続）のお知らせ",
-      "status": "new",
-      "severity": "low",
-      "detectedAt": "2026-11-22T10:53:37.340+09:00",
-      "publishedAt": "2026-11-13T08:00:00.000Z",
-      "lastMaterialUpdateAt": "2026-11-13T08:00:00.000Z",
-      "summary": "本文未取得。出典を参照してください。",
-      "dailyDiff": "2026-11-22の自動収集で新規検知。",
-      "reviewState": "unreviewed",
-      "tags": [
-        "自動収集"
-      ],
-      "publicVoices": [],
-      "factChecks": [],
-      "sources": [
-        {
-          "type": "media",
-          "label": "新潟市",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZWY1SGF4RmxxaFF5RE1MWG5FNVlCRXZfV1VLTDlLQmgwTF9KSnM4RVVRYzl2dWhMTG95TTQybmZtTG5kcU8tUkdvakRPZVhSVUVNSElJSVp4MTh6c3JqRFcyX1RzN2t5N1hzUmg2d190QVBWQ2JORGlGQV85WDEyR0lyZ25XVWhk?oc=5",
-          "linkText": "報道記事を開く",
-          "publisher": "新潟市",
-          "publishedAt": "2026-11-13T08:00:00.000Z",
-          "verifiedAt": "2026-11-22T10:53:37.340+09:00",
-          "active": true
-        }
-      ],
-      "id": "news-auto-20261113-vld05o",
-      "category": "reference"
-    },
-    {
-      "title": "マイナンバーカード・電子証明書有効期限通知書が届いたら",
-      "status": "new",
-      "severity": "low",
-      "detectedAt": "2026-11-22T10:53:37.340+09:00",
-      "publishedAt": "2026-11-12T08:00:00.000Z",
-      "lastMaterialUpdateAt": "2026-11-12T08:00:00.000Z",
-      "summary": "本文未取得。出典を参照してください。",
-      "dailyDiff": "2026-11-22の自動収集で新規検知。",
-      "reviewState": "unreviewed",
-      "tags": [
-        "自動収集"
-      ],
-      "publicVoices": [],
-      "factChecks": [],
-      "sources": [
-        {
-          "type": "media",
-          "label": "越谷市",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRDJaWkVCWWpNTWxJYk1UdWpqMkFrTkt4ZnhVUVVhWmk3YWF4MF9JQ3ZvMG5yQmN4ZGVUQ2VTNk52X1JqZ1J2UGFLTTJjZjVmSVhWRDdydmZwN1JjUEtXNXRHaUhDMlNHbWNLRFlzQ0FCTU9zMEZCTzVYRDVFTTBCY2k3Q3B1c3FUNHBCMlZ5UFRjUGEtREx4RnhkZi04ZUQwNVloNjVab0V3QQ?oc=5",
-          "linkText": "報道記事を開く",
-          "publisher": "越谷市",
-          "publishedAt": "2026-11-12T08:00:00.000Z",
-          "verifiedAt": "2026-11-22T10:53:37.340+09:00",
-          "active": true
-        }
-      ],
-      "id": "news-auto-20261112-7luuee",
-      "category": "reference"
-    },
-    {
-      "title": "マイナンバーカード専用窓口の開設と来庁時事前予約制度のお知らせ",
-      "status": "new",
-      "severity": "low",
-      "detectedAt": "2026-11-22T10:53:37.340+09:00",
-      "publishedAt": "2026-11-12T08:00:00.000Z",
-      "lastMaterialUpdateAt": "2026-11-12T08:00:00.000Z",
-      "summary": "本文未取得。出典を参照してください。",
-      "dailyDiff": "2026-11-22の自動収集で新規検知。",
-      "reviewState": "unreviewed",
-      "tags": [
-        "自動収集"
-      ],
-      "publicVoices": [],
-      "factChecks": [],
-      "sources": [
-        {
-          "type": "media",
-          "label": "西東京市",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOd3pDR1FITDZ3b1NjUXVSMGhaUTVGby1WM3psN1dfa2dVMlVTbkhnYzZyX2NGX0hvbTg0ZnhVaVNVTTBUXzRuY1Qxc0szc045RWZGN0Y4elpGRXFPNFJWaXlHYVZPTGpOazNDbWRVdkdaTERpQmpOUHBwcWlRZTdlOHlKaG9waDAyQWZIUGVxdw?oc=5",
-          "linkText": "報道記事を開く",
-          "publisher": "西東京市",
-          "publishedAt": "2026-11-12T08:00:00.000Z",
-          "verifiedAt": "2026-11-22T10:53:37.340+09:00",
-          "active": true
-        }
-      ],
-      "id": "news-auto-20261112-kon8dh",
-      "category": "reference"
-    },
-    {
-      "title": "マイナンバーカード（電子証明書）の暗証番号の再設定・変更について",
-      "status": "new",
-      "severity": "low",
-      "detectedAt": "2026-11-22T10:53:37.340+09:00",
-      "publishedAt": "2026-11-11T08:00:00.000Z",
-      "lastMaterialUpdateAt": "2026-11-11T08:00:00.000Z",
-      "summary": "本文未取得。出典を参照してください。",
-      "dailyDiff": "2026-11-22の自動収集で新規検知。",
-      "reviewState": "unreviewed",
-      "tags": [
-        "自動収集"
-      ],
-      "publicVoices": [],
-      "factChecks": [],
-      "sources": [
-        {
-          "type": "media",
-          "label": "横浜市",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOakF2YUxJdlhOZ0VacXpOQ2xkODNNcm5OMzkxdTRtNGxKLW55SGJRYkRxRzM5eWtqdUQtZ2FsWEdKMEdfdHJjUWJia1hwTzZxTlM2S1I2VzRKTDdnQUtpNTJtZENPYy1Pa3lXMW5qa3hibVYwUlJhNlRXVzZjY0JfOVVLRUxBSnpVV091enNPY3hxMHBmOUlMUU5WY2h5MURucFhKaDJBdXFaYnJGQ0M0?oc=5",
-          "linkText": "報道記事を開く",
-          "publisher": "横浜市",
-          "publishedAt": "2026-11-11T08:00:00.000Z",
-          "verifiedAt": "2026-11-22T10:53:37.340+09:00",
-          "active": true
-        }
-      ],
-      "id": "news-auto-20261111-6mxc4l",
-      "category": "reference"
-    },
-    {
-      "title": "マイナンバーカード・電子証明書の更新について",
-      "status": "new",
-      "severity": "low",
-      "detectedAt": "2026-11-22T10:53:37.340+09:00",
-      "publishedAt": "2026-11-10T08:00:00.000Z",
-      "lastMaterialUpdateAt": "2026-11-10T08:00:00.000Z",
-      "summary": "本文未取得。出典を参照してください。",
-      "dailyDiff": "2026-11-22の自動収集で新規検知。",
-      "reviewState": "unreviewed",
-      "tags": [
-        "自動収集"
-      ],
-      "publicVoices": [],
-      "factChecks": [],
-      "sources": [
-        {
-          "type": "media",
-          "label": "沼津市ホームページ",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80TldpQVJvUkJuVEVMNGRsTDFtY3RoRldsQUtVcUFIbFpIZTBCN1p6NjBHU09RUFlIbVBabGZneFVQQmJJUEpLTmNsNktOZldERXl6dWZnUGd3MGR1MWtPb3ZmdHlkX3ZfbV9tdWhnTVVvcTh3X0E?oc=5",
-          "linkText": "報道記事を開く",
-          "publisher": "沼津市ホームページ",
-          "publishedAt": "2026-11-10T08:00:00.000Z",
-          "verifiedAt": "2026-11-22T10:53:37.340+09:00",
-          "active": true
-        }
-      ],
-      "id": "news-auto-20261110-ksjcvq",
-      "category": "commentary",
-      "polarity": "neutral"
-    },
-    {
-      "title": "【医療機関向けIT研修：カーブジェン】医療DXは「人」から 「医療機関のためのデジタル・AI活用基礎講座」を提供開始",
-      "status": "new",
-      "severity": "low",
-      "detectedAt": "2026-11-22T10:53:37.340+09:00",
-      "publishedAt": "2026-11-21T04:00:43+09:00",
-      "lastMaterialUpdateAt": "2026-11-21T04:00:43+09:00",
-      "summary": "［カーブジェン株式会社］― 紙・FAXの見直しから生成AIの安全な使い方まで、全職種向けにオンラインで学ぶ「CarbGeM Academy」第一弾 ―カーブジェン株式会社（本社：東京都渋谷区神南一丁目5番13号、代表取締役：中島正和、以下「当社」）は ...",
-      "dailyDiff": "2026-11-22の自動収集で新規検知。",
-      "reviewState": "unreviewed",
-      "tags": [
-        "自動収集"
-      ],
-      "publicVoices": [],
-      "factChecks": [],
-      "sources": [
-        {
-          "type": "media",
-          "label": "ニコニコニュース",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBZTHNmRENPZmxyT2wxZ3ZiWF9Sa3hjWHBWZ1gzM1hTXzdkSDROQm5sQkJxelYxS0xZZUo4ZkVTbzlWLXJ2TFdxUnpxcGp1dFY2V21GVm1nSkpDekp4d1VPRmpzamp5NUt2dkxrejVnYzZWSkNWVnB1Yw?oc=5",
-          "linkText": "報道記事を開く",
-          "publisher": "ニコニコニュース",
-          "publishedAt": "2026-11-21T04:00:43+09:00",
-          "verifiedAt": "2026-11-22T10:53:37.340+09:00",
-          "active": true
-        }
-      ],
-      "id": "news-auto-20261121-g9lhom",
-      "category": "commentary",
-      "polarity": "positive"
-    },
-    {
-      "title": "【2027年4月まで】「11,000ポイント、もらい忘れてない？」東京アプリの申込み期限と注意点",
-      "status": "new",
-      "severity": "low",
-      "detectedAt": "2026-11-22T10:53:37.340+09:00",
-      "publishedAt": "2026-11-20T23:35:00+09:00",
-      "lastMaterialUpdateAt": "2026-11-20T23:35:00+09:00",
-      "summary": "マイナ認証で止まっていませんか？東京アプリのポイント獲得とマイナ保険証の最新情報 東京都の公式アプリ「東京アプリ」では、マイナンバーカードによる本人確認などを済ませると、11,000ポイントがもらえる「東京アプリ生活応援事業」を実施中です。",
-      "dailyDiff": "2026-11-22の自動収集で新規検知。",
-      "reviewState": "unreviewed",
-      "tags": [
-        "自動収集"
-      ],
-      "publicVoices": [],
-      "factChecks": [],
-      "sources": [
-        {
-          "type": "media",
-          "label": "TRILL",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4xLUV1d3Y2Y0RWUDBqUmJQTzFmdERwMXJ2NmlQVjBua0Uyb1NJRHNWMnl3N0J0XzA5OEU5NDNNTno0YWhZa3pBSy1jNTNYWUk?oc=5",
-          "linkText": "報道記事を開く",
-          "publisher": "TRILL",
-          "publishedAt": "2026-11-20T23:35:00+09:00",
-          "verifiedAt": "2026-11-22T10:53:37.340+09:00",
-          "active": true
-        }
-      ],
-      "id": "news-auto-20261120-ydpv37",
-      "category": "commentary",
-      "polarity": "neutral"
-    },
-    {
-      "title": "CLINIT、クリニック向け「30分無料セキュリティチェック」受付を開始",
-      "status": "new",
-      "severity": "low",
-      "detectedAt": "2026-11-22T10:53:37.340+09:00",
-      "publishedAt": "2026-11-19T11:33:12+09:00",
-      "lastMaterialUpdateAt": "2026-11-19T11:33:12+09:00",
-      "summary": "厚労省チェックリストをもとに、優先すべき課題と進め方をオンラインで案内。現状確認から設定改善・復旧準備までの支援にも対応。 CLINIT（クリニット）株式会社（東京都品川区、代表取締役：松本 健一郎）は、クリニック向けの「30分無料セキュリティチェック」の受付を開始しました。",
-      "dailyDiff": "2026-11-22の自動収集で新規検知。",
-      "reviewState": "unreviewed",
-      "tags": [
-        "自動収集"
-      ],
-      "publicVoices": [],
-      "factChecks": [],
-      "sources": [
-        {
-          "type": "media",
-          "label": "PR TIMES",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50Z1RPWTJpRUVJaTlEUDU5RE9HT3V2WGUyZ1RFbHlNT1Zrc2k2bElJTVFIMFM4SEhFd1E1Yzg1N2pHQlRfdGFkZHJJbW5HZl8wMFlJd2FyOTk3TUhrOTBLQ2dOaHBNeWVpZkE?oc=5",
-          "linkText": "報道記事を開く",
-          "publisher": "PR TIMES",
-          "publishedAt": "2026-11-19T11:33:12+09:00",
-          "verifiedAt": "2026-11-22T10:53:37.340+09:00",
-          "active": true
-        }
-      ],
-      "id": "news-auto-20261119-uy5nqk",
-      "category": "commentary",
-      "polarity": "neutral"
     },
     {
       "title": "堺市マイナンバーカード普及促進センターでのカード新規申請・電子証明書更新等について",
@@ -6551,6 +6123,403 @@
       "id": "news-auto-20261202-3rfwwj",
       "category": "commentary",
       "polarity": "neutral"
+    },
+    {
+      "title": "手話動画「マイナンバーカードの利用について ～マイナ保険証・札幌市における利活用～」（15分3秒）",
+      "status": "new",
+      "severity": "low",
+      "detectedAt": "2026-12-06T11:58:02.619+09:00",
+      "publishedAt": "2026-12-04T22:09:42+09:00",
+      "lastMaterialUpdateAt": "2026-12-04T22:09:42+09:00",
+      "summary": "従来の健康保険証は、2025年12月1日をもって全て有効期限が満了しました。今、医療機関や薬局で保険診療を受けるには、マイナンバーカードを健康保険証として利用登録した「マイナ保険証」か、マイナ保険証を持っていない人に交付される「資格確認書」のどちらか ...",
+      "dailyDiff": "2026-12-06の自動収集で新規検知。",
+      "reviewState": "unreviewed",
+      "tags": [
+        "自動収集"
+      ],
+      "publicVoices": [],
+      "factChecks": [],
+      "sources": [
+        {
+          "type": "media",
+          "label": "札幌市",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5IcDNmNWRhT09TT1VTanljSmN1RWZJUkNkQkNuR0d5WjVWMjFNcUdXa2tPNF95OXp6SlNneU5aalVka0VZR3NQSU51ZWRsR3ZxQkZIUWJXNzFUNGdSTnJScjhR?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "札幌市",
+          "publishedAt": "2026-12-04T22:09:42+09:00",
+          "verifiedAt": "2026-12-06T11:58:02.619+09:00",
+          "active": true
+        }
+      ],
+      "id": "news-auto-20261204-vwvgcz",
+      "category": "reference"
+    },
+    {
+      "title": "マイナンバーカード・インフォ（民間事業者向け情報）Vol.168を掲載しました",
+      "status": "new",
+      "severity": "low",
+      "detectedAt": "2026-12-06T11:58:02.619+09:00",
+      "publishedAt": "2026-12-04T06:00:00.000Z",
+      "lastMaterialUpdateAt": "2026-12-04T06:00:00.000Z",
+      "summary": "本文未取得。出典を参照してください。",
+      "dailyDiff": "2026-12-06の自動収集で新規検知。",
+      "reviewState": "unreviewed",
+      "tags": [
+        "自動収集"
+      ],
+      "publicVoices": [],
+      "factChecks": [],
+      "sources": [
+        {
+          "type": "media",
+          "label": "デジタル庁",
+          "url": "https://www.digital.go.jp/policies/mynumber/private-business/info",
+          "linkText": "報道記事を開く",
+          "publisher": "デジタル庁",
+          "publishedAt": "2026-12-04T06:00:00.000Z",
+          "verifiedAt": "2026-12-06T11:58:02.619+09:00",
+          "active": true
+        }
+      ],
+      "id": "news-auto-20261204-h1g32f",
+      "category": "reference"
+    },
+    {
+      "title": "個人番号カード（マイナンバーカード）申請等の休日窓口の開設について",
+      "status": "new",
+      "severity": "low",
+      "detectedAt": "2026-12-06T11:58:02.619+09:00",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "lastMaterialUpdateAt": "2026-11-30T08:00:00.000Z",
+      "summary": "本文未取得。出典を参照してください。",
+      "dailyDiff": "2026-12-06の自動収集で新規検知。",
+      "reviewState": "unreviewed",
+      "tags": [
+        "自動収集"
+      ],
+      "publicVoices": [],
+      "factChecks": [],
+      "sources": [
+        {
+          "type": "media",
+          "label": "和泉市",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQM0E5bUJVMEEtdkhHWGt1Z3ZPNVkzZWhhZ2pmR0EzdGVuUXJRcDhNaENhVkpMbEQxaDhkNE5LZ1FpaG01bUVTNUoyWnkzcXN5bmRMREs4b2RPc2ZVeGZyRU95MVdkREFfbjdmR2pzVlV3ODVvY0RkbDJSWUtqQllVaVpjaTF4ZzhZZW9LR01B?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "和泉市",
+          "publishedAt": "2026-11-30T08:00:00.000Z",
+          "verifiedAt": "2026-12-06T11:58:02.619+09:00",
+          "active": true
+        }
+      ],
+      "id": "news-auto-20261130-dx2qhj",
+      "category": "reference"
+    },
+    {
+      "title": "マイナンバーカード及び電子証明書の更新について",
+      "status": "new",
+      "severity": "low",
+      "detectedAt": "2026-12-06T11:58:02.619+09:00",
+      "publishedAt": "2026-11-27T08:00:00.000Z",
+      "lastMaterialUpdateAt": "2026-11-27T08:00:00.000Z",
+      "summary": "本文未取得。出典を参照してください。",
+      "dailyDiff": "2026-12-06の自動収集で新規検知。",
+      "reviewState": "unreviewed",
+      "tags": [
+        "自動収集"
+      ],
+      "publicVoices": [],
+      "factChecks": [],
+      "sources": [
+        {
+          "type": "media",
+          "label": "高島市",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOY1dWT0RXakp1M2c2WGZLRXNqeEZMZm12c05jc210T3RBVWJUSEQtRDE2MFdJZnBfVnBMT2ZGaXZQaFB4OEdlV2hPTGpMemFhanltSk5HaU9DdWx3ZHUxSnAwWmw5QjY4RGowLVJQaWNaM1VWdDlnYUZBeHVWZTU4SGdNOEdoM29O?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "高島市",
+          "publishedAt": "2026-11-27T08:00:00.000Z",
+          "verifiedAt": "2026-12-06T11:58:02.619+09:00",
+          "active": true
+        }
+      ],
+      "id": "news-auto-20261127-eopg6y",
+      "category": "reference"
+    },
+    {
+      "title": "マイナンバーカード電子証明書の更新手続きについて",
+      "status": "new",
+      "severity": "low",
+      "detectedAt": "2026-12-06T11:58:02.619+09:00",
+      "publishedAt": "2026-11-25T08:00:00.000Z",
+      "lastMaterialUpdateAt": "2026-11-25T08:00:00.000Z",
+      "summary": "本文未取得。出典を参照してください。",
+      "dailyDiff": "2026-12-06の自動収集で新規検知。",
+      "reviewState": "unreviewed",
+      "tags": [
+        "自動収集"
+      ],
+      "publicVoices": [],
+      "factChecks": [],
+      "sources": [
+        {
+          "type": "media",
+          "label": "新潟市",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRk5IWXpjZHJqN24zcTh4SFZ0dmxPVk01bE9LN1VSOG8xX1kwcl96WmtMLTJLeEFWWWE0YU50Q0lNTTB4SnNRRkQwLXV1VVBuMmI3ZGY1N1Q4NERjVkxiRUlSMENxeS1CbkZoOTNEWHRpaG1NZVlnaFp5RDZ3ZmZpc0lzRkJNTkU?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "新潟市",
+          "publishedAt": "2026-11-25T08:00:00.000Z",
+          "verifiedAt": "2026-12-06T11:58:02.619+09:00",
+          "active": true
+        }
+      ],
+      "id": "news-auto-20261125-5159a9",
+      "category": "reference"
+    },
+    {
+      "title": "マイナンバーカード受取・電子証明書更新は予約制",
+      "status": "new",
+      "severity": "low",
+      "detectedAt": "2026-12-06T11:58:02.619+09:00",
+      "publishedAt": "2026-11-16T08:00:00.000Z",
+      "lastMaterialUpdateAt": "2026-11-16T08:00:00.000Z",
+      "summary": "本文未取得。出典を参照してください。",
+      "dailyDiff": "2026-12-06の自動収集で新規検知。",
+      "reviewState": "unreviewed",
+      "tags": [
+        "自動収集"
+      ],
+      "publicVoices": [],
+      "factChecks": [],
+      "sources": [
+        {
+          "type": "media",
+          "label": "www.city.ome.tokyo.jp",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBvX3Jxak56bGphRm9lWUF3V0h5T1hsdTYwUTlYdnR0bkdKV055S3U1aV9reWVIUHhmQm12MkhvTngtSXYwNl9VVjVwWW9ZcHhiRDltT0h6SGhCdnI1MzJLYQ?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "www.city.ome.tokyo.jp",
+          "publishedAt": "2026-11-16T08:00:00.000Z",
+          "verifiedAt": "2026-12-06T11:58:02.619+09:00",
+          "active": true
+        }
+      ],
+      "id": "news-auto-20261116-6c582h",
+      "category": "reference"
+    },
+    {
+      "title": "【マイナ保険証】2026年9月、患者の同意を得て薬局が特定健診等の情報を利用した件数は「1948万件」",
+      "status": "new",
+      "severity": "low",
+      "detectedAt": "2026-12-06T11:58:02.619+09:00",
+      "publishedAt": "2026-12-05T17:19:00+09:00",
+      "lastMaterialUpdateAt": "2026-12-05T17:19:00+09:00",
+      "summary": "2026年9月分では、マイナンバーカードを持参した患者が閲覧に同意し、薬局が特定健診等情報を利用した件数は1948万1249件でした。病院の630万6771件の約3.1倍です。厚生労働省がオンライン資格確認の利用状況として公表している数字で、人数ではなく件数です。",
+      "dailyDiff": "2026-12-06の自動収集で新規検知。",
+      "reviewState": "unreviewed",
+      "tags": [
+        "自動収集"
+      ],
+      "publicVoices": [],
+      "factChecks": [],
+      "sources": [
+        {
+          "type": "media",
+          "label": "LIMO | くらしとお金の経済メディア",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ieUpsTnVxWnRqNjN3cXpsN3FEQWJLN0NIcVc2WVVNQ2JLdXhjUkFXcTFYb201QjljbFc2R1JHZkdEdVNPZnQ5Vy1nQm4?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "LIMO | くらしとお金の経済メディア",
+          "publishedAt": "2026-12-05T17:19:00+09:00",
+          "verifiedAt": "2026-12-06T11:58:02.619+09:00",
+          "active": true
+        }
+      ],
+      "id": "news-auto-20261205-w602wk",
+      "category": "commentary",
+      "polarity": "neutral"
+    },
+    {
+      "title": "【マイナ保険証】特定健診等の情報は、同意すると薬局でも利用される。9月の件数は病院の「約3倍」、同意は項目ごとに選べる",
+      "status": "new",
+      "severity": "low",
+      "detectedAt": "2026-12-06T11:58:02.619+09:00",
+      "publishedAt": "2026-12-05T17:19:00+09:00",
+      "lastMaterialUpdateAt": "2026-12-05T17:19:00+09:00",
+      "summary": "2026年9月分では、マイナンバーカードを持参した患者が閲覧に同意し、薬局が特定健診等情報を利用した件数は1948万1249件でした。病院の630万6771件の約3.1倍です。厚生労働省がオンライン資格確認の利用状況として公表している数字で、人数ではなく件数です。",
+      "dailyDiff": "2026-12-06の自動収集で新規検知。",
+      "reviewState": "unreviewed",
+      "tags": [
+        "自動収集"
+      ],
+      "publicVoices": [],
+      "factChecks": [],
+      "sources": [
+        {
+          "type": "media",
+          "label": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43NFFVaEtaSHRLaV80Yzg4cUxCZG5xcVdKVGxYTmdlSE1oVGg4enhTdnhsVUFpUy1pY1NJdVVFcVdsS3dTS1NZVXlYWEdHX3R4WkdzOTNqT0diVTBIZ3hnN2NCbEVLMk45OEd0Z1NwbmY3NXNWb2Z5eGJoYmtKUU0?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "Yahoo!ニュース",
+          "publishedAt": "2026-12-05T17:19:00+09:00",
+          "verifiedAt": "2026-12-06T11:58:02.619+09:00",
+          "active": true
+        }
+      ],
+      "id": "news-auto-20261205-29e60b",
+      "category": "commentary",
+      "polarity": "neutral"
+    },
+    {
+      "title": "【12月生まれは確認】2022年にマイナンバーカードを受け取った場合、その多くは今月の誕生日が電子証明書の期限。マイナ保険証として使えるのは「3か月後の月末」まで（LIMO）",
+      "status": "new",
+      "severity": "low",
+      "detectedAt": "2026-12-06T11:58:02.619+09:00",
+      "publishedAt": "2026-12-05T10:59:00+09:00",
+      "lastMaterialUpdateAt": "2026-12-05T10:59:00+09:00",
+      "summary": "2022年の誕生日より前にマイナンバーカードを受け取った人は、マイナ保険証に使う電子証明書の有効期限が2026年の誕生日に来ます。12月生まれの人なら、今月の誕生日が期限です。◆【フローチャート・一覧表】受け取った年＋4年か＋5年か？",
+      "dailyDiff": "2026-12-06の自動収集で新規検知。",
+      "reviewState": "unreviewed",
+      "tags": [
+        "自動収集"
+      ],
+      "publicVoices": [],
+      "factChecks": [],
+      "sources": [
+        {
+          "type": "media",
+          "label": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxWGtvYzlvNGtxSFNUSzVkTDRKTzlnTkh4dy1QcVA3NEQ0a3pvRmdIenlDWUhqUk5CVm1BUTN4Sy1YWDB3c1lEOFJpTFpJNWNDWFhxY3RRZ3BHb29EY3U5NEZTSGRwdlNia2pKcS1uOFBEMmw1XzhSNldRRXk0VkE?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "Yahoo!ニュース",
+          "publishedAt": "2026-12-05T10:59:00+09:00",
+          "verifiedAt": "2026-12-06T11:58:02.619+09:00",
+          "active": true
+        }
+      ],
+      "id": "news-auto-20261205-eakxm8",
+      "category": "commentary",
+      "polarity": "neutral"
+    },
+    {
+      "title": "【マイナ保険証】電子証明書の期限に注意。2022年の誕生日前にカードを受け取った人は2026年の誕生日が期限、12月生まれは保険証として使えるのが「2027年3月31日」まで",
+      "status": "new",
+      "severity": "low",
+      "detectedAt": "2026-12-06T11:58:02.619+09:00",
+      "publishedAt": "2026-12-05T10:59:00+09:00",
+      "lastMaterialUpdateAt": "2026-12-05T10:59:00+09:00",
+      "summary": "2022年の誕生日より前にマイナンバーカードを受け取った人は、マイナ保険証に使う電子証明書の有効期限が2026年の誕生日に来ます。12月生まれの人なら、今月の誕生日が期限です。",
+      "dailyDiff": "2026-12-06の自動収集で新規検知。",
+      "reviewState": "unreviewed",
+      "tags": [
+        "自動収集"
+      ],
+      "publicVoices": [],
+      "factChecks": [],
+      "sources": [
+        {
+          "type": "media",
+          "label": "LIMO | くらしとお金の経済メディア",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9IcUZld2NaSWRpMW5MeGFLcExZYmY2VHp1MklCbU1tWXBDdG5NUWVuZXlnRWhYczU0UlFkdENOX1B4ZTliaDNiNzdueXg?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "LIMO | くらしとお金の経済メディア",
+          "publishedAt": "2026-12-05T10:59:00+09:00",
+          "verifiedAt": "2026-12-06T11:58:02.619+09:00",
+          "active": true
+        }
+      ],
+      "id": "news-auto-20261205-3iibvg",
+      "category": "commentary",
+      "polarity": "neutral"
+    },
+    {
+      "title": "マイナポータルでの引越し手続き数は2025年に「103万2574件」、全体の21.3％。2026年3月は最も多く、1か月で「31万7063件」",
+      "status": "new",
+      "severity": "low",
+      "detectedAt": "2026-12-06T11:58:02.619+09:00",
+      "publishedAt": "2026-12-05T10:33:00+09:00",
+      "lastMaterialUpdateAt": "2026-12-05T10:33:00+09:00",
+      "summary": "デジタル庁の「マイナンバーカードの普及と利活用に関するダッシュボード」によると、マイナポータルでの年間の引越し手続き数は103万2574件です。比べる元になる2025年の転出届の件数（ダッシュボードの「年間の引越し手続数」）は485万7937件で、割合は21.3％です。",
+      "dailyDiff": "2026-12-06の自動収集で新規検知。",
+      "reviewState": "unreviewed",
+      "tags": [
+        "自動収集"
+      ],
+      "publicVoices": [],
+      "factChecks": [],
+      "sources": [
+        {
+          "type": "media",
+          "label": "LIMO | くらしとお金の経済メディア",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9nVEEtRUFiS1M2ZU9ocEpaRWxlbG9LZFFpb1FnNldCNzRia0ZiV1JuSVRRMjdXNlVHNFp1ckE4c3pNNGhLWDNjZGpqckU?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "LIMO | くらしとお金の経済メディア",
+          "publishedAt": "2026-12-05T10:33:00+09:00",
+          "verifiedAt": "2026-12-06T11:58:02.619+09:00",
+          "active": true
+        }
+      ],
+      "id": "news-auto-20261205-2x79ew",
+      "category": "commentary",
+      "polarity": "positive"
+    },
+    {
+      "title": "携帯電話の契約、2027年4月1日から店頭でも「ICチップ」の読み取りが原則必須に。マイナンバーカードや免許証の暗証番号を確かめておく",
+      "status": "new",
+      "severity": "low",
+      "detectedAt": "2026-12-06T11:58:02.619+09:00",
+      "publishedAt": "2026-12-04T09:03:00+09:00",
+      "lastMaterialUpdateAt": "2026-12-04T09:03:00+09:00",
+      "summary": "まず、本人確認の方法が今とどう変わるかを確かめます。 総務省が電気通信事業者向けにまとめた資料によると、店頭など対面での手続きは、2027年3月末までは本人確認書類の提示を受ける方法です。",
+      "dailyDiff": "2026-12-06の自動収集で新規検知。",
+      "reviewState": "unreviewed",
+      "tags": [
+        "自動収集"
+      ],
+      "publicVoices": [],
+      "factChecks": [],
+      "sources": [
+        {
+          "type": "media",
+          "label": "LIMO | くらしとお金の経済メディア",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1Janh0SFJHY21LSnl0Nk9sWDRiY3pkdlIyN3VxeFBiOHpWRFBDUS1QRlQzalZKUDRnRzNNeU5WM21ydVVrNTB0UTVpZ3M?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "LIMO | くらしとお金の経済メディア",
+          "publishedAt": "2026-12-04T09:03:00+09:00",
+          "verifiedAt": "2026-12-06T11:58:02.619+09:00",
+          "active": true
+        }
+      ],
+      "id": "news-auto-20261204-rr3ok2",
+      "category": "commentary",
+      "polarity": "neutral"
+    },
+    {
+      "title": "10月20日にAndroidのマイナンバーカードが開始。スマホのマイナ保険証の利用は累計500万件超。受付できる施設はいくつ？",
+      "status": "new",
+      "severity": "low",
+      "detectedAt": "2026-12-06T11:58:02.619+09:00",
+      "publishedAt": "2026-12-03T17:48:00+09:00",
+      "lastMaterialUpdateAt": "2026-12-03T17:48:00+09:00",
+      "summary": "Android端末では、デジタル庁が10月20日に「Androidのマイナンバーカード」の提供を始めました。iPhoneでは2025年6月24日から「iPhoneのマイナンバーカード」が使えます。",
+      "dailyDiff": "2026-12-06の自動収集で新規検知。",
+      "reviewState": "unreviewed",
+      "tags": [
+        "自動収集"
+      ],
+      "publicVoices": [],
+      "factChecks": [],
+      "sources": [
+        {
+          "type": "media",
+          "label": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xLVlKTUhlQ0w0MEIyeEE3U1VRVnduR1V3THg2ZENQZmp1SHZmSEtnVVFDU21HaGxZZVpBZWJoUG1QekVaWXFzUjhibmM1UFIwZUxscGlPVEN5X1VldjFHaFpsSG8zOG9jaE9HUEIzbjdZeUd1YVJ6SGVUY2JyNFE?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "Yahoo!ニュース",
+          "publishedAt": "2026-12-03T17:48:00+09:00",
+          "verifiedAt": "2026-12-06T11:58:02.619+09:00",
+          "active": true
+        }
+      ],
+      "id": "news-auto-20261203-g0gh6m",
+      "category": "commentary",
+      "polarity": "neutral"
     }
   ],
   "incidents": [
@@ -7104,7 +7073,7 @@
       "status": "attention",
       "severity": "high",
       "publishedAt": "2026-09-02T00:00:00+09:00",
-      "lastMaterialUpdateAt": "2026-12-05T12:44:12.592+09:00",
+      "lastMaterialUpdateAt": "2026-12-06T11:58:02.619+09:00",
       "affectedCount": null,
       "affectedCountNote": "2026年度：カード更新590万件超・電子証明書更新1,430万件超の見込み",
       "symptoms": "立川市は待ち時間「60分以上」が多いと明記。姫路市はコールセンター電話がつながりにくい状態が継続。2016年度から本格交付した初回更新需要が集中している。",
@@ -7116,7 +7085,7 @@
       "summary": "2026年度はカード更新590万件超・電子証明書更新1,430万件超が見込まれる大規模更新ラッシュ年度。全国的に窓口の混雑が継続している。立川市は「60分以上待つことが多い」と明記。",
       "whatIsNew": "一宮市が10/7更新のページで、12/1から電子証明書の更新を予約制（電話・WEB）にすると案内した。12月以降に対象者が増えるためとしており、更新ラッシュへの対応が特別窓口（10/7開設）に続き予約制へ進んだ。",
       "audience": "電子証明書の更新期限を迎える保有者、自治体窓口",
-      "dailyDiff": "独立媒体1件の追加報道を自動検知（2026-12-05）。",
+      "dailyDiff": "独立媒体9件の追加報道を自動検知（2026-12-06）。",
       "tags": [
         "窓口混雑",
         "電子証明書更新",
@@ -7271,7 +7240,95 @@
           "linkText": "報道記事を開く",
           "publisher": "精華町",
           "publishedAt": "2026-12-03T14:00:07+09:00",
-          "verifiedAt": "2026-12-05T12:44:12.592+09:00",
+          "verifiedAt": "2026-12-06T11:58:02.619+09:00",
+          "active": true,
+          "note": "自動収集"
+        },
+        {
+          "type": "media",
+          "label": "沼津市ホームページ",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RRldBY255RHV2eG5NR3dWWW12QWdLZGRraktObTY5bDltWUo2Q3JGX3RqOHRSMkluZWpFWXdaNGdkMGtQZkkyVFJIS3VqWXpkZDVHdHNQazBkOXN1TDNzT3ZhX2Rsa3hEZjRvSGo3RjM?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "沼津市ホームページ",
+          "publishedAt": "2026-12-04T19:41:15.000Z",
+          "verifiedAt": "2026-12-06T11:58:02.619+09:00",
+          "active": true,
+          "note": "自動収集"
+        },
+        {
+          "type": "media",
+          "label": "新潟市",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRk5IWXpjZHJqN24zcTh4SFZ0dmxPVk01bE9LN1VSOG8xX1kwcl96WmtMLTJLeEFWWWE0YU50Q0lNTTB4SnNRRkQwLXV1VVBuMmI3ZGY1N1Q4NERjVkxiRUlSMENxeS1CbkZoOTNEWHRpaG1NZVlnaFp5RDZ3ZmZpc0lzRkJNTkU?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "新潟市",
+          "publishedAt": "2026-11-25T08:00:00.000Z",
+          "verifiedAt": "2026-12-06T11:58:02.619+09:00",
+          "active": true,
+          "note": "自動収集"
+        },
+        {
+          "type": "media",
+          "label": "高島市",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOY1dWT0RXakp1M2c2WGZLRXNqeEZMZm12c05jc210T3RBVWJUSEQtRDE2MFdJZnBfVnBMT2ZGaXZQaFB4OEdlV2hPTGpMemFhanltSk5HaU9DdWx3ZHUxSnAwWmw5QjY4RGowLVJQaWNaM1VWdDlnYUZBeHVWZTU4SGdNOEdoM29O?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "高島市",
+          "publishedAt": "2026-11-27T08:00:00.000Z",
+          "verifiedAt": "2026-12-06T11:58:02.619+09:00",
+          "active": true,
+          "note": "自動収集"
+        },
+        {
+          "type": "media",
+          "label": "岩出市",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kNm5ZbXlMVC1sRGh2bHRRSEdkU2hILWFEbEsyWXp5VFZ6c1VTa0hnNVBOMDVPUEQ1X0xyNHNqTjRvZWVOOGpRY3M4UjVfOVYxamFvTDdqamFRSG1x?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "岩出市",
+          "publishedAt": "2026-11-24T08:00:00.000Z",
+          "verifiedAt": "2026-12-06T11:58:02.619+09:00",
+          "active": true,
+          "note": "自動収集"
+        },
+        {
+          "type": "media",
+          "label": "堺市",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOem92cGNWaDI5cF8xNWdDcXp1MWRKQkZSdmtQSlRBRXhVRFFvU1JDUnNCbjY3bkI4cUc1RmU0SnkzRTQ0OUJxcU9hM3FUbmdhQ0oyaXdnUllHNEJSc05GZ1lBTXBHWXpUZGYwdzAybzh3aExLemRzVFpDY185OGtOT1JWNFE1VWFzU3Q2WEtaeDFqekxCdXU1dWwzMA?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "堺市",
+          "publishedAt": "2026-11-20T08:00:00.000Z",
+          "verifiedAt": "2026-12-06T11:58:02.619+09:00",
+          "active": true,
+          "note": "自動収集"
+        },
+        {
+          "type": "media",
+          "label": "燕市",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MdXRBYW5rNkpSLXBpSjBZMEhScjlOeHpWeG9WbUZaRlhWZFBLMEp3Y0hlZDB2U2xueG9PMFZNNThfMEYzLU84OFlSVWtyUzloLUEzNnFHRXg3c2dnVVppSVZob0d3SmZtVzljZmVOSWdSMVhtY3p3eFg2Xzl1MUk?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "燕市",
+          "publishedAt": "2026-11-16T08:00:00.000Z",
+          "verifiedAt": "2026-12-06T11:58:02.619+09:00",
+          "active": true,
+          "note": "自動収集"
+        },
+        {
+          "type": "media",
+          "label": "www.city.ome.tokyo.jp",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBvX3Jxak56bGphRm9lWUF3V0h5T1hsdTYwUTlYdnR0bkdKV055S3U1aV9reWVIUHhmQm12MkhvTngtSXYwNl9VVjVwWW9ZcHhiRDltT0h6SGhCdnI1MzJLYQ?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "www.city.ome.tokyo.jp",
+          "publishedAt": "2026-11-16T08:00:00.000Z",
+          "verifiedAt": "2026-12-06T11:58:02.619+09:00",
+          "active": true,
+          "note": "自動収集"
+        },
+        {
+          "type": "media",
+          "label": "伊東市",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObEZxT3dhbmpWZ1BTd1F3aTl5eXFkS0tCMTdBbWMtYmxXQlhVSDhyaWFGUDZ3QmhIa1h0MDQxMHJBeXozUjZ4OGFZWTVVMnEzeFZDeTc5ckJHMkFvTnJyYVhsT3RsUGNtUW5aNE1lSGkyLWFJbkRybjZyNEx5LU1qb0hmNWsxczEwR3Jfb0doRnM3Q185Mk1GelhpMlVhOG9t?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "伊東市",
+          "publishedAt": "2026-11-16T08:00:00.000Z",
+          "verifiedAt": "2026-12-06T11:58:02.619+09:00",
           "active": true,
           "note": "自動収集"
         }
@@ -10167,6 +10224,11 @@
     }
   ],
   "archive": [
+    {
+      "date": "2026-12-05",
+      "title": "日次レポート",
+      "dataPath": "archive/2026-12-05.json"
+    },
     {
       "date": "2026-12-04",
       "title": "日次レポート",
