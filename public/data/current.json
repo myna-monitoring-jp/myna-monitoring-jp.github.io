@@ -1,7 +1,7 @@
 {
   "dataset": "live",
-  "generatedAt": "2026-12-06T11:58:02.619+09:00",
-  "reportDate": "2026-12-06",
+  "generatedAt": "2026-12-07T11:59:42.820+09:00",
+  "reportDate": "2026-12-07",
   "settings": {
     "dashboardQuietDays": 7,
     "newItemHours": 48,
@@ -10,7 +10,7 @@
   },
   "dataUpdate": {
     "state": "ok",
-    "lastSuccessfulUpdateAt": "2026-12-06T11:58:02.619+09:00"
+    "lastSuccessfulUpdateAt": "2026-12-07T11:59:42.820+09:00"
   },
   "headline": {
     "title": "今日の全体像",
@@ -1106,11 +1106,11 @@
       "severity": "medium",
       "detectedAt": "2026-09-01T14:00:00+09:00",
       "publishedAt": "2026-09-01T14:00:00+09:00",
-      "lastMaterialUpdateAt": "2026-12-06T11:58:02.619+09:00",
+      "lastMaterialUpdateAt": "2026-12-07T11:59:42.820+09:00",
       "summary": "第214回社会保障審議会医療保険部会（ペーパーレス）の開催案内。関連して、マイナ保険証の受付に使う第2世代（次期）顔認証付きカードリーダーの販売が2026年度から順次始まったことが部会資料で示されている。",
       "whatIsNew": "部会の開催が公表された。",
       "audience": "医療機関、医療システムベンダー",
-      "dailyDiff": "独立媒体1件の追加報道を自動検知（2026-12-06）。",
+      "dailyDiff": "独立媒体1件の追加報道を自動検知（2026-12-07）。",
       "tags": [
         "審議会",
         "顔認証付きカードリーダー"
@@ -1143,7 +1143,7 @@
           "linkText": "報道記事を開く",
           "publisher": "ニッキンONLINE",
           "publishedAt": "2026-12-02T16:10:00+09:00",
-          "verifiedAt": "2026-12-06T11:58:02.619+09:00",
+          "verifiedAt": "2026-12-07T11:59:42.820+09:00",
           "active": true,
           "note": "自動収集"
         }
@@ -2470,7 +2470,7 @@
           "active": true
         }
       ],
-      "dailyDiff": "12/4朝：検索で続報を確認できず。",
+      "dailyDiff": "12/7朝：検索では続報が見つからない。",
       "reviewState": "reviewed"
     },
     {
@@ -2674,7 +2674,7 @@
           "active": true
         }
       ],
-      "dailyDiff": "12/5朝：12/4にScanNetSecurity・ギズモード等が二次報道（アップデートの呼びかけ）。デジタル庁の新しい発表はなく、重要更新扱いにしない。",
+      "dailyDiff": "12/7朝：検索では続報が見つからない。",
       "relatedIds": [
         "news-digital-phishing-20261130",
         "news-myna-app-auth-20260827"
@@ -2751,7 +2751,7 @@
         "news-myna-app-jvn-20261127",
         "incident-cert-renewal-congestion-20260902"
       ],
-      "dailyDiff": "12/4朝：検索で続報を確認できず。",
+      "dailyDiff": "12/7朝：デジタル庁の新しい注意喚起はない（マイナポータルのお知らせの最新は11/30のまま）。民間の注意喚起サイトでは、12/5ごろから件名「マイナンバーカードの健康保険証機能についてのお知らせ」など、マイナ保険証や電子証明書の失効をうたう別の文面が報告されている。ただし一次情報ではないため、ここには載せない。",
       "reviewState": "reviewed"
     },
     {
@@ -2814,7 +2814,7 @@
       "relatedIds": [
         "news-fy2027-budget-request-20260902"
       ],
-      "dailyDiff": "12/4朝：X上で「任意利用の事実上の強制ではないか」との疑問が見られるが、拡散規模・主要媒体への波及は確認できず。公式の続報なし。",
+      "dailyDiff": "12/7朝：検索では続報が見つからない。",
       "reviewState": "reviewed"
     },
     {
@@ -2882,7 +2882,7 @@
         "incident-janis-amr-20261027",
         "incident-mhlw-iyakuhin-supply-20261117"
       ],
-      "dailyDiff": "12/5朝：厚労省の続報なし。",
+      "dailyDiff": "12/7朝：検索では続報が見つからない。",
       "reviewState": "reviewed"
     },
     {
@@ -2956,161 +2956,8 @@
       "relatedIds": [
         "news-asahikasei-pharmadigital-20261006"
       ],
-      "dailyDiff": "12/4朝：新規記録。",
+      "dailyDiff": "12/7朝：検索では続報が見つからない。",
       "reviewState": "reviewed"
-    },
-    {
-      "title": "堺市マイナンバーカード普及促進センターでのカード新規申請・電子証明書更新等について",
-      "status": "new",
-      "severity": "low",
-      "detectedAt": "2026-11-23T11:12:56.986+09:00",
-      "publishedAt": "2026-11-20T08:00:00.000Z",
-      "lastMaterialUpdateAt": "2026-11-20T08:00:00.000Z",
-      "summary": "本文未取得。出典を参照してください。",
-      "dailyDiff": "2026-11-23の自動収集で新規検知。",
-      "reviewState": "unreviewed",
-      "tags": [
-        "自動収集"
-      ],
-      "publicVoices": [],
-      "factChecks": [],
-      "sources": [
-        {
-          "type": "media",
-          "label": "堺市",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOem92cGNWaDI5cF8xNWdDcXp1MWRKQkZSdmtQSlRBRXhVRFFvU1JDUnNCbjY3bkI4cUc1RmU0SnkzRTQ0OUJxcU9hM3FUbmdhQ0oyaXdnUllHNEJSc05GZ1lBTXBHWXpUZGYwdzAybzh3aExLemRzVFpDY185OGtOT1JWNFE1VWFzU3Q2WEtaeDFqekxCdXU1dWwzMA?oc=5",
-          "linkText": "報道記事を開く",
-          "publisher": "堺市",
-          "publishedAt": "2026-11-20T08:00:00.000Z",
-          "verifiedAt": "2026-11-23T11:12:56.986+09:00",
-          "active": true
-        }
-      ],
-      "id": "news-auto-20261120-yn6nj0",
-      "category": "reference"
-    },
-    {
-      "title": "有効期限通知書が届いた方へ",
-      "status": "new",
-      "severity": "low",
-      "detectedAt": "2026-11-23T11:12:56.986+09:00",
-      "publishedAt": "2026-11-11T04:43:37.000Z",
-      "lastMaterialUpdateAt": "2026-11-11T04:43:37.000Z",
-      "summary": "本文未取得。出典を参照してください。",
-      "dailyDiff": "2026-11-23の自動収集で新規検知。",
-      "reviewState": "unreviewed",
-      "tags": [
-        "自動収集"
-      ],
-      "publicVoices": [],
-      "factChecks": [],
-      "sources": [
-        {
-          "type": "media",
-          "label": "山形市公式ホームページ",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPb2lZU1ZIaG10QUN5ejU4Nm5rZVlfSlMtdjBkU244eG1HQjIxbHg2bWk2NUo1UDZkRG5UZzhzUFVCTkVOWktDX2dsWEE3d2RqTkx5azhMbjdMM2x3ejNzN0d2dTItOGFHeFdabHJrcUtCUVAxQlZCWkhKUXZWaFo5TTdQOWw2TFY1R3o3ZS1ZOA?oc=5",
-          "linkText": "報道記事を開く",
-          "publisher": "山形市公式ホームページ",
-          "publishedAt": "2026-11-11T04:43:37.000Z",
-          "verifiedAt": "2026-11-23T11:12:56.986+09:00",
-          "active": true
-        }
-      ],
-      "id": "news-auto-20261111-ncubld",
-      "category": "commentary",
-      "polarity": "neutral"
-    },
-    {
-      "title": "マイナンバーカード交付臨時窓口を開設します",
-      "status": "new",
-      "severity": "low",
-      "detectedAt": "2026-11-23T11:12:56.986+09:00",
-      "publishedAt": "2026-11-02T08:00:00.000Z",
-      "lastMaterialUpdateAt": "2026-11-02T08:00:00.000Z",
-      "summary": "本文未取得。出典を参照してください。",
-      "dailyDiff": "2026-11-23の自動収集で新規検知。",
-      "reviewState": "unreviewed",
-      "tags": [
-        "自動収集"
-      ],
-      "publicVoices": [],
-      "factChecks": [],
-      "sources": [
-        {
-          "type": "media",
-          "label": "藤井寺市",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUUFNODhDQkxMNDBwOTEtX3h6R1R6dFJUWnpUcjZvN24yUmdJSlJVM284eXpxczFwWWFOYXFsOVdmd3d6YnRqc3NsQmc0elFBa3Axa3dpTVdmQzgzd3didjJlUG5ITXhmNWVuRjRXcWZ3dEJZaFU5TG9wUFhWc0NwZmdYLUllN1k2bXJwaDQybDF1OVFmc2VDTHJ0YnV4MVhicmdkWXhR?oc=5",
-          "linkText": "報道記事を開く",
-          "publisher": "藤井寺市",
-          "publishedAt": "2026-11-02T08:00:00.000Z",
-          "verifiedAt": "2026-11-23T11:12:56.986+09:00",
-          "active": true
-        }
-      ],
-      "id": "news-auto-20261102-eb39nw",
-      "category": "reference"
-    },
-    {
-      "title": "「作ったけど使い道がない」マイナカードの真価？ 通学定期は自宅で最初から半額！ タイムズカーも本人認証を切り替える理由",
-      "status": "new",
-      "severity": "low",
-      "detectedAt": "2026-11-23T11:12:56.986+09:00",
-      "publishedAt": "2026-11-22T20:51:00+09:00",
-      "lastMaterialUpdateAt": "2026-11-22T20:51:00+09:00",
-      "summary": "マイナンバーカードのICチップを使えば、場所を問わず確実に本人確認ができる。デジタル庁の資料によると、すでに運転免許証の発行枚数を上回り、人口の約3分の2にあたる約8300万件（2023年1月時点）まで普及した。",
-      "dailyDiff": "2026-11-23の自動収集で新規検知。",
-      "reviewState": "unreviewed",
-      "tags": [
-        "自動収集"
-      ],
-      "publicVoices": [],
-      "factChecks": [],
-      "sources": [
-        {
-          "type": "media",
-          "label": "ｄメニューニュース",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTmNhQUhtcXdRSEhZVnYyWm5KTUpVNDJfUFhHU293eW5uX3hpbzBjckVnbUVxcjk2Ym1xZTBydUtSR1dwdGZleVBVamVfOGFBMG9WOEg5azBVNjdya2lmY0Z2UWwtREZ4ZGRJYUJ2c2h5X25zVHpKREdNZzVFSVQ4d2wxSdIBiAFBVV95cUxNVGRKQmFCc1JmcWgzRnczZXR2UWZCVXBvcUQ2dVNTLUZsV1JmbEFrTU9tQnBLRWhXOTVhV25wTGtKOHRTaEV2SC1WRHlqRy1jYjhaeDlLUXpnLTBMTm5wLWhDRzFhVWlJcTB3NFQwQkRIaGV6emVxVUl4TkpQd2xEcGRQRU13d2ox?oc=5",
-          "linkText": "報道記事を開く",
-          "publisher": "ｄメニューニュース",
-          "publishedAt": "2026-11-22T20:51:00+09:00",
-          "verifiedAt": "2026-11-23T11:12:56.986+09:00",
-          "active": true
-        }
-      ],
-      "id": "news-auto-20261122-16qk7c",
-      "category": "commentary",
-      "polarity": "neutral"
-    },
-    {
-      "title": "2026年8月の診療からの高額療養費の上限、60万円かかる入院なら3割で18万円のところ、マイナ保険証を使うと支払いはいくらに？（LIMO）",
-      "status": "new",
-      "severity": "medium",
-      "detectedAt": "2026-11-23T11:12:56.986+09:00",
-      "publishedAt": "2026-11-22T07:08:47+09:00",
-      "lastMaterialUpdateAt": "2026-11-22T07:08:47+09:00",
-      "summary": "マイナ保険証や限度額適用認定証を使うと、入院した病院の窓口では、支払いが高額療養費の自己負担限度額までになります。 【画像】自己負担額を計算する単位を見るただし全国健康保険協会（協会けんぽ）の案内では、自己負担額は医療機関ごとに ...",
-      "dailyDiff": "2026-11-23の自動収集で新規検知。",
-      "reviewState": "unreviewed",
-      "tags": [
-        "自動収集"
-      ],
-      "publicVoices": [],
-      "factChecks": [],
-      "sources": [
-        {
-          "type": "media",
-          "label": "Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeHgxNWpSV3VEOFhjOXBSRzZ2TEp1T01wVVpLYVE2QkNYSzE3bElRQzRZUnNvRW4wdFN5NTVGV0dLT2N5XzRPNm1SNmZ4MUU0OUc1bkQtMzc1REtMR1NkUG1CS2pBalN1SzhZaGhGV2xKMzAwbWVJQmhRdEpmMXd3UnZlRGp2ZWZBX1hmTndB?oc=5",
-          "linkText": "報道記事を開く",
-          "publisher": "Yahoo!ニュース",
-          "publishedAt": "2026-11-22T07:08:47+09:00",
-          "verifiedAt": "2026-11-23T11:12:56.986+09:00",
-          "active": true
-        }
-      ],
-      "id": "news-auto-20261122-j8w7eq",
-      "category": "commentary",
-      "polarity": "neutral"
     },
     {
       "title": "パスポート（旅券）について",
@@ -6520,6 +6367,221 @@
       "id": "news-auto-20261203-g0gh6m",
       "category": "commentary",
       "polarity": "neutral"
+    },
+    {
+      "title": "国内からオンライン申請する｜外務省",
+      "status": "new",
+      "severity": "low",
+      "detectedAt": "2026-12-07T11:59:42.820+09:00",
+      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "lastMaterialUpdateAt": "2026-12-04T08:00:00.000Z",
+      "summary": "本文未取得。出典を参照してください。",
+      "dailyDiff": "2026-12-07の自動収集で新規検知。",
+      "reviewState": "unreviewed",
+      "tags": [
+        "自動収集"
+      ],
+      "publicVoices": [],
+      "factChecks": [],
+      "sources": [
+        {
+          "type": "media",
+          "label": "Ministry of Foreign Affairs of Japan",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12OTIxbVlrUWE1TndHRWVlZFNXMVJaYnFhclZVUGRfZjhDcHIyRkIydmVQUUlNWmRVRU9oODd6dXdoM2JZSEU4Tk9EeFcwUXJWWER5SzduX1BkMWdjbHd1eE96NjQwbWtIX0JET09R?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "Ministry of Foreign Affairs of Japan",
+          "publishedAt": "2026-12-04T08:00:00.000Z",
+          "verifiedAt": "2026-12-07T11:59:42.820+09:00",
+          "active": true
+        }
+      ],
+      "id": "news-auto-20261204-uvc8zn",
+      "category": "reference"
+    },
+    {
+      "title": "マイナンバーカードについて",
+      "status": "new",
+      "severity": "low",
+      "detectedAt": "2026-12-07T11:59:42.820+09:00",
+      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "lastMaterialUpdateAt": "2026-12-04T08:00:00.000Z",
+      "summary": "本文未取得。出典を参照してください。",
+      "dailyDiff": "2026-12-07の自動収集で新規検知。",
+      "reviewState": "unreviewed",
+      "tags": [
+        "自動収集"
+      ],
+      "publicVoices": [],
+      "factChecks": [],
+      "sources": [
+        {
+          "type": "media",
+          "label": "明石市",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeVZ5X1QyNVA3c1N6V0V1T0JUeHVBcTBpOFl4WXI2Y0ZXbjR4TTRyRnliTFBrNld5M3JNeXZScVVHNUZrVTUzb0RXMlZxS1FzdzRKSUFJYUhXdU9paVRNOHRMNkZUSndpSkloWnJKaEUzVzhrVFFpZGFYenhKSFNVS1R5cTJ2YUM4TjdCZU9ITjdIVU5F?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "明石市",
+          "publishedAt": "2026-12-04T08:00:00.000Z",
+          "verifiedAt": "2026-12-07T11:59:42.820+09:00",
+          "active": true
+        }
+      ],
+      "id": "news-auto-20261204-fkayjg",
+      "category": "reference"
+    },
+    {
+      "title": "暗証番号がロックされても、マイナ保険証は顔認証か窓口の目視確認で使える。12月29日からの年末年始、帰省先で受診するときも（LIMO）",
+      "status": "new",
+      "severity": "low",
+      "detectedAt": "2026-12-07T11:59:42.820+09:00",
+      "publishedAt": "2026-12-06T15:48:00+09:00",
+      "lastMaterialUpdateAt": "2026-12-06T15:48:00+09:00",
+      "summary": "年末年始は帰省や旅行で、ふだんと違う医療機関や薬局にかかることがあります。厚生労働省によると、2026年9月のマイナ保険証の利用率は73.14％で、医療機関を受診した人の7割以上がマイナ保険証を使っています。",
+      "dailyDiff": "2026-12-07の自動収集で新規検知。",
+      "reviewState": "unreviewed",
+      "tags": [
+        "自動収集"
+      ],
+      "publicVoices": [],
+      "factChecks": [],
+      "sources": [
+        {
+          "type": "media",
+          "label": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXM1N5R2NVRFRJRlpUeDZHMnVIS2o1LUU4dFJMVjZjd29MZVpoMkwwamJEdU94dXgzR1doR1o4UGdFOEtuMlI0UmhsRmlHeEl0SERjSFNsOWtiYl9qZWttMlNLTWF5WDBZNDJBX3VjVzctemtKQ1prc1BtTDY2aEU?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "Yahoo!ニュース",
+          "publishedAt": "2026-12-06T15:48:00+09:00",
+          "verifiedAt": "2026-12-07T11:59:42.820+09:00",
+          "active": true
+        }
+      ],
+      "id": "news-auto-20261206-h60ai2",
+      "category": "commentary",
+      "polarity": "neutral"
+    },
+    {
+      "title": "【マイナ保険証】12月29日からの年末年始、帰省先で受診するなら。9月の利用率は「73.14％」",
+      "status": "new",
+      "severity": "low",
+      "detectedAt": "2026-12-07T11:59:42.820+09:00",
+      "publishedAt": "2026-12-06T15:48:00+09:00",
+      "lastMaterialUpdateAt": "2026-12-06T15:48:00+09:00",
+      "summary": "年末年始は帰省や旅行で、ふだんと違う医療機関や薬局にかかることがあります。厚生労働省によると、2026年9月のマイナ保険証の利用率は73.14％で、医療機関を受診した人の7割以上がマイナ保険証を使っています。",
+      "dailyDiff": "2026-12-07の自動収集で新規検知。",
+      "reviewState": "unreviewed",
+      "tags": [
+        "自動収集"
+      ],
+      "publicVoices": [],
+      "factChecks": [],
+      "sources": [
+        {
+          "type": "media",
+          "label": "LIMO | くらしとお金の経済メディア",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE44amNiN1NIRmVxbmc5SmVNQXJTYVJqS3dlR3dibGN0NUJQQjdWaWJoT1FMYjgxNmNubHk0SEYzWklEUmFOMkE0b0FGdWw?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "LIMO | くらしとお金の経済メディア",
+          "publishedAt": "2026-12-06T15:48:00+09:00",
+          "verifiedAt": "2026-12-07T11:59:42.820+09:00",
+          "active": true
+        }
+      ],
+      "id": "news-auto-20261206-rgunvd",
+      "category": "commentary",
+      "polarity": "neutral"
+    },
+    {
+      "title": "マイナポータルの2026年8月のログインは「1500万1408件」で1年前の約1.4倍。確定申告の時期の3月は4175万件",
+      "status": "new",
+      "severity": "low",
+      "detectedAt": "2026-12-07T11:59:42.820+09:00",
+      "publishedAt": "2026-12-06T13:03:00+09:00",
+      "lastMaterialUpdateAt": "2026-12-06T13:03:00+09:00",
+      "summary": "2026年10月30日に更新されたデジタル庁のダッシュボードによると、2026年8月のマイナポータルへのログインは1500万1408件でした。1年前の2025年8月の1058万1917件より、441万9491件多くなっています。",
+      "dailyDiff": "2026-12-07の自動収集で新規検知。",
+      "reviewState": "unreviewed",
+      "tags": [
+        "自動収集"
+      ],
+      "publicVoices": [],
+      "factChecks": [],
+      "sources": [
+        {
+          "type": "media",
+          "label": "LIMO | くらしとお金の経済メディア",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE80SkU1NDBZclJQbk9PT3VwMnNXcnZhODBSWHp2NGhxWDNGYlpoN1ROT3phSERIVlZCUUJjaUxUeXE5Zklyd3pRSzFJMU0?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "LIMO | くらしとお金の経済メディア",
+          "publishedAt": "2026-12-06T13:03:00+09:00",
+          "verifiedAt": "2026-12-07T11:59:42.820+09:00",
+          "active": true
+        }
+      ],
+      "id": "news-auto-20261206-v30zpm",
+      "category": "commentary",
+      "polarity": "neutral"
+    },
+    {
+      "title": "【健康保険の窓口負担】医療費100万円の月、マイナ保険証なら「9万2940円」、資格確認書だけだと30万円になることも（70歳未満・年収約370万〜770万円）（LIMO）",
+      "status": "new",
+      "severity": "low",
+      "detectedAt": "2026-12-07T11:59:42.820+09:00",
+      "publishedAt": "2026-12-06T12:39:00+09:00",
+      "lastMaterialUpdateAt": "2026-12-06T12:39:00+09:00",
+      "summary": "厚生労働省「 高額療養費制度 の見直しについて（令和8年8月診療分から）」によると、70歳未満で年収約370万〜約770万円の人の1か月の上限額は「8万5800円+（医療費−28万6000円）×1％」です。医療費100万円を当てはめると9万2940円になります。",
+      "dailyDiff": "2026-12-07の自動収集で新規検知。",
+      "reviewState": "unreviewed",
+      "tags": [
+        "自動収集"
+      ],
+      "publicVoices": [],
+      "factChecks": [],
+      "sources": [
+        {
+          "type": "media",
+          "label": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LMlROQnhZS3d1aW92enhzVVBjNXp6UjNtcVE4YXZtZEdmVkRaRFdyM2JUYnVyTFVSY2JzN3JKZUhUMS1ReThVZXpyZk02RTQxM1VJMUpNLVJ6OG5tTGh3RU9lUHpycVhfakRBMVJ5bEFOVmdDdVJ4V3kwcURUalE?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "Yahoo!ニュース",
+          "publishedAt": "2026-12-06T12:39:00+09:00",
+          "verifiedAt": "2026-12-07T11:59:42.820+09:00",
+          "active": true
+        }
+      ],
+      "id": "news-auto-20261206-lhtir8",
+      "category": "commentary",
+      "polarity": "neutral"
+    },
+    {
+      "title": "【マイナ保険証と資格確認書】70歳未満の医療費100万円、資格確認書だけなら窓口「30万円」、マイナ保険証は8月以降の上限額に軽減",
+      "status": "new",
+      "severity": "low",
+      "detectedAt": "2026-12-07T11:59:42.820+09:00",
+      "publishedAt": "2026-12-06T12:39:00+09:00",
+      "lastMaterialUpdateAt": "2026-12-06T12:39:00+09:00",
+      "summary": "100万円の医療費がかかった月、70歳未満で年収約370万〜約770万円の人がマイナ保険証で受診すると、窓口で払う額は2026年8月からの上限で計算して9万2940円です。限度額の手続きをしないまま資格確認書だけを出すと、窓口ではいったん3割の30万円を払うことになります。",
+      "dailyDiff": "2026-12-07の自動収集で新規検知。",
+      "reviewState": "unreviewed",
+      "tags": [
+        "自動収集"
+      ],
+      "publicVoices": [],
+      "factChecks": [],
+      "sources": [
+        {
+          "type": "media",
+          "label": "LIMO | くらしとお金の経済メディア",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ncFZ0Qmd1YkV0bmd6QmxKaXQ0dFhtNWFoXzJuMk9FMWlGMG52ZHFTa2hyMVlMYlRfZXhTbFYtNzV5VHlNc0p1Z3kxeVk?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "LIMO | くらしとお金の経済メディア",
+          "publishedAt": "2026-12-06T12:39:00+09:00",
+          "verifiedAt": "2026-12-07T11:59:42.820+09:00",
+          "active": true
+        }
+      ],
+      "id": "news-auto-20261206-ppdy49",
+      "category": "commentary",
+      "polarity": "neutral"
     }
   ],
   "incidents": [
@@ -6926,7 +6988,7 @@
       "whatIsNew": "12/1朝：開発者サイトが11/30に更新され、12/4（金）21:00〜12/5（土）8:00、12/12（土）3:00〜5:00、12/17（木）20:00〜12/18（金）1:00、12/21（月）0:00〜4:00の停止枠などを新たに確認。12/1 0:00〜2:30の旅券申請停止は埼玉県の案内でも確認（完了）。外務省の旅券ページは未確認。",
       "audience": "マイナポータルで旅券申請する利用者、医療系API利用事業者",
       "lastMaterialUpdateAt": "2026-12-01T08:00:00+09:00",
-      "dailyDiff": "12/5朝：開発者サイトは11/30更新のまま（停止枠の追加なし、年末年始12/31〜1/3の枠も掲載なし）、稼働状況は「正常に稼働しております」で障害告知なし。今日12/5（土）9:00〜12/7（月）0:00は自己情報取得APIで戸籍関係情報が取得不可。旅券オンライン申請は自治体の案内どおりなら12/5 4:00〜12/6 24:00に停止中（外務省ページは403で未再確認）。次の医療系の枠は12/12（土）3:00〜5:00（初回利用時のみ不可、健康保険証利用登録APIは注記なし）。",
+      "dailyDiff": "12/7朝：開発者サイトは11/30更新のまま（停止枠の追加なし、年末年始12/31〜1/3の枠はまだ載っていない）。稼働状況は「正常に稼働しております」で、障害の告知はない。12/5〜7の戸籍関係情報の取得停止と、12/5〜6の旅券オンライン申請停止の枠は終わった（外務省のページは403で開けず、確かめられていない）。次は12/11（金）0:00〜4:00の旅券オンライン申請停止、12/12（土）3:00〜5:00の医療系を含む多数のAPI（初回利用時のみ不可。健康保険証利用登録APIには注記なし）、12/12（土）22:00〜12/13（日）の申請系API。",
       "tags": [
         "計画停止",
         "障害ではない",
@@ -6940,8 +7002,8 @@
       "quantitativeMetrics": [
         {
           "label": "次回の停止",
-          "value": "12/4（金）21:00〜12/5（土）8:00 自己情報取得・医療保険情報取得・PMH情報連携API ／ 12/5（土）9:00〜12/7（月）0:00 戸籍関係情報が取得不可",
-          "note": "医療系は初回利用時のみ不可"
+          "value": "12/11（金）0:00〜4:00 旅券オンライン申請 ／ 12/12（土）3:00〜5:00 自己情報取得・医療保険情報取得・PMH・利用者登録等・属性連携設定・健康保険証利用登録API",
+          "note": "医療系は初回利用時のみ不可。健康保険証利用登録APIは注記なし"
         },
         {
           "label": "旅券オンライン申請の停止（12月）",
@@ -7020,7 +7082,7 @@
           "url": "https://developers.digital.go.jp/documents/mynaportal-api/maintenance/",
           "linkText": "一次情報を開く",
           "publisher": "デジタル庁",
-          "verifiedAt": "2026-12-05T08:00:00+09:00",
+          "verifiedAt": "2026-12-07T08:00:00+09:00",
           "active": true
         },
         {
@@ -7073,7 +7135,7 @@
       "status": "attention",
       "severity": "high",
       "publishedAt": "2026-09-02T00:00:00+09:00",
-      "lastMaterialUpdateAt": "2026-12-06T11:58:02.619+09:00",
+      "lastMaterialUpdateAt": "2026-12-07T11:59:42.820+09:00",
       "affectedCount": null,
       "affectedCountNote": "2026年度：カード更新590万件超・電子証明書更新1,430万件超の見込み",
       "symptoms": "立川市は待ち時間「60分以上」が多いと明記。姫路市はコールセンター電話がつながりにくい状態が継続。2016年度から本格交付した初回更新需要が集中している。",
@@ -7085,7 +7147,7 @@
       "summary": "2026年度はカード更新590万件超・電子証明書更新1,430万件超が見込まれる大規模更新ラッシュ年度。全国的に窓口の混雑が継続している。立川市は「60分以上待つことが多い」と明記。",
       "whatIsNew": "一宮市が10/7更新のページで、12/1から電子証明書の更新を予約制（電話・WEB）にすると案内した。12月以降に対象者が増えるためとしており、更新ラッシュへの対応が特別窓口（10/7開設）に続き予約制へ進んだ。",
       "audience": "電子証明書の更新期限を迎える保有者、自治体窓口",
-      "dailyDiff": "独立媒体9件の追加報道を自動検知（2026-12-06）。",
+      "dailyDiff": "独立媒体9件の追加報道を自動検知（2026-12-07）。",
       "tags": [
         "窓口混雑",
         "電子証明書更新",
@@ -7240,7 +7302,7 @@
           "linkText": "報道記事を開く",
           "publisher": "精華町",
           "publishedAt": "2026-12-03T14:00:07+09:00",
-          "verifiedAt": "2026-12-06T11:58:02.619+09:00",
+          "verifiedAt": "2026-12-07T11:59:42.820+09:00",
           "active": true,
           "note": "自動収集"
         },
@@ -7251,7 +7313,7 @@
           "linkText": "報道記事を開く",
           "publisher": "沼津市ホームページ",
           "publishedAt": "2026-12-04T19:41:15.000Z",
-          "verifiedAt": "2026-12-06T11:58:02.619+09:00",
+          "verifiedAt": "2026-12-07T11:59:42.820+09:00",
           "active": true,
           "note": "自動収集"
         },
@@ -7262,7 +7324,7 @@
           "linkText": "報道記事を開く",
           "publisher": "新潟市",
           "publishedAt": "2026-11-25T08:00:00.000Z",
-          "verifiedAt": "2026-12-06T11:58:02.619+09:00",
+          "verifiedAt": "2026-12-07T11:59:42.820+09:00",
           "active": true,
           "note": "自動収集"
         },
@@ -7273,7 +7335,7 @@
           "linkText": "報道記事を開く",
           "publisher": "高島市",
           "publishedAt": "2026-11-27T08:00:00.000Z",
-          "verifiedAt": "2026-12-06T11:58:02.619+09:00",
+          "verifiedAt": "2026-12-07T11:59:42.820+09:00",
           "active": true,
           "note": "自動収集"
         },
@@ -7284,7 +7346,7 @@
           "linkText": "報道記事を開く",
           "publisher": "岩出市",
           "publishedAt": "2026-11-24T08:00:00.000Z",
-          "verifiedAt": "2026-12-06T11:58:02.619+09:00",
+          "verifiedAt": "2026-12-07T11:59:42.820+09:00",
           "active": true,
           "note": "自動収集"
         },
@@ -7295,7 +7357,7 @@
           "linkText": "報道記事を開く",
           "publisher": "堺市",
           "publishedAt": "2026-11-20T08:00:00.000Z",
-          "verifiedAt": "2026-12-06T11:58:02.619+09:00",
+          "verifiedAt": "2026-12-07T11:59:42.820+09:00",
           "active": true,
           "note": "自動収集"
         },
@@ -7306,7 +7368,7 @@
           "linkText": "報道記事を開く",
           "publisher": "燕市",
           "publishedAt": "2026-11-16T08:00:00.000Z",
-          "verifiedAt": "2026-12-06T11:58:02.619+09:00",
+          "verifiedAt": "2026-12-07T11:59:42.820+09:00",
           "active": true,
           "note": "自動収集"
         },
@@ -7317,7 +7379,7 @@
           "linkText": "報道記事を開く",
           "publisher": "www.city.ome.tokyo.jp",
           "publishedAt": "2026-11-16T08:00:00.000Z",
-          "verifiedAt": "2026-12-06T11:58:02.619+09:00",
+          "verifiedAt": "2026-12-07T11:59:42.820+09:00",
           "active": true,
           "note": "自動収集"
         },
@@ -7328,7 +7390,7 @@
           "linkText": "報道記事を開く",
           "publisher": "伊東市",
           "publishedAt": "2026-11-16T08:00:00.000Z",
-          "verifiedAt": "2026-12-06T11:58:02.619+09:00",
+          "verifiedAt": "2026-12-07T11:59:42.820+09:00",
           "active": true,
           "note": "自動収集"
         }
@@ -8860,7 +8922,7 @@
       "summary": "アララのメール配信サービス「アララメッセージ」が不正アクセスを受け、重複を除き約8,100万件のメールアドレスが持ち出された。契約企業は最大約380社と推計されている。自治体にも波及し、仙台市ではTKCが運営するマイナンバーカード交付予約・管理システムの受付完了メールに使われていたため、11/4までに登録された12,211件のメールアドレスが対象となった（漏えいの有無・件数は調査中）。予約システム自体は利用でき、通知メールのみ停止している。",
       "whatIsNew": "11/11朝の確認で新規記録。アララ第3報（11/6）で件数が約8,100万件に拡大。仙台市が11/6にマイナンバーカード交付予約システムでの影響を公表。",
       "audience": "自治体のマイナンバーカード交付担当・広報担当、カード交付予約の利用者",
-      "dailyDiff": "12/4朝：検索で続報を確認できず。",
+      "dailyDiff": "12/7朝：検索では続報が見つからない。",
       "tags": [
         "サイバー攻撃",
         "不正アクセス",
@@ -9312,7 +9374,7 @@
       "summary": "横浜市は、医療費助成（小児・ひとり親・重度障害者）の医療証をマイナ保険証で利用した際、一部のレセプトコンピュータで自己負担額が本来の0円ではなく3割（または2割・1割）と表示される事例を案内ページに掲載している（最終更新11/2）。原因はデジタル庁の仕様変更時の市町村への周知不足と説明し、データ修正を調整中。当面は医療機関に手入力での0円修正を求め、住民には紙の医療証の持参を呼びかけている。",
       "whatIsNew": "11/26朝の検索で新規記録。市の案内ページ（最終更新2026年11月2日）で確認。前回までの更新では未記録だった。原因がデジタル庁側の仕様変更とされているため、他の自治体でも同様の表示が起きているかは未確認。",
       "audience": "医療費助成の受給者と家族、医療機関・薬局の受付、自治体の医療費助成担当、問い合わせ窓口",
-      "dailyDiff": "12/4朝：検索で続報を確認できず。",
+      "dailyDiff": "12/7朝：検索では続報が見つからない。",
       "tags": [
         "医療費助成",
         "自己負担額",
@@ -9382,7 +9444,7 @@
       "summary": "医療機関向けWeb予約システム「Hospital Manager」を提供するメディカルノート（東京都港区）は12/1、同社サービスが11/25〜26に不正アクセスを受け、Hospital Managerで予約した人の氏名・連絡先・予約内容など1万2,428件が漏えいしたか、そのおそれがあると発表した（ITmedia報道）。厚木市立病院（最大のべ2,800件）に加え、10月から導入していた富山赤十字病院（48人分）も影響を公表。一般向けの「Medical Note ID」でもメールアドレス等約57.7万件や非公開の医療相談内容5,858件が漏えいのおそれがある。同社は12/1 0:00から全サービスを停止し、復旧のめどは立っていない。",
       "whatIsNew": "12/3朝：がん研有明病院が12/2（17時追記）に、Hospital Managerへの不正アクセスに伴いオンライン予約を一時停止していると公表（同院患者の漏えい件数は記載なし）。NHKが12/2に全国ニュースで報道。富山赤十字病院の件数は患者48人と職員3人の計51人分（北國新聞報道）。メディカルノートの発表本文は引き続き取得できず、件数はITmedia・NHK報道による。他の利用病院の一覧は未公表。",
       "audience": "医療機関の委託先・クラウドサービス管理担当、医療情報セキュリティの担当、Web予約・問診サービスを使う医療機関",
-      "dailyDiff": "12/5朝：メディカルノートのサービス再開時期、追加の利用病院の公表は検索で確認できず。既報の範囲内で重要更新扱いにしない。",
+      "dailyDiff": "12/7朝：CBnews（12/4）が、手稲渓仁会病院（北海道）と隈病院（兵庫県）も患者情報の漏えいの可能性を注意喚起しており、影響が4病院に広がっていると報道。Hospital Managerは11/27から止まり、12/4午前時点で復旧のめどは立っていない。両病院の公式のお知らせは検索では見つからず、まだ確かめられていない。メディカルノートの第2報やサービス再開の発表も見つからない。病院の一次情報が取れていないため、重要更新扱いにしない。",
       "tags": [
         "サイバー攻撃",
         "不正アクセス",
@@ -9512,6 +9574,16 @@
           "publishedAt": "2026-12-02T18:28:00+09:00",
           "verifiedAt": "2026-12-03T08:00:00+09:00",
           "active": true
+        },
+        {
+          "type": "media",
+          "label": "CBnews メディカルノートへの不正アクセスが地域医療に影響も（12/4）",
+          "url": "https://www.cbnews.jp/news/entry/20261204151009",
+          "linkText": "報道を開く",
+          "publisher": "CBnews",
+          "publishedAt": "2026-12-04T16:40:00+09:00",
+          "verifiedAt": "2026-12-07T08:00:00+09:00",
+          "active": true
         }
       ],
       "relatedIds": [
@@ -9544,7 +9616,7 @@
       "summary": "健康保険組合・企業向けに健診予約などを提供するバリューHRは12/4、「健診予約システム管理者版」が11/21に一部機能の脆弱性を突かれて不正アクセスを受け、12万8,926名分の個人情報が漏えいしたと発表した（第2報）。氏名・住所・生年月日などに加え、保険証の記号・番号、健保・団体名、受診予定日や医療機関名などの健診予約情報が含まれる。健診結果等の要配慮個人情報とパスワード・クレジットカード情報の漏えいは確認されていない。管理者版の利用停止を続けている。",
       "whatIsNew": "12/5朝：バリューHRが12/4に第2報を公表し、漏えい対象者を12万8,926名と確定、原因を管理者版の一部機能の脆弱性と説明。漏えい項目に保険証の記号・番号を含む。NHKが12/4夕に報道。件数確定・全国報道のため重要更新扱い。利用団体（健保組合・企業）の一覧は未公表。",
       "audience": "健康保険組合・企業の人事・健保担当、健診機関、医療情報セキュリティの担当",
-      "dailyDiff": "12/5朝：第2報（12/4）で漏えい12万8,926名を確定、原因は管理者版の脆弱性。NHKが報道。重要更新扱い（status を attention、severity を high に変更）。",
+      "dailyDiff": "12/7朝：検索では続報が見つからない。",
       "tags": [
         "サイバー攻撃",
         "不正アクセス",
@@ -10183,13 +10255,23 @@
           "publisher": "日刊ゲンダイ",
           "verifiedAt": "2026-11-26T08:00:00+09:00",
           "active": true
+        },
+        {
+          "type": "media",
+          "label": "週刊女性PRIME 政府広報がナオキマン起用した広告の掲出先と期間（12/6）",
+          "url": "https://www.jprime.jp/articles/-/45048",
+          "linkText": "報道を開く",
+          "publisher": "週刊女性PRIME",
+          "publishedAt": "2026-12-06T00:00:00+09:00",
+          "verifiedAt": "2026-12-07T08:00:00+09:00",
+          "active": true
         }
       ],
       "relatedIds": [
         "pr-misinfo-campaign-20261112",
         "pr-moj-love-20260821"
       ],
-      "dailyDiff": "12/4朝：検索で新しい公式対応（起用の撤回・続編の公開）や国会での新たな追及を確認できず。",
+      "dailyDiff": "12/7朝：週刊女性PRIME（12/6）が政府広報に取材し、広告の掲出先は東京メトロの一部の駅のサイネージ、JRの一部の車内モニター、渋谷駅前の大型ビジョン、セブン-イレブンの一部店舗で、期間は11/16〜22の1週間で終わっていると報じた。政府広報の回答を引用した二次報道で、起用の撤回や国会での新しい追及は見つからない。重要更新扱いにしない。",
       "reviewState": "reviewed"
     }
   ],
@@ -10224,6 +10306,11 @@
     }
   ],
   "archive": [
+    {
+      "date": "2026-12-06",
+      "title": "日次レポート",
+      "dataPath": "archive/2026-12-06.json"
+    },
     {
       "date": "2026-12-05",
       "title": "日次レポート",
