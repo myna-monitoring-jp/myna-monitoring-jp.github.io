@@ -6307,7 +6307,7 @@
           "active": true
         },
         {
-          "type": "secondary",
+          "type": "media",
           "label": "上毛新聞 市民134人の電子証明書、データの更新時に失効 群馬・桐生市が発表（12/8）",
           "url": "https://www.jomo-news.co.jp/articles/-/1082178",
           "linkText": "報道を開く",
@@ -6467,7 +6467,7 @@
           "active": true
         },
         {
-          "type": "secondary",
+          "type": "media",
           "label": "仙台放送 健康増進アプリに不正アクセス 個人情報漏えいか 宮城県民4173人が登録（12/9、Yahoo!ニュース配信）",
           "url": "https://news.yahoo.co.jp/articles/9c6a2924e3b5af5ef8f29128613d250ffc749e0c",
           "linkText": "報道を開く",
@@ -6554,7 +6554,7 @@
           "active": true
         },
         {
-          "type": "secondary",
+          "type": "media",
           "label": "KSB瀬戸内海放送 香川県立中央病院でシステム障害発生 手書きカルテで対応など大きな影響（12/11）",
           "url": "https://news.ksb.co.jp/article/17125959",
           "linkText": "報道を開く",
