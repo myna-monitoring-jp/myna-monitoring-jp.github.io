@@ -1,6 +1,6 @@
 {
   "dataset": "live",
-  "generatedAt": "2026-12-14T09:42:54.459+09:00",
+  "generatedAt": "2026-12-14T18:50:21.586+09:00",
   "reportDate": "2026-12-14",
   "settings": {
     "dashboardQuietDays": 7,
@@ -10,7 +10,7 @@
   },
   "dataUpdate": {
     "state": "ok",
-    "lastSuccessfulUpdateAt": "2026-12-14T09:42:54.459+09:00"
+    "lastSuccessfulUpdateAt": "2026-12-14T18:50:21.586+09:00"
   },
   "headline": {
     "title": "今日の全体像",
@@ -3042,99 +3042,6 @@
       "reviewState": "reviewed"
     },
     {
-      "title": "あなたの命を守るマイナ救急（20秒）",
-      "status": "new",
-      "severity": "low",
-      "detectedAt": "2026-11-30T12:08:20.267+09:00",
-      "publishedAt": "2026-11-30T01:10:53.000Z",
-      "lastMaterialUpdateAt": "2026-11-30T01:10:53.000Z",
-      "summary": "本文未取得。出典を参照してください。",
-      "dailyDiff": "2026-11-30の自動収集で新規検知。",
-      "reviewState": "unreviewed",
-      "tags": [
-        "自動収集",
-        "広報候補"
-      ],
-      "publicVoices": [],
-      "factChecks": [],
-      "sources": [
-        {
-          "type": "media",
-          "label": "政府広報オンライン",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJclBqTkFqbmJGSDhKWE10NXBGaFp3OTlDcnVTY2EyT1JORlBjcWJpRDVQYjFZdm9wUnNzUXVnN1dlV19ETWE0SnlHUWt1VDA0SkMxN2tIeXgzMFF6OFRPX1hpSjVtOTlXNDdxXzI4SmthVExLbThTTUhyMA?oc=5",
-          "linkText": "報道記事を開く",
-          "publisher": "政府広報オンライン",
-          "publishedAt": "2026-11-30T01:10:53.000Z",
-          "verifiedAt": "2026-11-30T12:08:20.267+09:00",
-          "active": true
-        }
-      ],
-      "id": "news-auto-20261130-ekoph0",
-      "category": "other"
-    },
-    {
-      "title": "マイナ救急タグ",
-      "status": "new",
-      "severity": "low",
-      "detectedAt": "2026-11-30T12:08:20.267+09:00",
-      "publishedAt": "2026-11-30T01:10:53.000Z",
-      "lastMaterialUpdateAt": "2026-11-30T01:10:53.000Z",
-      "summary": "本文未取得。出典を参照してください。",
-      "dailyDiff": "2026-11-30の自動収集で新規検知。",
-      "reviewState": "unreviewed",
-      "tags": [
-        "自動収集",
-        "広報候補"
-      ],
-      "publicVoices": [],
-      "factChecks": [],
-      "sources": [
-        {
-          "type": "media",
-          "label": "政府広報オンライン",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNmFmLUVZR192ZXU1dngzeC1hMDFMUTlwdUdtUWlkdWRUa2VWUVdxZXhSZVNNUWxpZXViVlBlQS00eTBlREhPckJqUlpJaDZxYXEtTDI3SGU1TW1qYzdWQ1BwWUFfQkRPVUNkNTVReUpXZGFpU0FpamVQMFFQbkk4eHJ4LVZ6QQ?oc=5",
-          "linkText": "報道記事を開く",
-          "publisher": "政府広報オンライン",
-          "publishedAt": "2026-11-30T01:10:53.000Z",
-          "verifiedAt": "2026-11-30T12:08:20.267+09:00",
-          "active": true
-        }
-      ],
-      "id": "news-auto-20261130-negh3i",
-      "category": "other"
-    },
-    {
-      "title": "8月から“紙”の保険証は使用不可に マイナ保険証のトラブルはいまも 病院は心配｢期限切れのもので受診することが多いと…｣",
-      "status": "new",
-      "severity": "low",
-      "detectedAt": "2026-11-30T12:08:20.267+09:00",
-      "publishedAt": "2026-11-26T18:33:23.000Z",
-      "lastMaterialUpdateAt": "2026-11-26T18:33:23.000Z",
-      "summary": "本文未取得。出典を参照してください。",
-      "dailyDiff": "2026-11-30の自動収集で新規検知。",
-      "reviewState": "unreviewed",
-      "tags": [
-        "自動収集"
-      ],
-      "publicVoices": [],
-      "factChecks": [],
-      "sources": [
-        {
-          "type": "media",
-          "label": "TBS NEWS DIG",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1seDVVSDJZT2Y3dGZhdldwTVVhTUxQWUFrWXBjaVZ1ZE54d2s5ZGZvOG1LRF96MDVmQUVJYU5VOThJdkFMYnpBN2JtbWlJTEZySUNJU1E4eXVmUGRibWhj?oc=5",
-          "linkText": "報道記事を開く",
-          "publisher": "TBS NEWS DIG",
-          "publishedAt": "2026-11-26T18:33:23.000Z",
-          "verifiedAt": "2026-11-30T12:08:20.267+09:00",
-          "active": true
-        }
-      ],
-      "id": "news-auto-20261126-7dt5h",
-      "category": "commentary",
-      "polarity": "negative"
-    },
-    {
       "title": "自治体向けマイナンバーカード活用情報において「マイナンバーカードの利用に必要となる基本情報」の資料を更新しました",
       "status": "new",
       "severity": "low",
@@ -5739,7 +5646,8 @@
         }
       ],
       "id": "news-auto-20261210-wz7z9j",
-      "category": "reference"
+      "category": "commentary",
+      "polarity": "neutral"
     },
     {
       "title": "国外からオンライン申請する｜外務省",
@@ -5769,7 +5677,8 @@
         }
       ],
       "id": "news-auto-20261210-nfgbzw",
-      "category": "reference"
+      "category": "commentary",
+      "polarity": "neutral"
     },
     {
       "title": "【ご注意ください】パスポートに関する手続きができない日時について",
@@ -6106,6 +6015,127 @@
         }
       ],
       "id": "news-auto-20261211-5qd5gx",
+      "category": "commentary",
+      "polarity": "neutral"
+    },
+    {
+      "title": "【ご注意ください】マイナンバーカード電子証明書の更新等を装った詐欺メール",
+      "status": "new",
+      "severity": "low",
+      "detectedAt": "2026-12-14T18:50:21.586+09:00",
+      "publishedAt": "2026-12-08T07:01:27.000Z",
+      "lastMaterialUpdateAt": "2026-12-08T07:01:27.000Z",
+      "summary": "本文未取得。出典を参照してください。",
+      "dailyDiff": "2026-12-14の自動収集で新規検知。",
+      "reviewState": "unreviewed",
+      "tags": [
+        "自動収集"
+      ],
+      "publicVoices": [],
+      "factChecks": [],
+      "sources": [
+        {
+          "type": "media",
+          "label": "北海道北広島市",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE16NHktSWpJSDBiZWhqYlZINmpXamg5dFlnRlpwc1RnSUlPc3Vaa1owYjBBbkc0dGlwbXEwY2xuU2Vwd2NCM3ZrVGIxaFdWZUszX3A1NHZ5VUVxWUdqWElwb2NzRXRySzFDTWpGckJWZzVBMnJCd1hVWDE5VQ?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "北海道北広島市",
+          "publishedAt": "2026-12-08T07:01:27.000Z",
+          "verifiedAt": "2026-12-14T18:50:21.586+09:00",
+          "active": true
+        }
+      ],
+      "id": "news-auto-20261208-u7uhfb",
+      "category": "reference"
+    },
+    {
+      "title": "小児慢性特定疾病医療費助成制度について",
+      "status": "new",
+      "severity": "low",
+      "detectedAt": "2026-12-14T18:50:21.586+09:00",
+      "publishedAt": "2026-12-07T08:00:00.000Z",
+      "lastMaterialUpdateAt": "2026-12-07T08:00:00.000Z",
+      "summary": "本文未取得。出典を参照してください。",
+      "dailyDiff": "2026-12-14の自動収集で新規検知。",
+      "reviewState": "unreviewed",
+      "tags": [
+        "自動収集"
+      ],
+      "publicVoices": [],
+      "factChecks": [],
+      "sources": [
+        {
+          "type": "media",
+          "label": "鹿児島県公式ホームページ",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbnhNVGNRLTJyUC1NamNzbWRScmFYUEF0enAxcDJGWUZfUmlIS0t3ZWM3MjNhLXFZQjRDVzlXN180RWU1ZXRZY29Qclgxc3VNUkU0bUtMN05HSVIyVVVKbnBRMDEtLWIxVmdqQXdQZTNxSmx4eVd1azM3SHhuX1Vvcg?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "鹿児島県公式ホームページ",
+          "publishedAt": "2026-12-07T08:00:00.000Z",
+          "verifiedAt": "2026-12-14T18:50:21.586+09:00",
+          "active": true
+        }
+      ],
+      "id": "news-auto-20261207-rkgji9",
+      "category": "reference"
+    },
+    {
+      "title": "対象となる方・資格確認書または資格情報のお知らせに関する手続き",
+      "status": "new",
+      "severity": "low",
+      "detectedAt": "2026-12-14T18:50:21.586+09:00",
+      "publishedAt": "2026-11-24T07:40:42.000Z",
+      "lastMaterialUpdateAt": "2026-11-24T07:40:42.000Z",
+      "summary": "本文未取得。出典を参照してください。",
+      "dailyDiff": "2026-12-14の自動収集で新規検知。",
+      "reviewState": "unreviewed",
+      "tags": [
+        "自動収集"
+      ],
+      "publicVoices": [],
+      "factChecks": [],
+      "sources": [
+        {
+          "type": "media",
+          "label": "札幌市",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5kMDV1TFpjYmVIN0VpUndjTVpSV3MtRmRZcmcxSVZacHpCT0NoeEh0X2F3Q2JGamNJVnVrRndnbDNwQ0lkMVhLbnRlc195OGRIY0VxRQ?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "札幌市",
+          "publishedAt": "2026-11-24T07:40:42.000Z",
+          "verifiedAt": "2026-12-14T18:50:21.586+09:00",
+          "active": true
+        }
+      ],
+      "id": "news-auto-20261124-ndrfnj",
+      "category": "reference"
+    },
+    {
+      "title": "JALのシステム障害2026",
+      "status": "new",
+      "severity": "low",
+      "detectedAt": "2026-12-14T18:50:21.586+09:00",
+      "publishedAt": "2026-12-10T09:48:53.000Z",
+      "lastMaterialUpdateAt": "2026-12-10T09:48:53.000Z",
+      "summary": "本文未取得。出典を参照してください。",
+      "dailyDiff": "2026-12-14の自動収集で新規検知。",
+      "reviewState": "unreviewed",
+      "tags": [
+        "自動収集"
+      ],
+      "publicVoices": [],
+      "factChecks": [],
+      "sources": [
+        {
+          "type": "media",
+          "label": "札幌美容形成外科",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1SdWtrcFJsZkJNZmhSQlJjTGVlY2FYTU00dzB2THZwcE5vSE5aRkllQ3pVeEltcFlZOVhPUDVZcHJzeXhXcjB4aHV5eTExUUFtalphWDhmYjZadFp5dWJxRThreVM5T1E?oc=5",
+          "linkText": "報道記事を開く",
+          "publisher": "札幌美容形成外科",
+          "publishedAt": "2026-12-10T09:48:53.000Z",
+          "verifiedAt": "2026-12-14T18:50:21.586+09:00",
+          "active": true
+        }
+      ],
+      "id": "news-auto-20261210-xbsn9q",
       "category": "commentary",
       "polarity": "neutral"
     }
@@ -6681,7 +6711,7 @@
       "status": "attention",
       "severity": "high",
       "publishedAt": "2026-09-02T00:00:00+09:00",
-      "lastMaterialUpdateAt": "2026-12-14T09:42:54.459+09:00",
+      "lastMaterialUpdateAt": "2026-12-14T18:50:21.586+09:00",
       "affectedCount": null,
       "affectedCountNote": "2026年度：カード更新590万件超・電子証明書更新1,430万件超の見込み",
       "symptoms": "立川市は待ち時間「60分以上」が多いと明記。姫路市はコールセンター電話がつながりにくい状態が継続。2016年度から本格交付した初回更新需要が集中している。",
@@ -6848,7 +6878,7 @@
           "linkText": "報道記事を開く",
           "publisher": "LIMO | くらしとお金の経済メディア",
           "publishedAt": "2026-12-12T10:29:00+09:00",
-          "verifiedAt": "2026-12-14T09:42:54.459+09:00",
+          "verifiedAt": "2026-12-14T18:50:21.586+09:00",
           "active": true,
           "note": "自動収集"
         },
@@ -6859,7 +6889,7 @@
           "linkText": "報道記事を開く",
           "publisher": "Yahoo!ニュース",
           "publishedAt": "2026-12-12T10:29:00+09:00",
-          "verifiedAt": "2026-12-14T09:42:54.459+09:00",
+          "verifiedAt": "2026-12-14T18:50:21.586+09:00",
           "active": true,
           "note": "自動収集"
         },
@@ -6870,7 +6900,7 @@
           "linkText": "報道記事を開く",
           "publisher": "堺市",
           "publishedAt": "2026-12-09T08:00:00.000Z",
-          "verifiedAt": "2026-12-14T09:42:54.459+09:00",
+          "verifiedAt": "2026-12-14T18:50:21.586+09:00",
           "active": true,
           "note": "自動収集"
         },
@@ -6881,7 +6911,7 @@
           "linkText": "報道記事を開く",
           "publisher": "広島市公式ウェブサイト",
           "publishedAt": "2026-12-03T08:00:00.000Z",
-          "verifiedAt": "2026-12-14T09:42:54.459+09:00",
+          "verifiedAt": "2026-12-14T18:50:21.586+09:00",
           "active": true,
           "note": "自動収集"
         },
@@ -6892,7 +6922,7 @@
           "linkText": "報道記事を開く",
           "publisher": "沼津市ホームページ",
           "publishedAt": "2026-12-04T08:00:00.000Z",
-          "verifiedAt": "2026-12-14T09:42:54.459+09:00",
+          "verifiedAt": "2026-12-14T18:50:21.586+09:00",
           "active": true,
           "note": "自動収集"
         },
@@ -6903,7 +6933,7 @@
           "linkText": "報道記事を開く",
           "publisher": "新潟市",
           "publishedAt": "2026-11-25T08:00:00.000Z",
-          "verifiedAt": "2026-12-14T09:42:54.459+09:00",
+          "verifiedAt": "2026-12-14T18:50:21.586+09:00",
           "active": true,
           "note": "自動収集"
         },
@@ -6914,7 +6944,7 @@
           "linkText": "報道記事を開く",
           "publisher": "高島市",
           "publishedAt": "2026-11-27T08:00:00.000Z",
-          "verifiedAt": "2026-12-14T09:42:54.459+09:00",
+          "verifiedAt": "2026-12-14T18:50:21.586+09:00",
           "active": true,
           "note": "自動収集"
         },
@@ -6925,18 +6955,18 @@
           "linkText": "報道記事を開く",
           "publisher": "岩出市",
           "publishedAt": "2026-11-24T08:00:00.000Z",
-          "verifiedAt": "2026-12-14T09:42:54.459+09:00",
+          "verifiedAt": "2026-12-14T18:50:21.586+09:00",
           "active": true,
           "note": "自動収集"
         },
         {
           "type": "media",
-          "label": "大崎市",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNVZiTEVadnVWXzd3LVYtdk1kNC1iVFJDSDhiSU9fUVljTDdpak9QTU5mSklXbzZOTUZCWG5CMFpmbzdQQTNaY29IR1l1WUVHVC1YZGdndDFaVTNkX2Q1T3RGMjFoMzlUVTN6LW8wYV9jdVpvcnJkM3pncWFIVDNHOGFXaDJiZnExN21MQVNIcw?oc=5",
+          "label": "北海道北広島市",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE16NHktSWpJSDBiZWhqYlZINmpXamg5dFlnRlpwc1RnSUlPc3Vaa1owYjBBbkc0dGlwbXEwY2xuU2Vwd2NCM3ZrVGIxaFdWZUszX3A1NHZ5VUVxWUdqWElwb2NzRXRySzFDTWpGckJWZzVBMnJCd1hVWDE5VQ?oc=5",
           "linkText": "報道記事を開く",
-          "publisher": "大崎市",
-          "publishedAt": "2026-12-09T03:04:31.000Z",
-          "verifiedAt": "2026-12-14T09:42:54.459+09:00",
+          "publisher": "北海道北広島市",
+          "publishedAt": "2026-12-08T07:01:27.000Z",
+          "verifiedAt": "2026-12-14T18:50:21.586+09:00",
           "active": true,
           "note": "自動収集"
         }
