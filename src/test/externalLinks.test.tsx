@@ -90,6 +90,8 @@ describe.each(ROUTES)('外部リンクの契約（%s）', (route) => {
        * 印刷や添付に使う。別タブで開くのが正しい挙動。
        */
       if (/reports\/myna_news_\d{4}-\d{2}-\d{2}\.html$/.test(href)) return false;
+      // 政策の行き先ウォッチも同じく別の静的HTML文書（public/policy-watch/）なので別タブで開く
+      if (/policy-watch\/$/.test(href)) return false;
       return true;
     });
     for (const anchor of internal) {

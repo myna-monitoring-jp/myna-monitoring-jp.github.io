@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import type { Incident, MonitoringDataset, NewsItem, PRItem } from '@/types/monitoring';
 import { MorningBriefing } from '@/components/briefing/MorningBriefing';
 import { DailyReportLink } from '@/components/common/DailyReportLink';
+import { PolicyWatchLink } from '@/components/common/PolicyWatchLink';
 import { NewsCard } from '@/components/news/NewsCard';
 import { ReferenceTiles } from '@/components/news/ReferenceTiles';
 import { PRItemCard } from '@/components/pr/PRItemCard';
@@ -122,6 +123,9 @@ export function DashboardPage({ dataset, now, query }: DashboardPageProps) {
         Vite の管理外に置いているため、SPA内リンクではなく通常のリンクで開く。
       */}
       <DailyReportLink reportDate={dataset.reportDate} />
+
+      {/* 政府の会議・審議会の公表資料の要約（public/policy-watch/ に置く単一HTML） */}
+      <PolicyWatchLink />
 
       <ul className="legend" aria-label="状態ラベルの説明">
         {STATUS_ORDER.map((status) => (
