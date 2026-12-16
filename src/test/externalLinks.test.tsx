@@ -92,6 +92,8 @@ describe.each(ROUTES)('外部リンクの契約（%s）', (route) => {
       if (/reports\/myna_news_\d{4}-\d{2}-\d{2}\.html$/.test(href)) return false;
       // 政策の行き先ウォッチも同じく別の静的HTML文書（public/policy-watch/）なので別タブで開く
       if (/policy-watch\/$/.test(href)) return false;
+      // 世論・炎上ウォッチ（公開版）も別の静的HTML文書（public/opinion-watch/）なので別タブで開く
+      if (/opinion-watch\/$/.test(href)) return false;
       return true;
     });
     for (const anchor of internal) {
