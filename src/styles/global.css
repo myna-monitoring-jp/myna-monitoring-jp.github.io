@@ -2157,3 +2157,16 @@ td .actionrow {
     align-items: stretch;
   }
 }
+/* 政策・世論ウォッチ：public/ の単一HTMLをポータル内で表示する */
+.watch-panel .note {
+  margin: 0 0 8px;
+}
+.watch-frame {
+  display: block;
+  width: 100%;
+  height: calc(100vh - 210px);
+  min-height: 560px;
+  border: 1px solid #d0d5dd;
+  border-radius: 12px;
+  background: #fff;
+}

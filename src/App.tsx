@@ -12,6 +12,7 @@ import { IncidentsPage } from '@/routes/IncidentsPage';
 import { PRPage } from '@/routes/PRPage';
 import { CollectedPage } from '@/routes/CollectedPage';
 import { ArchivePage } from '@/routes/ArchivePage';
+import { WatchPage } from '@/routes/WatchPage';
 import { NotFoundPage } from '@/routes/NotFoundPage';
 import type { ViewKey } from '@/lib/teamsSummary';
 
@@ -86,6 +87,7 @@ export function App({ initialDataset, initialIssues = [], now: fixedNow }: AppPr
           <Route path="/incidents" element={<IncidentsPage dataset={dataset} now={now} query={query} />} />
           <Route path="/pr" element={<PRPage dataset={dataset} now={now} query={query} />} />
           <Route path="/collected" element={<CollectedPage dataset={dataset} query={query} />} />
+          <Route path="/watch" element={<WatchPage />} />
           <Route path="/archive" element={<ArchivePage dataset={dataset} now={now} query={query} />} />
           <Route path="*" element={<NotFoundPage />} />
         </Routes>
