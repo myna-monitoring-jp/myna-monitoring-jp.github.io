@@ -16,6 +16,7 @@
     { href: '/', label: 'ホーム', icon: '🏠' },
     { href: '/policy-watch/', label: '政策の行き先ウォッチ', short: '政策ウォッチ', icon: '🧭' },
     { href: '/opinion-watch/', label: '世論・炎上ウォッチ', short: '世論ウォッチ', icon: '📣' },
+    { href: '/basics/', label: '基本の解説', short: '解説動画', icon: '🎬' },
   ];
 
   if (document.getElementById('site-nav')) return; // loaded twice
@@ -41,7 +42,7 @@
     '  #site-nav{position:sticky;top:0;display:flex;align-items:center;overflow-x:auto;white-space:nowrap;box-shadow:0 2px 6px rgba(0,0,0,.15)}',
     '  #site-nav .sn-title{display:none}',
     '  #site-nav ul{display:flex;padding:0}',
-    '  #site-nav a.sn-item{padding:12px 14px;border-left:0;border-bottom:3px solid transparent;font-size:13px}',
+    '  #site-nav a.sn-item{padding:12px 9px;gap:5px;border-left:0;border-bottom:3px solid transparent;font-size:13px}',
     '  #site-nav a.sn-item[aria-current="page"]{border-bottom-color:#ffd166}',
     '  #site-nav .sn-note{display:none}',
     '  #site-nav .sn-long{display:none}',

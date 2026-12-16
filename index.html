@@ -38,7 +38,7 @@
       main { max-width: 880px; margin: 0 auto; padding: 48px 20px 64px; }
       h1 { font-size: 1.6rem; margin: 0 0 8px; }
       .lead { color: var(--muted); margin: 0 0 32px; }
-      .cards { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+      .cards { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
       a.card {
         display: block;
         background: var(--card);
@@ -51,6 +51,8 @@
         transition: box-shadow .15s, transform .15s;
       }
       a.card.opinion { border-top-color: var(--accent2); }
+      a.card.basics { border-top-color: #2e8b57; }
+      a.card.basics .go { color: #2e8b57; }
       a.card:hover, a.card:focus-visible { box-shadow: 0 6px 18px rgba(0,0,0,.08); transform: translateY(-2px); }
       a.card:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
       .card h2 { font-size: 1.2rem; margin: 0 0 6px; }
@@ -113,7 +115,7 @@
         <div class="picks-list"></div>
       </section>
 
-      <h2 class="section-label">毎朝のまとめ</h2>
+      <h2 class="section-label">毎朝のまとめ・解説</h2>
       <div class="cards">
         <a class="card policy" href="policy-watch/">
           <h2>政策の行き先ウォッチ</h2>
@@ -134,9 +136,18 @@
           </ul>
           <span class="go">開く →</span>
         </a>
+        <a class="card basics" href="basics/">
+          <h2>基本の解説</h2>
+          <p>マイナ保険証・医療DXのしくみを、短い動画でやさしく解説します。</p>
+          <ul>
+            <li>しくみの全体像から順番に</li>
+            <li>回は順次追加</li>
+          </ul>
+          <span class="go">開く →</span>
+        </a>
       </div>
 
-      <p class="notice">どちらもAIによる要約です。政府の公式の情報ではありません。判断に使うときは、各ページから元の資料・記事を確かめてください。</p>
+      <p class="notice">掲載している内容は、AIが作った要約・解説です。政府の公式の情報ではありません。判断に使うときは、各ページから元の資料・記事を確かめてください。</p>
 
       <footer>毎朝自動で更新しています。</footer>
     </main>
