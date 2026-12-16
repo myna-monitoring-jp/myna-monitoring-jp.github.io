@@ -7,14 +7,15 @@
     <!--
       Static entry page (2026-12-17). The former React monitoring portal is no
       longer built from here; its source stays in src/ for reference.
-      No scripts on this page, so the CSP allows none.
+      The only script is the shared site menu (/site-nav.js).
     -->
     <meta
       http-equiv="Content-Security-Policy"
-      content="default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline'; base-uri 'self'; form-action 'none'"
+      content="default-src 'none'; script-src 'self'; img-src 'self' data:; style-src 'unsafe-inline'; base-uri 'self'; form-action 'none'"
     />
     <title>マイナ関連ウォッチ（入口）</title>
     <meta name="description" content="マイナ保険証・医療DXに関わる政策と世論の毎朝のまとめへの入口" />
+    <script src="/site-nav.js" defer></script>
     <style>
       :root {
         --bg: #f6f7f9;
