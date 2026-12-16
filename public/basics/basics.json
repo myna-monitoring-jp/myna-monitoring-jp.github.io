@@ -1,0 +1,29 @@
+[
+ {
+  "id": "0",
+  "no": "第0回",
+  "title": "3分でつかむ全体地図",
+  "duration": "2分30秒",
+  "url": "https://github.com/myna-monitoring-jp/myna-monitoring-jp.github.io/releases/download/basics/basics-ep0.mp4",
+  "sha": "21d360bbd1246f68d8cbf5f991f64c52baffc32e3b352624582b1d4ad0914179",
+  "updated": "2026-12-17"
+ },
+ {
+  "id": "1",
+  "no": "第1回",
+  "title": "政府はどうやって決めるのか",
+  "duration": "5分10秒",
+  "url": "https://github.com/myna-monitoring-jp/myna-monitoring-jp.github.io/releases/download/basics/basics-ep1.mp4",
+  "sha": "25e04c3c143dddfb48a6988e32c0a5aadde98834bfbc5ab0be92fb3670bdbb53",
+  "updated": "2026-12-17"
+ },
+ {
+  "id": "7-1",
+  "no": "第7-1回",
+  "title": "マイナンバー制度①　しくみと歩み",
+  "duration": "7分30秒",
+  "url": "https://github.com/myna-monitoring-jp/myna-monitoring-jp.github.io/releases/download/basics/basics-ep7-1.mp4",
+  "sha": "b93474a7f337208d252479275b7cba918c4a33b4351b0557a62aa4ea2323c7a7",
+  "updated": "2026-12-17"
+ }
+]
