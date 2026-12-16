@@ -90,10 +90,19 @@ details{margin:6px 0}details>summary{cursor:pointer;color:var(--accent);font-siz
 .legend{font-size:12px;color:var(--sub);display:flex;gap:6px;align-items:center;margin-bottom:4px}
 @media (max-width:720px){.srow{grid-template-columns:1fr}.bab{grid-template-columns:1fr}.ba .ar{transform:rotate(90deg);justify-self:center}}
 @media (max-width:720px){td.src,th.src{display:none}section{padding:14px}.grid2{grid-template-columns:1fr}}
+
+.radio{background:var(--card);border:1px solid var(--line);border-left:6px solid #be185d;border-radius:12px;padding:14px 18px;margin:14px 0}
+.rhead{display:flex;gap:12px;align-items:center}.rico{font-size:30px}
+.rtitle{font-weight:bold;font-size:17px}.rtitle span{margin-left:10px;color:#be185d}
+.radio audio{width:100%;margin:10px 0 6px}
+.rdays{display:flex;flex-wrap:wrap;gap:6px}
+.rday{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:99px;padding:3px 12px;cursor:pointer}
+.rday[aria-pressed=true]{background:#be185d;color:#fff;border-color:#be185d}
 </style></head><body><div class="wrap">
 <header><h1>政策の行き先ウォッチ <small style="font-size:14px;color:var(--sub);font-weight:normal">公表資料の要約</small></h1>
 <div class="meta">最終更新：2026-12-16／掲載：新着 89件・資料のサマリ 62件</div>
 <p class="note">政府の会議・審議会の公開ページ、大臣記者会見、国会会議録に新しく載った情報を毎朝確認し、公表されている内容をAI（Claude）で要約したものです。政府の公式の情報ではありません。要約には誤りが含まれることがあります。正確な内容は、必ず出典の資料で確かめてください。</p></header>
+<section class="radio"><div class="rhead"><span class="rico">🎧</span><div><div class="rtitle">政策の行き先ラジオ<span id="rnow">12/16（水）</span></div><div class="note">その日の新着・大臣会見・国会のまとめを、2人の掛け合いで聞けます（約6分）。AIが要約して機械の声で読み上げたものです。</div></div></div><audio id="rplayer" controls preload="none" src="https://github.com/myna-monitoring-jp/myna-monitoring-jp.github.io/releases/download/radio-2026-12-16/policy-radio-2026-12-16.mp3"></audio><div class="rdays"><button class="rday" data-src="https://github.com/myna-monitoring-jp/myna-monitoring-jp.github.io/releases/download/radio-2026-12-16/policy-radio-2026-12-16.mp3" data-label="12/16（水）" aria-pressed="true">12/16（水）</button></div></section>
 <div class="tabs" role="tablist"><button data-tab="main" aria-selected="true">新着の一覧</button><button data-tab="summary" aria-selected="false">資料のサマリ<span class="n">62件</span></button></div>
 <div class="pane" id="pane-main"><section><h2>新着の一覧</h2>
 <div class="filters"><select id="srcsel"><option value="">すべての会議</option><option value="seicho">日本成長戦略本部・日本成長戦略会議</option><option value="zensedai">全世代型社会保障構築会議</option><option value="kisei">規制改革推進会議</option><option value="digital">デジタル庁 新着・更新</option><option value="iho">社会保障審議会 医療保険部会</option><option value="iryo">社会保障審議会 医療部会</option><option value="chuikyo">中央社会保険医療協議会 総会</option><option value="kaiken_mhlw">厚生労働大臣 記者会見</option><option value="kaiken_digital">デジタル大臣 記者会見</option><option value="kokkai">国会 会議録（マイナ・医療DX）</option></select></div>
@@ -120,4 +129,9 @@ function applyS(){let n=0;cards.forEach(c=>{const ok=(!fs.src||c.dataset.src===f
 const t=document.querySelector('#sidx [data-for="'+c.id+'"]');if(t)t.hidden=!ok});document.getElementById('scnt').textContent=n+'件'}
 document.getElementById('ssrc').addEventListener('change',e=>{fs.src=e.target.value;applyS()});
 document.getElementById('sq').addEventListener('input',e=>{fs.q=e.target.value.trim();applyS()});applyS();
+
+const rp=document.getElementById('rplayer');
+document.querySelectorAll('.rday').forEach(b=>b.addEventListener('click',()=>{
+document.querySelectorAll('.rday').forEach(x=>x.setAttribute('aria-pressed',x===b));
+rp.src=b.dataset.src;document.getElementById('rnow').textContent=b.dataset.label;rp.play()}));
 </script></body></html>
