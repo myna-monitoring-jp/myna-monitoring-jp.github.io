@@ -1,0 +1,65 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>基本の解説 セルフチェック</title>
+<style>
+.qz{font-family:"Yu Gothic UI","Meiryo",sans-serif;max-width:860px;margin:0 auto;color:#151413}
+.qz h2{font-size:22px;margin:0 0 4px}.qz .sub{color:#6a655e;font-size:14px;margin:0 0 18px}
+.qz .q{background:#fff;border:2px solid #e7e3dd;border-radius:14px;padding:16px 18px;margin-bottom:12px}
+.qz .q p{margin:0 0 10px;font-weight:700;font-size:16px;line-height:1.5}
+.qz .opts{display:grid;grid-template-columns:1fr 1fr;gap:6px}@media (max-width:720px){.qz .opts{grid-template-columns:1fr}}
+.qz label{display:flex;align-items:flex-start;line-height:1.5;padding:8px 12px;border-radius:10px;margin:0;cursor:pointer;font-size:15px;border:1px solid #f0ece6}
+.qz label:hover{background:#f4f1ec}.qz input{margin:4px 8px 0 0;flex:none}
+.qz .ok{border-color:#2448a8}.qz .ng{border-color:#e2401b}
+.qz .fb{margin-top:10px;font-size:14px;line-height:1.6;display:none}
+.qz .fb b.okt{color:#2448a8}.qz .fb b.ngt{color:#e2401b}
+.qz .go{display:inline-block;margin-top:6px;background:#e2401b;color:#fff;border-radius:20px;padding:4px 14px;text-decoration:none;font-size:13px}
+.qz button{font-size:16px;font-weight:700;padding:12px 28px;border-radius:12px;border:0;background:#151413;color:#fff;cursor:pointer}
+.qz button.sec{background:#e7e3dd;color:#151413;margin-left:8px}
+.qz .res{background:#151413;color:#fff;border-radius:14px;padding:16px 18px;margin:16px 0;display:none}
+.qz .res a{color:#ffd3c6}
+.qz .hd{display:flex;gap:18px;align-items:center;margin-bottom:14px}.qz .hd .pic{width:104px;height:104px;flex:none;margin:6px}.qz .pic img{width:100%;height:100%;object-fit:contain;display:block;filter:drop-shadow(0 4px 6px #0003)}.qz .emo{font-size:64px;line-height:1}
+.qz .res{display:none;align-items:center;gap:18px}.qz .res{padding:16px 22px 16px 16px}.qz .res .pic{width:120px;height:120px;flex:none;margin:6px;align-self:center}
+@media (max-width:600px){.qz .hd .pic{width:78px;height:78px}.qz .res{flex-direction:row;align-items:flex-start}.qz .res .pic{width:92px;height:92px}.qz .res .msg{font-size:14px}}.qz .res .emo{font-size:84px}.qz .res .msg{font-size:15px;line-height:1.7}.qz .res .big{font-size:20px;font-weight:900;display:block;margin-bottom:4px}
+.qz .note{font-size:12px;color:#6a655e;margin-top:14px}
+</style></head><body style="margin:0;background:#f4f1ec;padding:24px 16px">
+<div class="qz" id="qz">
+<div class="hd"><div id="guide" class="pic"></div><div><h2>まずはここから：セルフチェック（9問）</h2>
+<p class="sub">医療と制度のまわりの基本を、どこまで説明できるか確かめましょう。答え合わせのあと、間違えた問いには「これを見よう！」で見るべき回と場面を案内します。</p></div></div>
+<div id="qs"></div>
+<button id="chk">答え合わせ</button><button class="sec" id="rst">やり直す</button>
+<div class="res" id="res"></div>
+<p class="note">回答はこのブラウザの中だけで判定します。どこにも送信・保存しません。問いと答えは、各回で紹介している公表資料（2026年12月17日時点）にもとづいています。</p>
+</div>
+<script>
+(function(){
+// キャラクターの設定（ここだけで切り替える）。mode:'image'＝手元版（マイナちゃん画像）、mode:'emoji'＝公開版（絵文字のみ。画像を読み込まない）
+const CHAR={"mode": "emoji", "attr": "", "base": "", "guide": "🙋", "perfect": "🎉", "great": "💪", "good": "👍", "start": "🌱"};
+const Q=[{"q": "法律の細かい部分を、内閣が定めたものを何というでしょう？", "c": ["省令", "告示", "政令", "通知"], "a": 2, "e": "内閣が定めるのが政令、大臣が定めるのが省令です。告示は決めた内容を公に示す形式（診療報酬の点数表など）、通知・事務連絡は運用の仕方を自治体や医療機関に伝える文書です。", "ep": "ep01", "t": 91, "no": "第1回", "title": "政府はどうやって決めるのか"}, {"q": "会社員の健康保険で、家族が「被扶養者」として保険料を払わずに入れる仕組みについて、正しいのはどれでしょう？", "c": ["国民健康保険にも同じ仕組みがある", "被扶養者は、家族が自分で保険料を半分払う", "被扶養者になれるのは配偶者だけ", "家族の年収の目安は130万円未満（60歳以上や障害のある人は180万円未満）"], "a": 3, "e": "目安は年収130万円未満（60歳以上・障害のある人は180万円未満、19〜22歳は2025年10月から150万円未満）です。国民健康保険には被扶養者の仕組みがなく、世帯の全員が加入者になります（出典：全国健康保険協会「被扶養者とは？」、日本年金機構）。", "ep": "ep02_2", "t": 14, "no": "第2-2回", "title": "保険料と給付のしくみ"}, {"q": "75歳以上の医療費を支えるお金のうち、現役世代が入る医療保険から出ているものを何というでしょう？", "c": ["後期高齢者支援金", "調整交付金", "一部負担金", "出産育児一時金"], "a": 0, "e": "窓口負担を除いた75歳以上の医療費は、公費が約5割、現役世代の保険からの支援金が約4割、高齢者自身の保険料が約1割という枠組みです（出典：厚生労働省「後期高齢者医療制度の概要」）。現役世代の保険料の一部が高齢者の医療を支えているため、負担の議論の中心になります。", "ep": "ep02", "t": 188, "no": "第2回", "title": "医療のお金の流れ"}, {"q": "高額な薬などで行われる「費用対効果評価」の結果は、何に使われるでしょう？", "c": ["保険で使えるかどうかの判断", "保険に入った後の価格の調整", "医師が処方できる量の上限", "薬局ごとの販売価格"], "a": 1, "e": "値段に見合う効果があるかを評価し、保険に入った後の価格を調整します。保険で使えるかどうかを決めるためのものではありません（出典：厚生労働省「費用対効果評価制度について」。2019年4月から本格運用）。", "ep": "ep03", "t": 222, "no": "第3回", "title": "診療報酬と中医協"}, {"q": "市販薬と似た医療用の薬（OTC類似薬）の見直しの内容として正しいのはどれでしょう？", "c": ["保険から外し、全額を自己負担にする", "窓口負担を一律1割に下げる", "保険を使ったうえで、薬代の一部を別に負担する", "市販薬を保険で買えるようにする"], "a": 2, "e": "保険から外すのではなく、保険を使ったうえで、薬代の4分の1を別に負担する仕組みです。2027年3月1日から。こども、がんや難病の治療、入院中などは対象外です（出典：厚生労働省「OTC類似薬を含む薬剤自己負担の見直しについて」2026年11月6日更新）。", "ep": "ep03", "t": 243, "no": "第3回", "title": "診療報酬と中医協"}, {"q": "PMH（Public Medical Hub）は、主にどんなことをする仕組みでしょう？", "c": ["病院どうしで電子カルテの情報を共有する", "薬の重複や飲み合わせをチェックする", "救急隊と病院が患者の情報を共有する", "自治体の医療費助成などを、マイナンバーカードで受けられるようにする"], "a": 3, "e": "PMHは、自治体と医療機関などの間で情報をやりとりする仕組みで、紙の受給者証の代わりにマイナンバーカードで医療費助成を受けられるようにします。電子カルテの共有は電子カルテ情報共有サービス、薬のチェックは電子処方箋、救急は救急医療情報連携プラットフォームの役割です。", "ep": "ep06", "t": 200, "no": "第6回", "title": "医療DXの全体像"}, {"q": "2026年10月に、社会保険診療報酬支払基金から生まれ変わった「医療情報基盤・診療報酬審査支払機構」の役割として正しいのはどれでしょう？", "c": ["レセプトの審査・支払いに加えて、医療DXのシステムをつくり運用する", "医師の免許を審査する", "都道府県の医療計画をつくる", "薬の承認（薬事承認）を行う"], "a": 0, "e": "レセプトの審査・支払いに加えて、オンライン資格確認など医療DXのシステムの構築・運用を担います（出典：医療法等の一部を改正する法律（令和7年法律第87号）、2026年10月1日から）。", "ep": "ep06", "t": 252, "no": "第6回", "title": "医療DXの全体像"}, {"q": "マイナンバー制度で、行政機関どうしが情報をやりとりするときに使われているのはどれでしょう？", "c": ["マイナンバー（12桁の番号）そのもの", "マイナンバーカードの顔写真", "機関ごとに違う「符号」", "住所と氏名だけ"], "a": 2, "e": "情報は1か所に集めず、各機関が持ったまま、必要なときだけ専用のネットワークでやりとりします。そのときも、マイナンバーそのものではなく、機関ごとに違う符号を使います。個人情報を守るための仕組みの一つです。", "ep": "ep07_4", "t": 52, "no": "第7-4回", "title": "マイナンバーと個人情報の守り方"}, {"q": "マイナンバーカードのICチップの電子証明書を使って、インターネット上で本人を確かめる国の仕組みを何というでしょう？", "c": ["住民基本台帳ネットワーク", "公的個人認証サービス（JPKI）", "情報提供ネットワークシステム", "全国医療情報プラットフォーム"], "a": 1, "e": "公的個人認証サービスは、行政だけでなく、国の認定を受けた民間の事業者も使えます（口座開設・ログイン・年齢確認など）。このとき、マイナンバー（番号）そのものは使いません（出典：デジタル庁「公的個人認証サービス（JPKI）の導入」2026年11月18日更新）。", "ep": "ep07_5", "t": 48, "no": "第7-5回", "title": "カードの民間利用と本人確認"}];
+const box=document.getElementById('qs');
+const G=document.getElementById('guide');if(CHAR.mode==='image'){G.innerHTML=`<img ${CHAR.attr} src="${CHAR.base}${CHAR.guide}" alt="">`;}else{G.textContent=CHAR.guide;G.classList.add('emo');}
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const mmss=t=>Math.floor(t/60)+':'+String(t%60).padStart(2,'0');
+box.innerHTML=Q.map((x,i)=>`<div class="q" id="q${i}"><p>Q${i+1}. ${esc(x.q)}</p><div class="opts">${x.c.map((c,j)=>`<label><input type="radio" name="a${i}" value="${j}">${esc(c)}</label>`).join('')}</div><div class="fb"></div></div>`).join('');
+function link(x){return `<a class="go" href="#${x.ep}" data-ep="${x.ep}" data-t="${x.t}">▶ これを見よう！ ${x.no}「${esc(x.title)}」${mmss(x.t)}〜</a>`}
+function jump(ev){const a=ev.target.closest('a[data-ep]');if(!a)return;const f=window.openEpisode||(window.parent&&window.parent.openEpisode);if(f){ev.preventDefault();f(a.dataset.ep,+a.dataset.t);}}
+document.getElementById('qz').addEventListener('click',jump);
+document.getElementById('chk').onclick=()=>{
+ let ok=0,miss=[];
+ Q.forEach((x,i)=>{const el=document.getElementById('q'+i),sel=el.querySelector('input:checked'),fb=el.querySelector('.fb');
+  const right=sel&&+sel.value===x.a; el.classList.remove('ok','ng'); el.classList.add(right?'ok':'ng');
+  fb.style.display='block';
+  fb.innerHTML=(right?'<b class="okt">正解</b>　':`<b class="ngt">${sel?'不正解':'未回答'}</b>　正解：${esc(x.c[x.a])}<br>`)+esc(x.e)+(right?'':'<br>'+link(x));
+  if(right)ok++;else miss.push(x);});
+ const r=document.getElementById('res'); r.style.display='flex';
+ const n=Q.length, seen=new Set(), ls=miss.filter(x=>!seen.has(x.ep+x.t)&&seen.add(x.ep+x.t)).map(link).join(' ');
+ const P=ok===n?['perfect','全問正解！すごい！',`${ok}/${n}問。制度のまわりまで、しっかり説明できるレベルです。この調子で、サイトのニュースも読んでみてください。`]
+  :ok>=n-2?['great','あと少し！おしい！',`${ok}/${n}問 正解。基本はかなり身についています。間違えたところだけ、下の場面で確かめれば完ぺきです。`]
+  :ok>=3?['good','いい調子です！',`${ok}/${n}問 正解。半分くらいは押さえられています。下の場面を見て、もう一度チャレンジしてみましょう。`]
+  :['start','ここからスタート！',`${ok}/${n}問 正解。知らなくて大丈夫、みんなここから始まります。まずは第0回「全体地図」から見て、もう一度チャレンジしてみましょう。<div style="margin-top:8px"><a class="go" href="#ep00" data-ep="ep00" data-t="0" style="background:#2448a8">▶ まずはここ！ 第0回「3分でつかむ全体地図」</a></div>`];
+ r.innerHTML=(CHAR.mode==='image'?`<div class="pic"><img ${CHAR.attr} src="${CHAR.base}${CHAR[P[0]]}" alt=""></div>`:`<div class="pic emo">${CHAR[P[0]]}</div>`)+`<div class="msg"><span class="big">${P[1]}</span>${P[2]}${ls?`<div style="margin-top:8px">${ls}</div>`:''}</div>`;
+ r.scrollIntoView({behavior:'smooth',block:'center'});
+};
+document.getElementById('rst').onclick=()=>{document.querySelectorAll('#qs input').forEach(i=>i.checked=false);document.querySelectorAll('#qs .q').forEach(q=>{q.classList.remove('ok','ng');q.querySelector('.fb').style.display='none'});document.getElementById('res').style.display='none';};
+})();
+
+// report own height so an embedding page can size its iframe (no inner scrolling)
+(function(){if(window.parent===window)return;const send=()=>parent.postMessage({type:'kihon-quiz-height',h:Math.ceil(document.documentElement.scrollHeight)},'*');new ResizeObserver(send).observe(document.body);addEventListener('load',send);})();
+</script></body></html>
