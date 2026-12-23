@@ -36,6 +36,7 @@
         line-height: 1.7;
       }
       main { max-width: 880px; margin: 0 auto; padding: 48px 20px 64px; }
+      @media (max-width: 600px) { main { padding: 24px 16px 48px; } h1 { font-size: 1.4rem; } .lead { margin-bottom: 24px; } }
       h1 { font-size: 1.6rem; margin: 0 0 8px; }
       .lead { color: var(--muted); margin: 0 0 32px; }
       .cards { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
@@ -43,18 +44,19 @@
         display: block;
         background: var(--card);
         border: 1px solid var(--line);
-        border-top: 6px solid var(--accent);
-        border-radius: 10px;
+        border-top: 3px solid var(--accent);
+        border-radius: 4px;
         padding: 22px 22px 20px;
         color: inherit;
         text-decoration: none;
-        transition: box-shadow .15s, transform .15s;
+        transition: border-color .15s;
       }
       a.card.opinion { border-top-color: var(--accent2); }
       a.card.basics { border-top-color: #2e8b57; }
       a.card.basics .go { color: #2e8b57; }
-      a.card:hover, a.card:focus-visible { box-shadow: 0 6px 18px rgba(0,0,0,.08); transform: translateY(-2px); }
-      a.card:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+      a.card:hover, a.card:focus-visible { border-color: #9aa5b3; }
+      a.card:hover h2 { text-decoration: underline; text-underline-offset: 3px; }
+      a.card:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
       .card h2 { font-size: 1.2rem; margin: 0 0 6px; }
       .card p { margin: 0 0 12px; color: var(--muted); font-size: .95rem; }
       .card ul { margin: 0 0 14px; padding-left: 1.2em; font-size: .92rem; }
@@ -65,38 +67,39 @@
         padding: 14px 16px;
         background: #fff8e5;
         border: 1px solid #ecd9a0;
-        border-radius: 8px;
+        border-radius: 4px;
         font-size: .9rem;
       }
       /* today's picks */
       .picks { margin: 0 0 40px; }
-      .picks h2 { font-size: 1.25rem; margin: 0 0 4px; display: flex; align-items: center; gap: 8px; }
+      .picks h2 { font-size: 1.2rem; margin: 0 0 4px; padding-left: 10px; border-left: 4px solid #1d2a3a; line-height: 1.4; }
       .picks-meta { color: var(--muted); font-size: .85rem; margin: 0 0 14px; }
       .picks-list { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
       .pick {
         display: flex; flex-direction: column;
-        background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+        background: var(--card); border: 1px solid var(--line); border-radius: 4px;
         padding: 16px 18px 14px; color: inherit; text-decoration: none;
-        border-left: 6px solid #6b7785;
-        transition: box-shadow .15s, transform .15s;
+        border-left: 4px solid #6b7785;
+        transition: border-color .15s;
       }
       .pick.tone-negative { border-left-color: #c8402f; }
       .pick.tone-positive { border-left-color: #2e8b57; }
       .pick.tone-info { border-left-color: var(--accent); }
-      a.pick:hover, a.pick:focus-visible { box-shadow: 0 6px 18px rgba(0,0,0,.09); transform: translateY(-2px); }
-      a.pick:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+      a.pick:hover, a.pick:focus-visible { border-top-color: #9aa5b3; border-right-color: #9aa5b3; border-bottom-color: #9aa5b3; }
+      a.pick:hover .pick-title { text-decoration: underline; text-underline-offset: 3px; }
+      a.pick:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
       .pick-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
       .pick-no {
-        width: 28px; height: 28px; border-radius: 50%; background: #1d2a3a; color: #fff;
+        width: 26px; height: 26px; border-radius: 2px; background: #1d2a3a; color: #fff;
         display: inline-flex; align-items: center; justify-content: center; font-weight: 700; font-size: .95rem;
       }
-      .pick-tag { font-size: .75rem; padding: 2px 8px; border-radius: 999px; background: #eef1f5; color: #3b4652; }
+      .pick-tag { font-size: .75rem; padding: 1px 8px; border-radius: 2px; background: #eef1f5; color: #3b4652; }
       .pick-date { font-size: .78rem; color: var(--muted); margin-left: auto; }
       .pick-title { font-size: 1.02rem; line-height: 1.5; margin: 0 0 8px; }
       .pick-summary { font-size: .9rem; margin: 0 0 8px; color: #333a42; }
-      .pick-why { font-size: .85rem; margin: 0 0 12px; padding: 8px 10px; background: #fff8e5; border-radius: 6px; }
+      .pick-why { font-size: .85rem; margin: 0 0 12px; padding: 8px 10px; background: #f6f3ea; border-left: 3px solid #c9b98a; }
       .pick-foot { margin-top: auto; display: flex; align-items: center; gap: 8px; font-size: .8rem; }
-      .pick-type { white-space: nowrap; flex-shrink: 0; padding: 1px 7px; border-radius: 4px; font-weight: 700; font-size: .72rem; }
+      .pick-type { white-space: nowrap; flex-shrink: 0; padding: 1px 7px; border-radius: 2px; font-weight: 700; font-size: .72rem; }
       .pick-type.is-primary { background: #e3edfb; color: #1f4f99; }
       .pick-type.is-news { background: #fbe9e3; color: #9a3a1f; }
       .pick-src { color: var(--accent); font-weight: 600; }
@@ -110,7 +113,7 @@
       <p class="lead">マイナ保険証・医療DXに関わる「政府の動き」と「世の中の受け止め」を、毎朝まとめています。</p>
 
       <section id="picks" class="picks" hidden aria-labelledby="picks-h">
-        <h2 id="picks-h">📌 今日の必読3件！</h2>
+        <h2 id="picks-h">今日の必読3件</h2>
         <p class="picks-meta"></p>
         <div class="picks-list"></div>
       </section>
